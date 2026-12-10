@@ -38,8 +38,8 @@ export default function Navbar() {
           aria-label="BERIT LEGAL - Inicio"
         >
           <Image
-            src="/images/logo dorado de Berit Legal.png"
-            alt="BERIT LEGAL - Recaudo de cartera"
+            src="/images/Logo-Berit-Legal.Dorado.png"
+            alt="BERIT LEGAL - Firma de abogados"
             width={460}
             height={420}
             priority
