@@ -1,7 +1,7 @@
 
 export const contactInfo = {
   email: {
-    address: "",
+    address: "comercialberitlegalsas@gmail.com ",
     label: "Correo electrónico",
     description:
       "Envíenos sus consultas y solicitudes de información.",
