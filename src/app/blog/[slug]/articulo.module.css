@@ -1,0 +1,269 @@
+
+.hero {
+  padding: 35px 0 85px;
+  background: var(--color-primary-dark);
+  color: var(--color-ivory);
+}
+
+.breadcrumb {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  color: rgba(246, 242, 233, 0.55);
+  font-size: 11px;
+}
+
+.breadcrumb a:hover {
+  color: var(--color-gold);
+}
+
+.heroContent {
+  max-width: 850px;
+  margin-top: 85px;
+}
+
+.heroContent h1 {
+  margin-top: 23px;
+  font-family: var(--font-heading);
+  font-size: clamp(38px, 5.5vw, 64px);
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.heroContent > p {
+  max-width: 650px;
+  margin-top: 22px;
+  color: rgba(246, 242, 233, 0.7);
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 22px;
+  margin-top: 30px;
+  color: rgba(246, 242, 233, 0.65);
+  font-size: 11px;
+}
+
+.meta span {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+/* ARTICLE */
+
+.articleSection {
+  background: var(--color-ivory);
+}
+
+.articleLayout {
+  width: min(1200px, calc(100% - 48px));
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 320px;
+  gap: 65px;
+  align-items: start;
+}
+
+.articleContent {
+  min-width: 0;
+}
+
+.coverImage {
+  position: relative;
+  width: 100%;
+  height: 440px;
+  overflow: hidden;
+  background: #E8E3D8;
+}
+
+.coverImage img {
+  object-fit: cover;
+}
+
+.articleIntro {
+  margin-top: 35px;
+  padding-bottom: 30px;
+  border-bottom: 1px solid rgba(0, 38, 25, 0.15);
+  color: var(--color-primary);
+  font-family: var(--font-heading);
+  font-size: 23px;
+  line-height: 1.6;
+}
+
+.content section {
+  margin-top: 38px;
+}
+
+.content h2 {
+  margin-bottom: 17px;
+  color: var(--color-primary);
+  font-family: var(--font-heading);
+  font-size: 29px;
+  font-weight: 500;
+  line-height: 1.35;
+}
+
+.content p {
+  margin-bottom: 17px;
+  color: var(--color-text-light);
+  font-size: 14px;
+  line-height: 2;
+}
+
+.disclaimer {
+  margin-top: 45px;
+  padding: 25px;
+  background: white;
+  border-left: 3px solid var(--color-gold);
+}
+
+.disclaimer strong {
+  color: var(--color-primary);
+  font-family: var(--font-heading);
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.disclaimer p {
+  margin-top: 10px;
+  color: var(--color-text-light);
+  font-size: 12px;
+  line-height: 1.9;
+}
+
+.backLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 35px;
+  color: var(--color-primary);
+  font-size: 12px;
+  font-weight: 800;
+}
+
+.backLink:hover {
+  color: #9A762F;
+}
+
+/* SIDEBAR */
+
+.sidebar {
+  position: sticky;
+  top: 110px;
+}
+
+.sidebarCard {
+  padding: 30px;
+  background: var(--color-primary);
+  color: var(--color-ivory);
+}
+
+.sidebarCard h3 {
+  margin-top: 20px;
+  font-family: var(--font-heading);
+  font-size: 25px;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.sidebarCard p {
+  margin-top: 15px;
+  color: rgba(246, 242, 233, 0.7);
+  font-size: 12px;
+  line-height: 1.9;
+}
+
+.sidebarCard .btn {
+  margin-top: 25px;
+}
+
+.related {
+  margin-top: 35px;
+}
+
+.related > h3 {
+  margin-bottom: 20px;
+  color: var(--color-primary);
+  font-family: var(--font-heading);
+  font-size: 22px;
+  font-weight: 500;
+}
+
+.relatedItem {
+  position: relative;
+  display: block;
+  padding: 20px 25px 20px 0;
+  border-top: 1px solid rgba(0, 38, 25, 0.15);
+}
+
+.relatedItem span {
+  color: #9A762F;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.relatedItem strong {
+  display: block;
+  margin-top: 9px;
+  color: var(--color-primary);
+  font-family: var(--font-heading);
+  font-size: 17px;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.relatedItem svg {
+  position: absolute;
+  top: 50%;
+  right: 0;
+  color: var(--color-gold);
+  transform: translateY(-50%);
+}
+
+.relatedItem:hover strong {
+  color: #9A762F;
+}
+
+@media (max-width: 950px) {
+  .articleLayout {
+    grid-template-columns: 1fr;
+    gap: 55px;
+  }
+
+  .sidebar {
+    position: static;
+  }
+}
+
+@media (max-width: 600px) {
+  .heroContent {
+    margin-top: 60px;
+  }
+
+  .meta {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .coverImage {
+    height: 260px;
+  }
+
+  .articleIntro {
+    font-size: 20px;
+  }
+
+  .content h2 {
+    font-size: 25px;
+  }
+
+  .content p {
+    font-size: 13px;
+  }
+}

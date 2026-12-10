@@ -1,150 +1,387 @@
-.page {
-  --background: #fafafa;
-  --foreground: #fff;
 
-  --text-primary: #000;
-  --text-secondary: #666;
+/* HERO */
 
-  --button-primary-hover: #383838;
-  --button-secondary-hover: #f2f2f2;
-  --button-secondary-border: #ebebeb;
-
+.hero {
+  position: relative;
+  min-height: 650px;
   display: flex;
-  flex: 1;
-  flex-direction: column;
   align-items: center;
-  justify-content: center;
-  font-family: var(--font-geist-sans);
-  background-color: var(--background);
+  overflow: hidden;
+  background:
+    radial-gradient(
+      ellipse at 80% 45%,
+      rgba(201, 162, 74, 0.12),
+      transparent 35%
+    ),
+    linear-gradient(110deg, #001a11 0%, #003222 65%, #001a11 100%);
+  color: var(--color-ivory);
 }
 
-.main {
-  display: flex;
-  flex: 1;
-  width: 100%;
-  max-width: 800px;
-  flex-direction: column;
-  align-items: flex-start;
-  justify-content: space-between;
-  background-color: var(--foreground);
-  padding: 120px 60px;
+.hero::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 7%;
+  width: 1px;
+  height: 100%;
+  background: rgba(201, 162, 74, 0.18);
 }
+
+.heroOverlay {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(0, 26, 17, 0.1),
+      transparent
+    );
+  pointer-events: none;
+}
+
+.heroContent {
+  position: relative;
+  z-index: 1;
+  padding-top: 90px;
+  padding-bottom: 100px;
+}
+
+.eyebrow {
+  display: inline-block;
+  color: var(--color-gold);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 3px;
+}
+
+.hero h1 {
+  max-width: 850px;
+  margin-top: 28px;
+  font-family: var(--font-heading);
+  font-size: clamp(43px, 6vw, 76px);
+  font-weight: 500;
+  line-height: 1.13;
+  letter-spacing: -1.5px;
+}
+
+.hero h1 span {
+  color: var(--color-gold);
+  font-style: italic;
+}
+
+.heroContent > p {
+  max-width: 510px;
+  margin-top: 25px;
+  color: rgba(246, 242, 233, 0.75);
+  font-size: 14px;
+  line-height: 2;
+}
+
+.heroActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  margin-top: 35px;
+}
+
+.heroFooter {
+  position: absolute;
+  right: 0;
+  bottom: 35px;
+  left: 0;
+  display: flex;
+  justify-content: space-between;
+  color: rgba(246, 242, 233, 0.48);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+/* INTRO */
 
 .intro {
+  background: var(--color-ivory);
+}
+
+.introGrid {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 100px;
+  align-items: center;
+}
+
+.introHeading h2 {
+  max-width: 570px;
+  margin-top: 24px;
+}
+
+.introText p {
+  margin-bottom: 18px;
+  color: var(--color-text-light);
+  font-size: 14px;
+  line-height: 2;
+}
+
+.textLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  margin-top: 15px;
+  color: var(--color-primary);
+  font-size: 12px;
+  font-weight: 800;
+  transition: 0.25s;
+}
+
+.textLink:hover {
+  color: #A77C2E;
+  gap: 14px;
+}
+
+/* SERVICES */
+
+.services {
+  background: var(--color-white);
+}
+
+.sectionHeader {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 30px;
+  margin-bottom: 48px;
+}
+
+.sectionHeader h2 {
+  max-width: 650px;
+  margin-top: 20px;
+}
+
+.servicesGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.serviceCard {
+  position: relative;
+  min-height: 260px;
+  padding: 30px;
+  background: var(--color-ivory);
+  border: 1px solid transparent;
+  transition: 0.3s ease;
+}
+
+.serviceCard:hover {
+  background: var(--color-primary);
+  border-color: var(--color-gold);
+  color: white;
+  transform: translateY(-5px);
+}
+
+.serviceTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: var(--color-gold);
+}
+
+.serviceTop span {
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.serviceCard h3 {
+  margin-top: 30px;
+  font-family: var(--font-heading);
+  font-size: 23px;
+  font-weight: 500;
+  line-height: 1.35;
+}
+
+.serviceCard p {
+  margin-top: 12px;
+  color: var(--color-text-light);
+  font-size: 12px;
+  line-height: 1.9;
+  transition: 0.3s;
+}
+
+.serviceCard:hover p {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.serviceArrow {
+  position: absolute;
+  right: 25px;
+  bottom: 20px;
+  color: var(--color-gold);
+  opacity: 0;
+  transform: translate(-5px, 5px);
+  transition: 0.3s;
+}
+
+.serviceCard:hover .serviceArrow {
+  opacity: 1;
+  transform: translate(0, 0);
+}
+
+/* ADVANTAGES */
+
+.advantages {
+  background: var(--color-ivory);
+}
+
+.advantagesGrid {
+  display: grid;
+  grid-template-columns: 0.9fr 1.1fr;
+  gap: 100px;
+  align-items: center;
+}
+
+.advantagesIntro h2 {
+  margin-top: 23px;
+}
+
+.advantagesIntro > p {
+  margin-top: 22px;
+}
+
+.advantagesList {
   display: flex;
   flex-direction: column;
+  gap: 35px;
+}
+
+.advantageItem {
+  display: flex;
   align-items: flex-start;
-  text-align: left;
-  gap: 24px;
+  gap: 23px;
 }
 
-.intro h1 {
-  max-width: 320px;
-  font-size: 40px;
-  font-weight: 600;
-  line-height: 48px;
-  letter-spacing: -2.4px;
-  text-wrap: balance;
-  color: var(--text-primary);
-}
-
-.intro p {
-  max-width: 440px;
-  font-size: 18px;
-  line-height: 32px;
-  text-wrap: balance;
-  color: var(--text-secondary);
-}
-
-.intro a {
-  font-weight: 500;
-  color: var(--text-primary);
-}
-
-.ctas {
+.advantageIcon {
+  flex-shrink: 0;
+  width: 58px;
+  height: 58px;
   display: flex;
-  flex-direction: row;
-  width: 100%;
-  max-width: 440px;
-  gap: 16px;
-  font-size: 14px;
-}
-
-.ctas a {
-  display: flex;
-  justify-content: center;
   align-items: center;
-  height: 40px;
-  padding: 0 16px;
-  border-radius: 128px;
-  border: 1px solid transparent;
-  transition: 0.2s;
-  cursor: pointer;
-  width: fit-content;
+  justify-content: center;
+  background: var(--color-primary);
+  color: var(--color-gold);
+}
+
+.advantageItem h3 {
+  font-family: var(--font-heading);
+  font-size: 21px;
   font-weight: 500;
 }
 
-a.primary {
-  background: var(--text-primary);
-  color: var(--background);
-  gap: 8px;
+.advantageItem p {
+  margin-top: 7px;
+  color: var(--color-text-light);
+  font-size: 12px;
+  line-height: 1.9;
 }
 
-a.secondary {
-  border-color: var(--button-secondary-border);
+/* CTA */
+
+.cta {
+  padding: 100px 0;
+  background:
+    radial-gradient(
+      circle at 80% 50%,
+      rgba(201, 162, 74, 0.12),
+      transparent 35%
+    ),
+    var(--color-primary);
+  color: var(--color-ivory);
+  text-align: center;
 }
 
-/* Enable hover only on non-touch devices */
-@media (hover: hover) and (pointer: fine) {
-  a.primary:hover {
-    background: var(--button-primary-hover);
-    border-color: transparent;
+.cta h2 {
+  max-width: 800px;
+  margin: 25px auto 0;
+  font-family: var(--font-heading);
+  font-size: clamp(34px, 4.5vw, 55px);
+  font-weight: 500;
+  line-height: 1.25;
+}
+
+.cta h2 span {
+  color: var(--color-gold);
+  font-style: italic;
+}
+
+.cta p {
+  max-width: 580px;
+  margin: 22px auto 30px;
+  color: rgba(246, 242, 233, 0.7);
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+  .introGrid,
+  .advantagesGrid {
+    grid-template-columns: 1fr;
+    gap: 45px;
   }
 
-  a.secondary:hover {
-    background: var(--button-secondary-hover);
-    border-color: transparent;
+  .servicesGrid {
+    grid-template-columns: repeat(2, 1fr);
   }
 }
 
 @media (max-width: 600px) {
-  .main {
-    padding: 48px 24px;
+  .hero {
+    min-height: 620px;
   }
 
-  .intro {
-    gap: 16px;
+  .heroContent {
+    padding-top: 65px;
+    padding-bottom: 110px;
   }
 
-  .intro h1 {
-    font-size: 32px;
-    line-height: 40px;
-    letter-spacing: -1.92px;
-  }
-}
-
-@media (prefers-color-scheme: dark) {
-  .logo {
-    filter: invert();
+  .hero h1 {
+    font-size: 43px;
   }
 
-  .page {
-    --background: #000;
-    --foreground: #000;
-
-    --text-primary: #ededed;
-    --text-secondary: #999;
-
-    --button-primary-hover: #ccc;
-    --button-secondary-hover: #1a1a1a;
-    --button-secondary-border: #1a1a1a;
+  .heroContent > p {
+    font-size: 13px;
   }
-}
 
-.code {
-  font-family: var(--font-geist-mono);
-  font-size: 0.9em;
-  background: color-mix(in srgb, currentColor 8%, transparent);
-  padding: 0.1em 0.4em;
-  border-radius: 6px;
+  .heroActions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .heroActions .btn {
+    width: 100%;
+  }
+
+  .heroFooter {
+    flex-direction: column;
+    gap: 8px;
+    font-size: 8px;
+  }
+
+  .sectionHeader {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .servicesGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .serviceCard {
+    min-height: 235px;
+  }
+
+  .cta {
+    padding: 75px 0;
+  }
 }

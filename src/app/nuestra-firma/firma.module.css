@@ -1,0 +1,411 @@
+
+/* HERO */
+
+.hero {
+  position: relative;
+  padding: 35px 0 90px;
+  overflow: hidden;
+  background:
+    radial-gradient(
+      circle at 85% 45%,
+      rgba(201, 162, 74, 0.13),
+      transparent 30%
+    ),
+    var(--color-primary-dark);
+  color: var(--color-ivory);
+}
+
+.breadcrumb {
+  display: flex;
+  gap: 12px;
+  color: rgba(246, 242, 233, 0.55);
+  font-size: 11px;
+}
+
+.breadcrumb a:hover {
+  color: var(--color-gold);
+}
+
+.heroContent {
+  max-width: 850px;
+  margin-top: 105px;
+}
+
+.heroContent h1 {
+  margin-top: 25px;
+  font-family: var(--font-heading);
+  font-size: clamp(45px, 6vw, 75px);
+  font-weight: 500;
+  line-height: 1.16;
+}
+
+.heroContent h1 span {
+  color: var(--color-gold);
+  font-style: italic;
+}
+
+.heroContent > p {
+  max-width: 590px;
+  margin: 25px 0 32px;
+  color: rgba(246, 242, 233, 0.72);
+  font-size: 14px;
+  line-height: 2;
+}
+
+.heroSignature {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  margin-top: 100px;
+  padding-top: 22px;
+  border-top: 1px solid rgba(201, 162, 74, 0.3);
+  color: rgba(246, 242, 233, 0.5);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+/* IDENTITY */
+
+.identity {
+  background: var(--color-ivory);
+}
+
+.identityGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 100px;
+}
+
+.identityHeading h2 {
+  margin-top: 22px;
+}
+
+.identityText p {
+  margin-bottom: 19px;
+  color: var(--color-text-light);
+  font-size: 13px;
+  line-height: 2;
+}
+
+/* APPROACH */
+
+.approach {
+  padding: 100px 0;
+  background: white;
+}
+
+.approachGrid {
+  display: grid;
+  grid-template-columns: 1fr 0.85fr;
+  gap: 100px;
+  align-items: center;
+}
+
+.approachGrid h2 {
+  max-width: 550px;
+  margin-top: 22px;
+  font-family: var(--font-heading);
+  font-size: clamp(35px, 4vw, 48px);
+  font-weight: 500;
+  line-height: 1.3;
+}
+
+.approachGrid > div:first-child > p {
+  max-width: 520px;
+  margin-top: 23px;
+  color: var(--color-text-light);
+  font-size: 13px;
+  line-height: 2;
+}
+
+.textLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 25px;
+  color: var(--color-primary);
+  font-size: 12px;
+  font-weight: 800;
+  transition: 0.25s;
+}
+
+.textLink:hover {
+  gap: 15px;
+  color: #A77C2E;
+}
+
+.approachPanel {
+  position: relative;
+  min-height: 410px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 55px;
+  overflow: hidden;
+  background:
+    radial-gradient(
+      circle at 85% 15%,
+      rgba(201, 162, 74, 0.18),
+      transparent 35%
+    ),
+    var(--color-primary);
+  color: var(--color-ivory);
+}
+
+.approachPanelIcon {
+  margin-bottom: 35px;
+  color: var(--color-gold);
+}
+
+.approachPanel > span {
+  color: var(--color-gold);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 3px;
+}
+
+.approachPanel h3 {
+  max-width: 350px;
+  margin-top: 18px;
+  font-family: var(--font-heading);
+  font-size: 29px;
+  font-weight: 500;
+  line-height: 1.35;
+}
+
+.approachPanel p {
+  margin-top: 15px;
+  color: rgba(246, 242, 233, 0.65);
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.panelLine {
+  position: absolute;
+  right: -50px;
+  bottom: -50px;
+  width: 200px;
+  height: 200px;
+  border: 1px solid rgba(201, 162, 74, 0.25);
+  border-radius: 50%;
+}
+
+/* METHODOLOGY */
+
+.methodology {
+  background: var(--color-ivory);
+}
+
+.sectionHeading {
+  max-width: 750px;
+  margin-bottom: 50px;
+}
+
+.sectionHeading h2 {
+  margin-top: 22px;
+}
+
+.sectionHeading > p {
+  margin-top: 18px;
+}
+
+.methodGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+
+.methodCard {
+  min-height: 270px;
+  padding: 27px;
+  background: white;
+  border-bottom: 2px solid transparent;
+  transition: 0.3s;
+}
+
+.methodCard:hover {
+  transform: translateY(-5px);
+  border-bottom-color: var(--color-gold);
+}
+
+.methodTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: var(--color-gold);
+}
+
+.methodTop span {
+  color: var(--color-primary);
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.methodCard h3 {
+  margin-top: 32px;
+  font-family: var(--font-heading);
+  font-size: 21px;
+  font-weight: 500;
+}
+
+.methodCard p {
+  margin-top: 13px;
+  color: var(--color-text-light);
+  font-size: 12px;
+  line-height: 1.9;
+}
+
+/* VALUES */
+
+.values {
+  padding: 100px 0;
+  background: var(--color-primary);
+  color: var(--color-ivory);
+}
+
+.values .sectionHeading h2 {
+  color: var(--color-ivory);
+}
+
+.valuesGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.valueCard {
+  padding: 28px 24px;
+  border: 1px solid rgba(201, 162, 74, 0.25);
+  transition: 0.3s;
+}
+
+.valueCard:hover {
+  background: rgba(255, 255, 255, 0.04);
+  border-color: var(--color-gold);
+}
+
+.valueIcon {
+  color: var(--color-gold);
+}
+
+.valueCard h3 {
+  margin-top: 25px;
+  font-family: var(--font-heading);
+  font-size: 23px;
+  font-weight: 500;
+}
+
+.valueCard p {
+  margin-top: 12px;
+  color: rgba(246, 242, 233, 0.67);
+  font-size: 12px;
+  line-height: 1.9;
+}
+
+/* TEAM */
+
+.team {
+  background: var(--color-ivory);
+}
+
+.teamGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 100px;
+}
+
+.teamGrid h2 {
+  margin-top: 22px;
+}
+
+.teamText p {
+  margin-bottom: 18px;
+  color: var(--color-text-light);
+  font-size: 13px;
+  line-height: 2;
+}
+
+/* CTA */
+
+.cta {
+  padding: 95px 0;
+  background:
+    radial-gradient(
+      circle at 80% 50%,
+      rgba(201, 162, 74, 0.13),
+      transparent 35%
+    ),
+    var(--color-primary-dark);
+  color: var(--color-ivory);
+  text-align: center;
+}
+
+.cta h2 {
+  max-width: 780px;
+  margin: 25px auto;
+  font-family: var(--font-heading);
+  font-size: clamp(36px, 4.5vw, 56px);
+  font-weight: 500;
+  line-height: 1.25;
+}
+
+.cta h2 span {
+  color: var(--color-gold);
+  font-style: italic;
+}
+
+.cta p {
+  max-width: 570px;
+  margin: 0 auto 30px;
+  color: rgba(246, 242, 233, 0.7);
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 950px) {
+  .identityGrid,
+  .approachGrid,
+  .teamGrid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .methodGrid,
+  .valuesGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .heroContent {
+    margin-top: 75px;
+  }
+
+  .heroSignature {
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 70px;
+  }
+
+  .approachPanel {
+    min-height: 350px;
+    padding: 35px;
+  }
+
+  .methodGrid,
+  .valuesGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .methodCard {
+    min-height: 220px;
+  }
+
+  .cta {
+    padding: 75px 0;
+  }
+}

@@ -1,0 +1,264 @@
+
+.hero {
+  padding: 100px 0 75px;
+  background: var(--color-primary-dark);
+  color: var(--color-ivory);
+}
+
+.hero h1 {
+  max-width: 850px;
+  margin-top: 25px;
+  font-family: var(--font-heading);
+  font-size: clamp(42px, 6vw, 70px);
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.hero h1 span {
+  color: var(--color-gold);
+  font-style: italic;
+}
+
+.hero > div > p {
+  max-width: 590px;
+  margin-top: 23px;
+  color: rgba(246, 242, 233, 0.7);
+  font-size: 14px;
+  line-height: 2;
+}
+
+.breadcrumb {
+  display: flex;
+  gap: 12px;
+  margin-top: 45px;
+  color: rgba(246, 242, 233, 0.55);
+  font-size: 11px;
+}
+
+.breadcrumb a:hover {
+  color: var(--color-gold);
+}
+
+/* FEATURED */
+
+.featured {
+  background: var(--color-ivory);
+}
+
+.sectionHeading {
+  max-width: 720px;
+  margin-bottom: 45px;
+}
+
+.sectionHeading h2 {
+  margin-top: 20px;
+}
+
+.featuredCard {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background: white;
+  overflow: hidden;
+}
+
+.featuredImage {
+  position: relative;
+  display: block;
+  min-height: 400px;
+  overflow: hidden;
+}
+
+.featuredImage img,
+.articleImage img {
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.featuredImage:hover img,
+.articleImage:hover img {
+  transform: scale(1.04);
+}
+
+.featuredContent {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 55px;
+}
+
+.category {
+  color: #9A762F;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.8px;
+  text-transform: uppercase;
+}
+
+.featuredContent h3 {
+  margin-top: 20px;
+  font-family: var(--font-heading);
+  font-size: 34px;
+  font-weight: 500;
+  line-height: 1.3;
+}
+
+.featuredContent h3 a:hover,
+.articleBody h3 a:hover {
+  color: #9A762F;
+}
+
+.featuredContent > p {
+  margin-top: 18px;
+  color: var(--color-text-light);
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.articleMeta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin-top: 24px;
+  color: var(--color-text-light);
+  font-size: 10px;
+}
+
+.articleMeta span {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.readLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  width: fit-content;
+  margin-top: 28px;
+  color: var(--color-primary);
+  font-size: 11px;
+  font-weight: 800;
+  transition: 0.25s;
+}
+
+.readLink:hover {
+  gap: 15px;
+  color: #9A762F;
+}
+
+/* ARTICLES */
+
+.articles {
+  background: white;
+}
+
+.articleGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.articleCard {
+  background: var(--color-ivory);
+  transition: transform 0.3s ease;
+}
+
+.articleCard:hover {
+  transform: translateY(-5px);
+}
+
+.articleImage {
+  position: relative;
+  display: block;
+  height: 230px;
+  overflow: hidden;
+}
+
+.articleBody {
+  padding: 28px;
+}
+
+.articleBody h3 {
+  margin-top: 17px;
+  font-family: var(--font-heading);
+  font-size: 23px;
+  font-weight: 500;
+  line-height: 1.35;
+}
+
+.articleBody > p {
+  margin-top: 13px;
+  color: var(--color-text-light);
+  font-size: 12px;
+  line-height: 1.9;
+}
+
+.articleBody .articleMeta {
+  margin-top: 17px;
+}
+
+/* CTA */
+
+.cta {
+  padding: 90px 0;
+  background: var(--color-primary);
+  color: var(--color-ivory);
+  text-align: center;
+}
+
+.cta h2 {
+  max-width: 760px;
+  margin: 22px auto;
+  font-family: var(--font-heading);
+  font-size: clamp(35px, 4.5vw, 53px);
+  font-weight: 500;
+  line-height: 1.25;
+}
+
+.cta p {
+  max-width: 570px;
+  margin: 0 auto 30px;
+  color: rgba(246, 242, 233, 0.7);
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+@media (max-width: 900px) {
+  .featuredCard {
+    grid-template-columns: 1fr;
+  }
+
+  .featuredImage {
+    min-height: 350px;
+  }
+
+  .articleGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .hero {
+    padding: 75px 0 55px;
+  }
+
+  .featuredImage {
+    min-height: 260px;
+  }
+
+  .featuredContent {
+    padding: 30px;
+  }
+
+  .featuredContent h3 {
+    font-size: 28px;
+  }
+
+  .articleGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .articleImage {
+    height: 240px;
+  }
+}

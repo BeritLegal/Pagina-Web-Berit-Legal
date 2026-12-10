@@ -1,0 +1,445 @@
+
+.contactPage {
+  background: var(--color-background, #f8f6f0);
+  color: var(--color-text, #1d2924);
+}
+
+/* HERO */
+
+.hero {
+  position: relative;
+  min-height: 430px;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  padding: 90px max(7%, calc((100% - 1200px) / 2));
+  background: #142c23;
+  color: #f8f6f0;
+}
+
+.heroOverlay {
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(
+      circle at 85% 20%,
+      rgba(184, 155, 91, 0.16),
+      transparent 35%
+    ),
+    linear-gradient(110deg, #142c23, #1d3b2e);
+}
+
+.heroContent {
+  position: relative;
+  z-index: 1;
+  max-width: 720px;
+}
+
+.eyebrow {
+  display: inline-block;
+  margin-bottom: 18px;
+  color: #b99b5e;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.hero h1 {
+  margin: 0;
+  font-family: var(--font-heading, Georgia, serif);
+  font-size: clamp(2.7rem, 5vw, 4.4rem);
+  font-weight: 500;
+  line-height: 1.12;
+}
+
+.hero h1 span,
+.sectionHeading h2 span,
+.locationContent h2 span,
+.socialSection h2 span {
+  color: #b99b5e;
+}
+
+.heroContent > p {
+  max-width: 620px;
+  margin: 25px 0 30px;
+  color: rgba(248, 246, 240, 0.78);
+  font-size: 1rem;
+  line-height: 1.8;
+}
+
+.heroActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.primaryButton {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 21px;
+  background: #b99b5e;
+  color: #142c23;
+  text-decoration: none;
+  font-size: 0.88rem;
+  font-weight: 700;
+  transition: background 0.25s ease;
+}
+
+.primaryButton:hover {
+  background: #d0b579;
+}
+
+.heroDecoration {
+  position: absolute;
+  right: 9%;
+  bottom: -160px;
+  width: 360px;
+  height: 360px;
+  border: 1px solid rgba(185, 155, 94, 0.3);
+  border-radius: 50%;
+}
+
+.heroDecoration::before,
+.heroDecoration::after {
+  position: absolute;
+  content: "";
+  border: 1px solid rgba(185, 155, 94, 0.2);
+  border-radius: 50%;
+}
+
+.heroDecoration::before {
+  inset: 35px;
+}
+
+.heroDecoration::after {
+  inset: 75px;
+}
+
+/* CANALES */
+
+.contactSection {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 100px 30px;
+}
+
+.sectionHeading {
+  max-width: 650px;
+  margin: 0 auto 55px;
+  text-align: center;
+}
+
+.sectionHeading h2,
+.locationContent h2,
+.socialSection h2 {
+  margin: 0;
+  font-family: var(--font-heading, Georgia, serif);
+  font-size: clamp(2rem, 3.5vw, 3rem);
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.sectionHeading p,
+.socialSection p {
+  margin-top: 18px;
+  color: #747b75;
+  font-size: 0.95rem;
+  line-height: 1.8;
+}
+
+.channelsGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 25px;
+  max-width: 850px;
+  margin: 0 auto;
+}
+
+.channelCard {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 35px;
+  border: 1px solid #e7e2d7;
+  background: #fffefa;
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease;
+}
+
+.channelCard:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(20, 44, 35, 0.07);
+}
+
+.iconWrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 54px;
+  height: 54px;
+  margin-bottom: 24px;
+  background: #edf0e9;
+  color: #1d3b2e;
+}
+
+.channelCard h3 {
+  margin: 0 0 10px;
+  font-family: var(--font-heading, Georgia, serif);
+  font-size: 1.5rem;
+  font-weight: 500;
+}
+
+.channelCard > p {
+  min-height: 50px;
+  margin: 0;
+  color: #777d77;
+  font-size: 0.9rem;
+  line-height: 1.7;
+}
+
+.channelValue {
+  margin-top: 22px;
+  color: #1d3b2e;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.channelLink,
+.pendingLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  margin-top: 20px;
+  color: #9b7b3e;
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.channelLink:hover {
+  color: #142c23;
+}
+
+.pendingLink {
+  color: #99958b;
+  font-size: 0.8rem;
+}
+
+/* UBICACIÓN Y COBERTURA */
+
+.locationSection {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 35px;
+  max-width: 1200px;
+  margin: 0 auto 100px;
+  padding: 55px;
+  background: #142c23;
+  color: #f8f6f0;
+}
+
+.locationContent {
+  display: flex;
+  align-items: flex-start;
+  gap: 25px;
+}
+
+.locationIcon {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  width: 55px;
+  height: 55px;
+  background: rgba(185, 155, 94, 0.15);
+  color: #b99b5e;
+}
+
+.locationContent h2 {
+  max-width: 550px;
+  font-size: clamp(1.8rem, 3vw, 2.5rem);
+}
+
+.locationContent p {
+  max-width: 520px;
+  margin: 16px 0 0;
+  color: rgba(248, 246, 240, 0.7);
+  font-size: 0.9rem;
+  line-height: 1.8;
+}
+
+.locationBadge {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+  padding: 14px 18px;
+  border: 1px solid rgba(185, 155, 94, 0.4);
+  color: #e3d5b4;
+  font-size: 0.8rem;
+}
+
+.locationBadge span {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #b99b5e;
+}
+
+/* REDES SOCIALES */
+
+.socialSection {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 30px 100px;
+}
+
+.socialSection > div:first-child {
+  max-width: 550px;
+}
+
+.socialSection p {
+  max-width: 490px;
+}
+
+.socialLinks {
+  display: flex;
+  flex-direction: column;
+  width: 280px;
+  gap: 12px;
+}
+
+.socialButton {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  min-height: 55px;
+  padding: 12px 16px;
+  border: 1px solid #e7e2d7;
+  background: #fffefa;
+  color: #1d3b2e;
+  font-size: 0.87rem;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.socialButton > svg:last-child {
+  margin-left: auto;
+  color: #a68a50;
+}
+
+.socialButton:hover:not(.socialDisabled) {
+  border-color: #b99b5e;
+  background: #f1eee5;
+}
+
+.socialDisabled {
+  color: #9a9b94;
+  cursor: default;
+}
+
+.comingSoon {
+  margin-left: auto;
+  color: #a49f92;
+  font-size: 0.7rem;
+  font-weight: 400;
+}
+
+/* PRIVACIDAD */
+
+.privacyNote {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 0 30px 65px;
+  color: #777d77;
+}
+
+.privacyNote svg {
+  flex-shrink: 0;
+  color: #9b7b3e;
+}
+
+.privacyNote p {
+  margin: 0;
+  font-size: 0.8rem;
+  line-height: 1.8;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 850px) {
+  .locationSection,
+  .socialSection {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .locationSection {
+    margin-right: 20px;
+    margin-left: 20px;
+    padding: 35px;
+  }
+
+  .socialLinks {
+    width: 100%;
+    max-width: 450px;
+  }
+}
+
+@media (max-width: 600px) {
+  .hero {
+    min-height: 400px;
+    padding: 75px 25px;
+  }
+
+  .heroDecoration {
+    right: -180px;
+    width: 300px;
+    height: 300px;
+  }
+
+  .contactSection {
+    padding: 75px 20px;
+  }
+
+  .sectionHeading {
+    margin-bottom: 35px;
+  }
+
+  .channelsGrid {
+    grid-template-columns: 1fr;
+    gap: 17px;
+  }
+
+  .channelCard {
+    padding: 28px;
+  }
+
+  .locationSection {
+    margin-bottom: 75px;
+    padding: 28px 22px;
+  }
+
+  .locationContent {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .socialSection {
+    padding: 0 20px 75px;
+  }
+
+  .privacyNote {
+    padding: 0 20px 45px;
+  }
+}

@@ -1,0 +1,131 @@
+
+.legalPage {
+  background: var(--color-background, #f8f7f3);
+  min-height: 100vh;
+}
+
+.container {
+  width: min(100% - 48px, 1000px);
+  margin: 0 auto;
+}
+
+.hero {
+  background: var(--color-primary, #123b32);
+  color: #fff;
+  padding: 90px 0 80px;
+}
+
+.eyebrow {
+  display: inline-block;
+  color: var(--color-gold, #c6a45c);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+}
+
+.hero h1 {
+  max-width: 780px;
+  font-family: var(--font-heading, Georgia, serif);
+  font-size: clamp(2.2rem, 5vw, 3.5rem);
+  line-height: 1.15;
+  font-weight: 500;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  max-width: 650px;
+  color: rgba(255, 255, 255, 0.8);
+  font-size: 1.05rem;
+  line-height: 1.8;
+}
+
+.contentSection {
+  padding: 75px 0 100px;
+}
+
+.document {
+  background: #fff;
+  padding: 55px;
+  border: 1px solid #e8e5dc;
+  border-radius: 4px;
+}
+
+.updated {
+  color: #777;
+  font-size: 0.85rem;
+  margin-bottom: 40px;
+}
+
+.document h2 {
+  color: var(--color-primary, #123b32);
+  font-family: var(--font-heading, Georgia, serif);
+  font-size: 1.4rem;
+  font-weight: 600;
+  margin: 38px 0 14px;
+}
+
+.document h2:first-of-type {
+  margin-top: 0;
+}
+
+.document p,
+.document li {
+  color: #555;
+  font-size: 0.98rem;
+  line-height: 1.9;
+}
+
+.document p {
+  margin-bottom: 16px;
+}
+
+.document ul {
+  padding-left: 24px;
+  margin: 12px 0 20px;
+}
+
+.document li {
+  padding-left: 5px;
+  margin-bottom: 8px;
+}
+
+.document a {
+  color: var(--color-primary, #123b32);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.notice {
+  background: #f7f4eb;
+  border-left: 3px solid var(--color-gold, #c6a45c);
+  color: #5b5548;
+  padding: 22px 25px;
+  margin-top: 45px;
+  font-size: 0.92rem;
+  line-height: 1.8;
+}
+
+@media (max-width: 768px) {
+  .hero {
+    padding: 65px 0 55px;
+  }
+
+  .contentSection {
+    padding: 45px 0 65px;
+  }
+
+  .document {
+    padding: 30px 22px;
+  }
+
+  .document h2 {
+    font-size: 1.25rem;
+  }
+
+  .document p,
+  .document li {
+    font-size: 0.93rem;
+  }
+}
