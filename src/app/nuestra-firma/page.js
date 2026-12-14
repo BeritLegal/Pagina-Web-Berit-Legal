@@ -233,17 +233,18 @@ export default function OurFirmPage() {
 
         <div className={styles.meaningBadge}>
           <div className={styles.meaningBadgeTop}>
-            <span>BERIT</span>
-            <Scale size={27} strokeWidth={1.3} />
-          </div>
+  <span>+5 AÑOS</span>
+  <Scale size={27} strokeWidth={1.3} />
+</div>
 
-          <strong>
-            Un compromiso basado en la confianza.
-          </strong>
+<strong>
+  De servicio y experiencia jurídica.
+</strong>
 
-          <p>
-            Responsabilidad, criterio y acompañamiento jurídico.
-          </p>
+<p>
+  Una trayectoria construida sobre el compromiso,
+  la responsabilidad y la confianza.
+</p>
         </div>
 
         <div className={styles.meaningCaption}>
