@@ -8,24 +8,26 @@ import {
   Handshake,
   Eye,
   Target,
-  Users,
   FileCheck,
   MessageCircle,
 } from "lucide-react";
 
+import Reveal from "../../components/animations/Reveal";
+import Stagger from "../../components/animations/Stagger";
+
 import styles from "./firma.module.css";
 
 export const metadata = {
-  title: "Nuestra Firma Jurídica",
+  title: "Nuestra Firma | BERIT LEGAL S.A.S.",
   description:
-    "Conoce BERIT LEGAL, firma especializada en gestión, negociación y recuperación de cartera empresarial. Conoce nuestro enfoque jurídico y metodología de trabajo.",
+    "Conoce BERIT LEGAL S.A.S., firma de abogados con servicios de asesoría jurídica, litigio y recuperación de cartera empresarial en Colombia.",
   alternates: {
     canonical: "/nuestra-firma",
   },
   openGraph: {
-    title: "Nuestra Firma Jurídica | BERIT LEGAL",
+    title: "Nuestra Firma | BERIT LEGAL S.A.S.",
     description:
-      "Conoce nuestro enfoque jurídico, metodología y principios para la gestión y recuperación de cartera empresarial en Colombia.",
+      "Conoce nuestra visión, enfoque jurídico y compromiso con la asesoría, el litigio y la recuperación de cartera en Colombia.",
     url: "/nuestra-firma",
     type: "website",
   },
@@ -36,25 +38,25 @@ const values = [
     icon: ShieldCheck,
     title: "Responsabilidad",
     description:
-      "Asumimos cada gestión con seriedad, atención al detalle y respeto por las obligaciones y derechos de las partes.",
+      "Asumimos cada asunto con seriedad, compromiso y atención a sus particularidades, procurando actuar con diligencia en cada etapa.",
   },
   {
     icon: Eye,
     title: "Transparencia",
     description:
-      "Promovemos una comunicación clara y actuaciones fundamentadas en información verificable.",
+      "Promovemos relaciones profesionales basadas en información clara, comunicación honesta y expectativas realistas.",
   },
   {
     icon: Handshake,
     title: "Compromiso",
     description:
-      "Trabajamos con dedicación en la gestión de cada obligación y en la búsqueda de alternativas adecuadas.",
+      "Acompañamos a nuestros clientes con dedicación, buscando comprender sus necesidades y atender cada asunto con profesionalismo.",
   },
   {
     icon: Scale,
-    title: "Legalidad",
+    title: "Ética y legalidad",
     description:
-      "Orientamos nuestras actuaciones conforme al marco jurídico aplicable y a los principios que regulan la actividad.",
+      "Orientamos nuestra actividad por el respeto al ordenamiento jurídico, los principios éticos y los deberes propios del ejercicio profesional.",
   },
 ];
 
@@ -62,30 +64,30 @@ const methodology = [
   {
     number: "01",
     icon: FileCheck,
-    title: "Conocimiento del caso",
+    title: "Escucha y conocimiento",
     description:
-      "Conocemos las necesidades de la organización y revisamos la información disponible sobre las obligaciones.",
+      "Conocemos las necesidades del cliente, comprendemos los antecedentes y recopilamos la información relevante para entender cada situación jurídica.",
   },
   {
     number: "02",
     icon: Target,
-    title: "Análisis y estrategia",
+    title: "Análisis jurídico",
     description:
-      "Evaluamos las características de la cartera para identificar alternativas de gestión acordes con cada situación.",
+      "Estudiamos las circunstancias del caso, identificamos el marco normativo aplicable y evaluamos las alternativas jurídicas disponibles.",
   },
   {
     number: "03",
-    icon: MessageCircle,
-    title: "Gestión y acompañamiento",
+    icon: Scale,
+    title: "Estrategia y actuación",
     description:
-      "Desarrollamos las actuaciones de gestión y comunicación que correspondan, de acuerdo con el alcance del servicio.",
+      "Definimos una ruta de trabajo y desarrollamos las actuaciones de asesoría, gestión o representación que correspondan.",
   },
   {
     number: "04",
-    icon: Users,
-    title: "Seguimiento",
+    icon: MessageCircle,
+    title: "Seguimiento y comunicación",
     description:
-      "Realizamos seguimiento a las gestiones y compromisos para mantener una visión organizada del proceso.",
+      "Mantenemos informado al cliente sobre el desarrollo de las gestiones y los avances relevantes de su asunto.",
   },
 ];
 
@@ -94,39 +96,68 @@ export default function OurFirmPage() {
     <>
       {/* HERO */}
       <section className={styles.hero}>
+        <div className={styles.heroGlow} />
         <div className="container">
-          <div className={styles.breadcrumb}>
-            <Link href="/">Inicio</Link>
-            <span>/</span>
-            <span>Nuestra firma</span>
-          </div>
+          <Reveal direction="down" distance={18} duration={0.8}>
+            <div className={styles.breadcrumb}>
+              <Link href="/">Inicio</Link>
+              <span>/</span>
+              <span>Nuestra firma</span>
+            </div>
+          </Reveal>
 
           <div className={styles.heroContent}>
-            <span className="section-label">
-              Conoce BERIT LEGAL
-            </span>
+            <Reveal direction="up" distance={45} duration={1}>
+              <span className="section-label">
+                Conoce BERIT LEGAL
+              </span>
+            </Reveal>
 
-            <h1>
-              Solidez jurídica.
-              <span> Gestión estratégica.</span>
-            </h1>
+            <Reveal
+              direction="up"
+              distance={65}
+              delay={0.12}
+              duration={1.15}
+            >
+              <h1>
+                Solidez jurídica.
+                <span> Gestión estratégica.</span>
+              </h1>
+            </Reveal>
 
-            <p>
-              Somos una firma orientada a la gestión y recuperación
-              de cartera, con un enfoque profesional que integra
-              análisis, estrategia y acompañamiento jurídico.
-            </p>
+            <Reveal
+              direction="up"
+              distance={35}
+              delay={0.25}
+              duration={0.95}
+            >
+              <p>
+                Somos una firma de abogados que integra conocimiento
+                jurídico, análisis estratégico y acompañamiento profesional
+                para ofrecer soluciones en asesoría, litigio y recuperación
+                de cartera.
+              </p>
+            </Reveal>
 
-            <Link href="/contacto" className="btn btn-primary">
-              Hablemos de tu empresa
-              <ArrowUpRight size={17} />
-            </Link>
+            <Reveal
+              direction="up"
+              distance={25}
+              delay={0.38}
+              duration={0.9}
+            >
+              <Link href="/contacto" className="btn btn-primary">
+                Hablemos de tu empresa
+                <ArrowUpRight size={17} />
+              </Link>
+            </Reveal>
           </div>
 
-          <div className={styles.heroSignature}>
-            <span>BERIT LEGAL</span>
-            <span>GESTIÓN Y RECUPERACIÓN DE CARTERA</span>
-          </div>
+          <Reveal direction="up" distance={25} delay={0.45}>
+            <div className={styles.heroSignature}>
+              <span>BERIT LEGAL</span>
+              <span>ASESORÍA · LITIGIO · RECUPERACIÓN DE CARTERA</span>
+            </div>
+          </Reveal>
         </div>
       </section>
 
@@ -134,40 +165,57 @@ export default function OurFirmPage() {
       <section className={`${styles.identity} section`}>
         <div className="container">
           <div className={styles.identityGrid}>
-            <div className={styles.identityHeading}>
+            <Reveal
+              direction="left"
+              distance={65}
+              duration={1.05}
+              className={styles.identityHeading}
+            >
               <span className="section-label">
                 Nuestra identidad
               </span>
 
               <h2 className="section-title">
-                Una gestión enfocada en proteger y recuperar el valor
-                de las obligaciones.
+                Una firma jurídica comprometida con soluciones integrales.
               </h2>
-            </div>
 
-            <div className={styles.identityText}>
-              <p>
-                BERIT LEGAL nace con el propósito de ofrecer
-                soluciones orientadas a la gestión, negociación
-                y recuperación de cartera para empresas y
-                organizaciones en Colombia.
+              <div className={styles.identityDecoration} />
+            </Reveal>
+
+            <Stagger
+              className={styles.identityText}
+              selector=".identity-paragraph"
+              direction="up"
+              distance={35}
+              duration={0.9}
+              stagger={0.2}
+              scale={0.99}
+            >
+              <p className="identity-paragraph">
+                BERIT LEGAL S.A.S. es una firma de abogados que ofrece
+                servicios jurídicos orientados a atender las necesidades
+                de personas, empresas y organizaciones. Nuestro trabajo
+                integra asesoría legal, representación judicial y gestión
+                estratégica de asuntos jurídicos.
               </p>
 
-              <p>
-                Entendemos que una cartera bien gestionada es
-                importante para la estabilidad y el desarrollo
-                de cualquier organización. Por eso, buscamos
-                abordar cada situación desde sus particularidades,
-                considerando tanto las alternativas de gestión
-                como el marco jurídico aplicable.
+              <p className="identity-paragraph">
+                Contamos con dos líneas principales de trabajo: la
+                prestación de servicios jurídicos en distintas áreas
+                del derecho y la gestión especializada de recuperación
+                de cartera empresarial. Cada una requiere análisis,
+                conocimiento normativo y una estrategia acorde con
+                las particularidades del caso.
               </p>
 
-              <p>
-                Nuestro enfoque combina organización, comunicación
-                y análisis para desarrollar procesos estructurados
-                y acordes con las necesidades de cada cliente.
+              <p className="identity-paragraph">
+                Entendemos el ejercicio del derecho como una labor que
+                exige responsabilidad, criterio y compromiso. Por eso,
+                buscamos construir relaciones profesionales basadas
+                en la confianza, la comunicación transparente y el
+                acompañamiento durante cada proceso.
               </p>
-            </div>
+            </Stagger>
           </div>
         </div>
       </section>
@@ -176,49 +224,71 @@ export default function OurFirmPage() {
       <section className={styles.approach}>
         <div className="container">
           <div className={styles.approachGrid}>
-            <div>
+            <Reveal
+              direction="left"
+              distance={65}
+              duration={1}
+              className={styles.approachContent}
+            >
               <span className="section-label">
                 Nuestro enfoque
               </span>
 
               <h2>
-                Cada obligación requiere una estrategia adecuada.
+                Cada asunto jurídico merece una estrategia propia.
               </h2>
 
               <p>
-                No todas las obligaciones presentan las mismas
-                condiciones. Por eso, consideramos importante
-                analizar cada caso antes de definir las acciones
-                de gestión correspondientes.
+                En BERIT LEGAL entendemos que cada situación tiene
+                circunstancias, necesidades y particularidades
+                diferentes. Por eso, abordamos cada asunto mediante
+                un análisis jurídico que permite identificar el
+                contexto, evaluar las alternativas disponibles y
+                establecer una ruta de actuación adecuada.
               </p>
-
-              <Link
-                href="/servicios"
-                className={styles.textLink}
-              >
-                Conoce nuestros servicios
-                <ArrowRight size={17} />
-              </Link>
-            </div>
-
-            <div className={styles.approachPanel}>
-              <div className={styles.approachPanelIcon}>
-                <Scale size={45} strokeWidth={1.2} />
-              </div>
-
-              <span>BERIT LEGAL</span>
-
-              <h3>
-                Análisis, criterio jurídico y gestión organizada.
-              </h3>
 
               <p>
-                Una visión integral de los procesos de recuperación
-                de cartera.
+                Nuestro ejercicio profesional integra conocimiento
+                jurídico, planeación y comunicación permanente,
+                procurando que cada cliente comprenda las actuaciones
+                y alternativas relacionadas con su caso.
               </p>
 
-              <div className={styles.panelLine} />
-            </div>
+              <Link href="/contacto" className={styles.textLink}>
+                Conversemos sobre tu caso
+                <ArrowRight size={17} />
+              </Link>
+            </Reveal>
+
+            <Reveal
+              direction="right"
+              distance={75}
+              duration={1.15}
+              delay={0.12}
+              className={styles.approachPanelWrapper}
+            >
+              <div className={styles.approachPanel}>
+                <div className={styles.approachPanelOrb} />
+                <div className={styles.approachPanelIcon}>
+                  <Scale size={45} strokeWidth={1.2} />
+                </div>
+
+                <span>BERIT LEGAL</span>
+
+                <h3>
+                  Conocimiento jurídico, análisis y estrategia.
+                </h3>
+
+                <p>
+                  Una visión profesional orientada a comprender
+                  cada situación y desarrollar alternativas
+                  jurídicas acordes con sus particularidades.
+                </p>
+
+                <div className={styles.panelLine} />
+                <div className={styles.panelCorner} />
+              </div>
+            </Reveal>
           </div>
         </div>
       </section>
@@ -226,68 +296,106 @@ export default function OurFirmPage() {
       {/* METODOLOGÍA */}
       <section className={`${styles.methodology} section`}>
         <div className="container">
-          <div className={styles.sectionHeading}>
-            <span className="section-label">
-              Nuestra metodología
-            </span>
+          <Reveal direction="up" distance={40} duration={0.9}>
+            <div className={styles.sectionHeading}>
+              <span className="section-label">
+                Nuestra metodología
+              </span>
 
-            <h2 className="section-title">
-              Una ruta de trabajo organizada y orientada a resultados.
-            </h2>
+              <h2 className="section-title">
+                Un acompañamiento jurídico estructurado en cada etapa.
+              </h2>
 
-            <p className="section-description">
-              Desarrollamos cada proceso mediante etapas que
-              permiten comprender las obligaciones, establecer
-              estrategias y realizar seguimiento a la gestión.
-            </p>
-          </div>
+              <p className="section-description">
+                Abordamos cada asunto mediante un proceso que integra
+                conocimiento, análisis, estrategia y seguimiento,
+                procurando una atención organizada y acorde con las
+                necesidades de cada cliente.
+              </p>
+            </div>
+          </Reveal>
 
-          <div className={styles.methodGrid}>
+          <Stagger
+            className={styles.methodGrid}
+            selector=".method-card-item"
+            direction="up"
+            distance={65}
+            duration={1}
+            stagger={0.17}
+            scale={0.94}
+          >
             {methodology.map((step) => {
               const Icon = step.icon;
 
               return (
                 <article
                   key={step.number}
-                  className={styles.methodCard}
+                  className={`${styles.methodCard} method-card-item`}
                 >
                   <div className={styles.methodTop}>
                     <span>{step.number}</span>
                     <Icon size={27} strokeWidth={1.4} />
                   </div>
 
+                  <div className={styles.methodAccent} />
+
                   <h3>{step.title}</h3>
 
                   <p>{step.description}</p>
+
+                  <span className={styles.methodCardNumber}>
+                    {step.number}
+                  </span>
                 </article>
               );
             })}
-          </div>
+          </Stagger>
         </div>
       </section>
 
       {/* VALORES */}
       <section className={styles.values}>
         <div className="container">
-          <div className={styles.sectionHeading}>
-            <span className="section-label">
-              Nuestros principios
-            </span>
+          <Reveal direction="up" distance={40} duration={0.9}>
+            <div className={styles.sectionHeading}>
+              <span className="section-label">
+                Nuestros principios
+              </span>
 
-            <h2 className="section-title">
-              Los principios que orientan nuestra gestión.
-            </h2>
-          </div>
+              <h2 className="section-title">
+                Los principios que dan sentido a nuestro ejercicio profesional.
+              </h2>
 
-          <div className={styles.valuesGrid}>
-            {values.map((value) => {
+              <p className="section-description">
+                Creemos que el ejercicio del derecho exige más que
+                conocimiento jurídico. Requiere responsabilidad,
+                transparencia y respeto por quienes confían en
+                nuestro trabajo.
+              </p>
+            </div>
+          </Reveal>
+
+          <Stagger
+            className={styles.valuesGrid}
+            selector=".value-card-item"
+            direction="up"
+            distance={55}
+            duration={0.95}
+            stagger={0.16}
+            scale={0.95}
+          >
+            {values.map((value, index) => {
               const Icon = value.icon;
 
               return (
                 <article
                   key={value.title}
-                  className={styles.valueCard}
+                  className={`${styles.valueCard} value-card-item`}
                 >
+                  <span className={styles.valueIndex}>
+                    0{index + 1}
+                  </span>
+
                   <div className={styles.valueIcon}>
                     <Icon size={29} strokeWidth={1.4} />
                   </div>
@@ -295,74 +403,134 @@ export default function OurFirmPage() {
                   <h3>{value.title}</h3>
 
                   <p>{value.description}</p>
+
+                  <div className={styles.valueCardLine} />
                 </article>
               );
             })}
-          </div>
+          </Stagger>
         </div>
       </section>
 
-      {/* EQUIPO */}
+      {/* ACOMPAÑAMIENTO JURÍDICO */}
       <section className={`${styles.team} section`}>
         <div className="container">
           <div className={styles.teamGrid}>
-            <div>
+            <Reveal
+              direction="left"
+              distance={60}
+              duration={1}
+            >
               <span className="section-label">
-  Acompañamiento jurídico
-</span>
+                Acompañamiento jurídico
+              </span>
 
-<h2 className="section-title">
-  Criterio jurídico al servicio de cada proceso.
-</h2>
-            </div>
+              <h2 className="section-title">
+                Cercanía profesional y criterio jurídico en cada asunto.
+              </h2>
 
-            <div className={styles.teamText}>
-              <p>
-  El componente jurídico es fundamental en los procesos de
-  recuperación de cartera. Por ello, BERIT LEGAL orienta
-  cada gestión mediante el análisis de las obligaciones y
-  la identificación de las alternativas legales procedentes.
-</p>
+              <div className={styles.teamDecoration}>
+                <span>BERIT</span>
+              </div>
+            </Reveal>
 
-<p>
-  Nuestro enfoque busca ofrecer un acompañamiento profesional,
-  cercano y organizado, teniendo en cuenta las particularidades
-  de cada cliente y de las obligaciones objeto de gestión.
-</p>
+            <Stagger
+              className={styles.teamText}
+              selector=".team-paragraph"
+              direction="up"
+              distance={35}
+              duration={0.9}
+              stagger={0.18}
+            >
+              <p className="team-paragraph">
+                En BERIT LEGAL consideramos que una adecuada
+                atención jurídica comienza por comprender a
+                cada cliente, sus circunstancias y los objetivos
+                que busca alcanzar.
+              </p>
 
-              <Link
-                href="/contacto"
-                className={styles.textLink}
-              >
-                Contactar con la firma
+              <p className="team-paragraph">
+                Por eso, procuramos ofrecer un acompañamiento
+                profesional basado en el análisis de cada caso,
+                la comunicación clara y la definición de actuaciones
+                acordes con las necesidades jurídicas identificadas.
+              </p>
+
+              <p className="team-paragraph">
+                Nuestro compromiso es mantener una relación
+                profesional transparente, en la que el cliente
+                conozca el desarrollo de su asunto y cuente con
+                información sobre las gestiones realizadas.
+              </p>
+
+              <Link href="/contacto" className={styles.textLink}>
+                Conoce nuestros canales de atención
                 <ArrowRight size={17} />
               </Link>
-            </div>
+            </Stagger>
           </div>
         </div>
       </section>
 
       {/* CTA */}
       <section className={styles.cta}>
+        <div className={styles.ctaGlow} />
+        <div className={styles.ctaPattern} />
+
         <div className="container">
-          <span className="section-label">
-            BERIT LEGAL · COLOMBIA
-          </span>
+          <Reveal direction="up" distance={35} duration={0.9}>
+            <span className="section-label">
+              Hablemos de su caso
+            </span>
+          </Reveal>
 
-          <h2>
-            Tu cartera merece una gestión
-            <span> profesional y estratégica.</span>
-          </h2>
+          <Reveal
+            direction="up"
+            distance={55}
+            delay={0.12}
+            duration={1.05}
+          >
+            <h2>
+              El respaldo jurídico que necesita para avanzar con
+              <span> confianza.</span>
+            </h2>
+          </Reveal>
 
-          <p>
-            Conoce nuestras alternativas de gestión y conversemos
-            sobre las necesidades de tu organización.
-          </p>
+          <Reveal
+            direction="up"
+            distance={35}
+            delay={0.25}
+            duration={0.95}
+          >
+            <p>
+              Cuéntenos qué necesita. En BERIT LEGAL estamos
+              preparados para conocer su situación y orientarle
+              sobre las alternativas jurídicas disponibles.
+            </p>
+          </Reveal>
 
-          <Link href="/contacto" className="btn btn-primary">
-            Contactar con BERIT LEGAL
-            <ArrowRight size={17} />
-          </Link>
+          <Reveal
+            direction="up"
+            distance={25}
+            delay={0.38}
+            duration={0.9}
+          >
+            <div className={`hero-actions ${styles.ctaActions}`}>
+              <Link href="/contacto" className="btn btn-primary">
+                Contactar con la firma
+                <ArrowRight size={17} />
+              </Link>
+
+              <a
+                href="https://wa.me/573225977863"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn btn-outline"
+              >
+                Hablar por WhatsApp
+              </a>
+            </div>
+          </Reveal>
         </div>
       </section>
     </>

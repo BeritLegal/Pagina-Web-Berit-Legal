@@ -17,6 +17,7 @@
 
   --font-heading: var(--font-playfair), Georgia, serif;
   --font-body: var(--font-manrope), Arial, sans-serif;
+  --font-editorial: var(--font-cormorant), Georgia, serif;
 
   --container-width: 1200px;
   --header-height: 86px;

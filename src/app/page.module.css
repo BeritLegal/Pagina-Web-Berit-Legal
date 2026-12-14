@@ -1,5 +1,13 @@
 
-/* HERO */
+/* =========================================================
+   BERIT LEGAL — HOME PAGE
+   Identidad: verde esmeralda, dorado y marfil
+========================================================= */
+
+
+/* =========================================================
+   01. HERO
+========================================================= */
 
 .hero {
   position: relative;
@@ -7,14 +15,37 @@
   display: flex;
   align-items: center;
   overflow: hidden;
+  isolation: isolate;
   background:
     radial-gradient(
       ellipse at 80% 45%,
-      rgba(201, 162, 74, 0.12),
+      rgba(201, 162, 74, 0.15),
       transparent 35%
     ),
-    linear-gradient(110deg, #001a11 0%, #003222 65%, #001a11 100%);
+    linear-gradient(
+      110deg,
+      #001a11 0%,
+      #003222 65%,
+      #001a11 100%
+    );
   color: var(--color-ivory);
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  opacity: 0.18;
+  background-image:
+    linear-gradient(
+      90deg,
+      transparent 49.9%,
+      rgba(201, 162, 74, 0.12) 50%,
+      transparent 50.1%
+    );
+  background-size: 90px 90px;
+  pointer-events: none;
 }
 
 .hero::after {
@@ -24,17 +55,24 @@
   right: 7%;
   width: 1px;
   height: 100%;
-  background: rgba(201, 162, 74, 0.18);
+  background: rgba(201, 162, 74, 0.22);
+  box-shadow: 0 0 20px rgba(201, 162, 74, 0.15);
+  pointer-events: none;
 }
 
 .heroOverlay {
   position: absolute;
   inset: 0;
-  background-image:
+  background:
     linear-gradient(
       90deg,
       rgba(0, 26, 17, 0.1),
       transparent
+    ),
+    radial-gradient(
+      circle at 20% 80%,
+      rgba(201, 162, 74, 0.07),
+      transparent 35%
     );
   pointer-events: none;
 }
@@ -73,8 +111,8 @@
   max-width: 510px;
   margin-top: 25px;
   color: rgba(246, 242, 233, 0.75);
-  font-size: 14px;
-  line-height: 2;
+  font-size: 16px;
+  line-height: 1.9;
 }
 
 .heroActions {
@@ -91,297 +129,1833 @@
   left: 0;
   display: flex;
   justify-content: space-between;
+  gap: 20px;
   color: rgba(246, 242, 233, 0.48);
   font-size: 9px;
   font-weight: 700;
   letter-spacing: 2px;
 }
 
-/* INTRO */
 
-.intro {
+/* =========================================================
+   02. QUIÉNES SOMOS
+========================================================= */
+
+.about {
+  position: relative;
+  overflow: hidden;
   background: var(--color-ivory);
 }
 
-.introGrid {
+.about::before {
+  content: "";
+  position: absolute;
+  top: -180px;
+  left: -180px;
+  width: 380px;
+  height: 380px;
+  border: 1px solid rgba(201, 162, 74, 0.13);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.aboutGrid {
+  position: relative;
   display: grid;
-  grid-template-columns: 1.2fr 0.8fr;
-  gap: 100px;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 90px;
   align-items: center;
 }
 
-.introHeading h2 {
-  max-width: 570px;
+.aboutContent h2 {
+  max-width: 650px;
   margin-top: 24px;
 }
 
-.introText p {
-  margin-bottom: 18px;
+.aboutContent > p {
+  max-width: 650px;
+  margin-top: 25px;
   color: var(--color-text-light);
-  font-size: 14px;
+  font-size: 16px;
   line-height: 2;
 }
 
 .textLink {
+  position: relative;
   display: inline-flex;
   align-items: center;
   gap: 9px;
-  margin-top: 15px;
+  margin-top: 20px;
+  padding-bottom: 5px;
   color: var(--color-primary);
-  font-size: 12px;
+  font-size: 16px;
   font-weight: 800;
-  transition: 0.25s;
+  transition:
+    color 0.3s ease,
+    gap 0.3s ease;
+}
+
+.textLink::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  height: 1px;
+  background: var(--color-gold);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.35s ease;
 }
 
 .textLink:hover {
+  gap: 15px;
   color: #A77C2E;
-  gap: 14px;
 }
 
-/* SERVICES */
+.textLink:hover::after {
+  transform: scaleX(1);
+}
 
-.services {
+.beritCard {
+  position: relative;
+  isolation: isolate;
+  padding: 55px 45px;
+  overflow: hidden;
+  background:
+    radial-gradient(
+      circle at 50% 35%,
+      rgba(201, 162, 74, 0.12),
+      transparent 45%
+    ),
+    linear-gradient(
+      145deg,
+      #063b2a,
+      var(--color-primary)
+    );
+  color: var(--color-ivory);
+  text-align: center;
+  border: 1px solid rgba(201, 162, 74, 0.2);
+  border-bottom: 3px solid var(--color-gold);
+  box-shadow: 0 25px 65px rgba(0, 26, 17, 0.13);
+}
+
+.beritCard::before,
+.beritCard::after {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  width: 220px;
+  height: 220px;
+  border: 1px solid rgba(201, 162, 74, 0.18);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.beritCard::before {
+  top: -135px;
+  right: -95px;
+  animation: beritOrbit 18s linear infinite;
+}
+
+.beritCard::after {
+  bottom: -145px;
+  left: -105px;
+  animation: beritOrbit 23s linear infinite reverse;
+}
+
+.beritLabel {
+  color: var(--color-gold);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+.hebrew {
+  margin-top: 35px;
+  color: var(--color-gold-light);
+  font-family: var(--font-heading);
+  font-size: 65px;
+  line-height: 1.3;
+  direction: rtl;
+  text-shadow: 0 0 30px rgba(201, 162, 74, 0.18);
+}
+
+.beritCard h3 {
+  margin-top: 10px;
+  color: var(--color-ivory);
+  font-family: var(--font-heading);
+  font-size: 39px;
+  font-weight: 500;
+}
+
+.translation {
+  display: block;
+  margin-top: 8px;
+  color: rgba(246, 242, 233, 0.7);
+  font-size: 14px;
+}
+
+.beritDivider {
+  position: relative;
+  width: 55px;
+  height: 1px;
+  margin: 30px auto;
+  background: var(--color-gold);
+}
+
+.beritDivider::after {
+  content: "";
+  position: absolute;
+  top: -2px;
+  left: 50%;
+  width: 5px;
+  height: 5px;
+  background: var(--color-gold);
+  transform: rotate(45deg);
+}
+
+.beritCard > p {
+  max-width: 350px;
+  margin: 0 auto;
+  color: rgba(246, 242, 233, 0.85);
+  font-family: var(--font-heading);
+  font-size: 20px;
+  font-style: italic;
+  line-height: 1.7;
+}
+
+.beritDecoration {
+  display: block;
+  margin-top: 35px;
+  color: rgba(201, 162, 74, 0.7);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 3px;
+}
+
+
+/* =========================================================
+   03. LÍNEAS DE SERVICIO
+========================================================= */
+
+.businessLines {
+  position: relative;
+  overflow: hidden;
   background: var(--color-white);
 }
 
-.sectionHeader {
-  display: flex;
-  align-items: flex-end;
-  justify-content: space-between;
-  gap: 30px;
-  margin-bottom: 48px;
+.businessLines::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 35%;
+  height: 100%;
+  background: linear-gradient(
+    135deg,
+    transparent,
+    rgba(201, 162, 74, 0.035)
+  );
+  pointer-events: none;
 }
 
-.sectionHeader h2 {
-  max-width: 650px;
+.businessHeader {
+  position: relative;
+  max-width: 760px;
+  margin-bottom: 55px;
+}
+
+.businessHeader h2 {
   margin-top: 20px;
 }
 
-.servicesGrid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 18px;
+.businessHeader > p {
+  margin-top: 20px;
 }
 
-.serviceCard {
+.businessGrid {
   position: relative;
-  min-height: 260px;
-  padding: 30px;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 25px;
+}
+
+.businessCard {
+  position: relative;
+  overflow: hidden;
   background: var(--color-ivory);
-  border: 1px solid transparent;
-  transition: 0.3s ease;
+  border: 1px solid rgba(0, 38, 25, 0.08);
+  box-shadow: 0 8px 25px rgba(0, 26, 17, 0.035);
+  transition:
+    box-shadow 0.4s ease,
+    border-color 0.4s ease;
 }
 
-.serviceCard:hover {
-  background: var(--color-primary);
-  border-color: var(--color-gold);
-  color: white;
-  transform: translateY(-5px);
+.businessCard::before {
+  content: "";
+  position: absolute;
+  z-index: 2;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    var(--color-gold),
+    transparent
+  );
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.55s ease;
 }
 
-.serviceTop {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  color: var(--color-gold);
+.businessCard:hover {
+  border-color: rgba(201, 162, 74, 0.45);
+  box-shadow: 0 25px 60px rgba(0, 26, 17, 0.12);
 }
 
-.serviceTop span {
-  font-size: 11px;
+.businessCard:hover::before {
+  transform: scaleX(1);
+}
+
+.businessImageCollection {
+  position: relative;
+  height: 270px;
+  overflow: hidden;
+  background: var(--color-primary-dark);
+}
+
+.businessImageDebt,
+.businessImageLaw {
+  position: absolute;
+  inset: 0;
+  background-size: cover;
+  background-position: center;
+  transition:
+    transform 1s cubic-bezier(0.2, 0.65, 0.3, 1),
+    filter 0.7s ease;
+}
+
+.businessImageDebt {
+  background-image:
+    linear-gradient(
+      rgba(0, 26, 17, 0.2),
+      rgba(0, 26, 17, 0.4)
+    ),
+    url("https://images.pexels.com/photos/7841456/pexels-photo-7841456.jpeg?auto=compress&cs=tinysrgb&w=1200");
+}
+
+.businessImageLaw {
+  background-image:
+    linear-gradient(
+      rgba(0, 26, 17, 0.2),
+      rgba(0, 26, 17, 0.4)
+    ),
+    url("https://images.pexels.com/photos/4427423/pexels-photo-4427423.jpeg?auto=compress&cs=tinysrgb&w=1200");
+}
+
+.businessCard:hover .businessImageDebt,
+.businessCard:hover .businessImageLaw {
+  transform: scale(1.09);
+  filter: saturate(1.12);
+}
+
+.businessImageCollection::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    0deg,
+    rgba(0, 26, 17, 0.55),
+    transparent 55%
+  );
+  pointer-events: none;
+}
+
+.businessNumber {
+  position: absolute;
+  right: 25px;
+  bottom: 20px;
+  z-index: 1;
+  color: var(--color-ivory);
+  font-family: var(--font-heading);
+  font-size: 38px;
+  text-shadow: 0 3px 15px rgba(0, 0, 0, 0.3);
+}
+
+.businessContent {
+  position: relative;
+  padding: 38px;
+}
+
+.businessCategory {
+  color: #9A762F;
+  font-size: 10px;
   font-weight: 800;
   letter-spacing: 2px;
 }
 
-.serviceCard h3 {
+.businessContent h3 {
+  margin-top: 16px;
+  color: var(--color-primary);
+  font-family: var(--font-heading);
+  font-size: clamp(25px, 2.5vw, 32px);
+  font-weight: 500;
+  line-height: 1.3;
+}
+
+.businessContent > p {
+  margin-top: 17px;
+  color: var(--color-text-light);
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+.businessContent ul {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 25px;
+  padding: 0;
+  list-style: none;
+}
+
+.businessContent li {
+  position: relative;
+  padding-left: 22px;
+  color: var(--color-text);
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.businessContent li::before {
+  content: "";
+  position: absolute;
+  top: 10px;
+  left: 0;
+  width: 7px;
+  height: 7px;
+  background: var(--color-gold);
+  border-radius: 50%;
+  box-shadow: 0 0 0 4px rgba(201, 162, 74, 0.1);
+}
+
+.businessLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
   margin-top: 30px;
+  padding-bottom: 7px;
+  border-bottom: 1px solid var(--color-gold);
+  color: var(--color-primary);
+  font-size: 16px;
+  font-weight: 800;
+  transition:
+    gap 0.3s ease,
+    color 0.3s ease;
+}
+
+.businessLink:hover {
+  gap: 16px;
+  color: #A77C2E;
+}
+
+
+/* =========================================================
+   04. PROPUESTA DE VALOR
+========================================================= */
+
+.value {
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  background:
+    radial-gradient(
+      circle at 85% 15%,
+      rgba(201, 162, 74, 0.075),
+      transparent 28%
+    ),
+    var(--color-primary-dark);
+  color: var(--color-ivory);
+}
+
+.value::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  top: -220px;
+  left: -180px;
+  width: 520px;
+  height: 520px;
+  border: 1px solid rgba(201, 162, 74, 0.1);
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 45px rgba(201, 162, 74, 0.018),
+    0 0 0 90px rgba(201, 162, 74, 0.015);
+  pointer-events: none;
+}
+
+.valueHeader {
+  max-width: 780px;
+  margin-bottom: 55px;
+}
+
+.valueHeader h2 {
+  margin-top: 20px;
+  color: var(--color-ivory);
+}
+
+.valueHeader > p {
+  margin-top: 20px;
+  color: rgba(246, 242, 233, 0.7);
+}
+
+.valueGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  border-top: 1px solid rgba(201, 162, 74, 0.25);
+  border-left: 1px solid rgba(201, 162, 74, 0.25);
+}
+
+.valueCard {
+  position: relative;
+  isolation: isolate;
+  min-height: 260px;
+  padding: 32px;
+  overflow: hidden;
+  background: rgba(255, 255, 255, 0);
+  border-right: 1px solid rgba(201, 162, 74, 0.25);
+  border-bottom: 1px solid rgba(201, 162, 74, 0.25);
+  transition:
+    background 0.4s ease,
+    box-shadow 0.4s ease;
+}
+
+.valueCard::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  background: radial-gradient(
+    circle at 50% 0,
+    rgba(201, 162, 74, 0.12),
+    transparent 70%
+  );
+  transition: opacity 0.4s ease;
+}
+
+.valueCard::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 35%;
+  height: 1px;
+  background: var(--color-gold);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.5s ease;
+}
+
+.valueCard:hover {
+  background: rgba(255, 255, 255, 0.035);
+  box-shadow: inset 0 0 35px rgba(201, 162, 74, 0.025);
+}
+
+.valueCard:hover::before {
+  opacity: 1;
+}
+
+.valueCard:hover::after {
+  transform: scaleX(1);
+}
+
+.valueTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 35px;
+}
+
+.valueNumber {
+  color: var(--color-gold);
+  font-family: var(--font-heading);
+  font-size: 25px;
+}
+
+.valueIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  color: var(--color-gold-light);
+  border: 1px solid rgba(201, 162, 74, 0.4);
+  border-radius: 50%;
+  transition:
+    color 0.4s ease,
+    background 0.4s ease,
+    border-color 0.4s ease,
+    box-shadow 0.4s ease;
+}
+
+.valueIcon svg {
+  transition: transform 0.4s ease;
+}
+
+.valueCard:hover .valueIcon {
+  color: var(--color-primary-dark);
+  background: var(--color-gold);
+  border-color: var(--color-gold);
+  box-shadow: 0 0 25px rgba(201, 162, 74, 0.25);
+}
+
+.valueCard:hover .valueIcon svg {
+  transform: rotate(-8deg) scale(1.08);
+}
+
+.valueCard h3 {
+  color: var(--color-ivory);
+  font-family: var(--font-heading);
+  font-size: 22px;
+  font-weight: 500;
+  line-height: 1.35;
+}
+
+.valueCard p {
+  margin-top: 13px;
+  color: rgba(246, 242, 233, 0.68);
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+
+/* =========================================================
+   05. GESTIÓN DE CARTERA
+========================================================= */
+
+.collection {
+  position: relative;
+  overflow: hidden;
+  background: var(--color-ivory);
+}
+
+.collection::after {
+  content: "";
+  position: absolute;
+  right: -180px;
+  bottom: -220px;
+  width: 450px;
+  height: 450px;
+  border: 1px solid rgba(201, 162, 74, 0.12);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.collectionHeader {
+  position: relative;
+  max-width: 780px;
+  margin-bottom: 55px;
+}
+
+.collectionHeader h2 {
+  margin-top: 20px;
+}
+
+.collectionHeader > p {
+  margin-top: 20px;
+}
+
+.collectionGrid {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 25px;
+}
+
+.collectionCard {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: 42px;
+  overflow: hidden;
+  background: var(--color-white);
+  border: 1px solid rgba(0, 38, 25, 0.1);
+  border-top: 3px solid var(--color-gold);
+  box-shadow: 0 10px 30px rgba(0, 26, 17, 0.035);
+  transition:
+    box-shadow 0.4s ease,
+    border-color 0.4s ease;
+}
+
+.collectionCard::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 150px;
+  height: 150px;
+  background: radial-gradient(
+    circle,
+    rgba(201, 162, 74, 0.09),
+    transparent 70%
+  );
+  opacity: 0;
+  transition: opacity 0.5s ease;
+  pointer-events: none;
+}
+
+.collectionCard:hover {
+  border-color: rgba(201, 162, 74, 0.55);
+  box-shadow: 0 25px 55px rgba(0, 26, 17, 0.1);
+}
+
+.collectionCard:hover::after {
+  opacity: 1;
+}
+
+.collectionCardDark {
+  background:
+    radial-gradient(
+      circle at 100% 0,
+      rgba(201, 162, 74, 0.11),
+      transparent 40%
+    ),
+    var(--color-primary);
+  border-color: rgba(201, 162, 74, 0.3);
+  border-top-color: var(--color-gold);
+  color: var(--color-ivory);
+}
+
+.collectionCardDark:hover {
+  border-color: rgba(201, 162, 74, 0.6);
+}
+
+.collectionCardTop {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin-bottom: 32px;
+}
+
+.collectionNumber {
+  color: var(--color-gold);
+  font-family: var(--font-heading);
+  font-size: 36px;
+}
+
+.collectionTag {
+  color: #94712D;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.collectionCardDark .collectionTag {
+  color: var(--color-gold-light);
+}
+
+.collectionCard h3 {
+  position: relative;
+  z-index: 1;
+  color: var(--color-primary);
+  font-family: var(--font-heading);
+  font-size: 31px;
+  font-weight: 500;
+}
+
+.collectionCardDark h3 {
+  color: var(--color-ivory);
+}
+
+.collectionIntro {
+  position: relative;
+  z-index: 1;
+  margin-top: 17px;
+  padding-bottom: 25px;
+  color: var(--color-text-light);
+  font-size: 16px;
+  line-height: 1.9;
+  border-bottom: 1px solid rgba(0, 38, 25, 0.12);
+}
+
+.collectionCardDark .collectionIntro {
+  color: rgba(246, 242, 233, 0.72);
+  border-bottom-color: rgba(246, 242, 233, 0.16);
+}
+
+.collectionDetail {
+  position: relative;
+  z-index: 1;
+  margin-top: 25px;
+}
+
+.collectionDetail h4 {
+  color: var(--color-primary);
+  font-size: 13px;
+  font-weight: 800;
+}
+
+.collectionCardDark .collectionDetail h4 {
+  color: var(--color-gold-light);
+}
+
+.collectionDetail p {
+  margin-top: 9px;
+  color: var(--color-text-light);
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+.collectionCardDark .collectionDetail p {
+  color: rgba(246, 242, 233, 0.72);
+}
+
+.collectionBenefit {
+  position: relative;
+  z-index: 1;
+  margin-top: 30px;
+  padding: 20px;
+  background: rgba(201, 162, 74, 0.1);
+  border-left: 2px solid var(--color-gold);
+  transition:
+    background 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.collectionBenefit span {
+  color: #94712D;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.collectionBenefit p {
+  margin-top: 8px;
+  color: var(--color-text);
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.collectionCardDark .collectionBenefit {
+  background: rgba(201, 162, 74, 0.09);
+}
+
+.collectionCardDark .collectionBenefit p {
+  color: var(--color-ivory);
+}
+
+.collectionLink {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  align-self: flex-start;
+  margin-top: 30px;
+  padding-bottom: 7px;
+  border-bottom: 1px solid var(--color-gold);
+  color: var(--color-primary);
+  font-size: 16px;
+  font-weight: 800;
+  transition:
+    gap 0.3s ease,
+    color 0.3s ease;
+}
+
+.collectionLink:hover {
+  gap: 16px;
+}
+
+.collectionCardDark .collectionLink {
+  color: var(--color-gold-light);
+}
+
+.collectionResponsible {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: 22px;
+  margin-top: 35px;
+  padding: 30px;
+  background: rgba(0, 38, 25, 0.055);
+  border: 1px solid rgba(0, 38, 25, 0.04);
+}
+
+.collectionResponsibleIcon {
+  flex-shrink: 0;
+  color: #94712D;
+}
+
+.collectionResponsible h3 {
+  color: var(--color-primary);
+  font-family: var(--font-heading);
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.collectionResponsible p {
+  max-width: 850px;
+  margin-top: 9px;
+  color: var(--color-text-light);
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+
+/* =========================================================
+   06. CÓMO TRABAJAMOS
+========================================================= */
+
+.process {
+  position: relative;
+  overflow: hidden;
+  background: var(--color-white);
+}
+
+.processHeader {
+  max-width: 780px;
+  margin-bottom: 65px;
+}
+
+.processHeader h2 {
+  margin-top: 20px;
+}
+
+.processHeader > p {
+  margin-top: 20px;
+}
+
+.processGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 28px;
+}
+
+.processStep {
+  position: relative;
+  padding-top: 5px;
+}
+
+.processNumber {
+  display: block;
+  color: var(--color-gold);
+  font-family: var(--font-heading);
+  font-size: 48px;
+  line-height: 1;
+  transition:
+    color 0.35s ease,
+    text-shadow 0.35s ease;
+}
+
+.processStep:hover .processNumber {
+  color: #A77C2E;
+  text-shadow: 0 0 25px rgba(201, 162, 74, 0.2);
+}
+
+.processLine {
+  position: relative;
+  width: 100%;
+  height: 1px;
+  margin: 25px 0;
+  overflow: hidden;
+  background: rgba(0, 38, 25, 0.2);
+}
+
+.processLine::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--color-gold);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.6s ease;
+}
+
+.processStep:hover .processLine::after {
+  transform: scaleX(1);
+}
+
+.processLabel {
+  color: #94712D;
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 1.8px;
+}
+
+.processStep h3 {
+  margin-top: 13px;
+  color: var(--color-primary);
   font-family: var(--font-heading);
   font-size: 23px;
   font-weight: 500;
   line-height: 1.35;
 }
 
-.serviceCard p {
-  margin-top: 12px;
+.processStep p {
+  margin-top: 13px;
   color: var(--color-text-light);
-  font-size: 12px;
+  font-size: 16px;
   line-height: 1.9;
-  transition: 0.3s;
 }
 
-.serviceCard:hover p {
-  color: rgba(255, 255, 255, 0.7);
+
+/* =========================================================
+   07. HONORARIOS
+========================================================= */
+
+.fees {
+  position: relative;
+  overflow: hidden;
+  background: var(--color-white);
 }
 
-.serviceArrow {
+.fees::before {
+  content: "";
   position: absolute;
-  right: 25px;
-  bottom: 20px;
-  color: var(--color-gold);
-  opacity: 0;
-  transform: translate(-5px, 5px);
-  transition: 0.3s;
+  top: 15%;
+  right: -200px;
+  width: 430px;
+  height: 430px;
+  border: 1px solid rgba(201, 162, 74, 0.1);
+  border-radius: 50%;
+  pointer-events: none;
 }
 
-.serviceCard:hover .serviceArrow {
-  opacity: 1;
-  transform: translate(0, 0);
+.feesHeader {
+  position: relative;
+  max-width: 780px;
+  margin-bottom: 50px;
 }
 
-/* ADVANTAGES */
-
-.advantages {
-  background: var(--color-ivory);
+.feesHeader h2 {
+  margin-top: 20px;
 }
 
-.advantagesGrid {
+.feesHeader > p {
+  margin-top: 20px;
+}
+
+.feesGrid {
+  position: relative;
   display: grid;
-  grid-template-columns: 0.9fr 1.1fr;
-  gap: 100px;
-  align-items: center;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 22px;
 }
 
-.advantagesIntro h2 {
-  margin-top: 23px;
+.feeCard {
+  position: relative;
+  overflow: hidden;
+  padding: 38px;
+  background: var(--color-ivory);
+  border: 1px solid rgba(0, 38, 25, 0.1);
+  border-top: 3px solid var(--color-gold);
+  transition:
+    border-color 0.4s ease,
+    box-shadow 0.4s ease;
 }
 
-.advantagesIntro > p {
-  margin-top: 22px;
+.feeCard::after {
+  content: "";
+  position: absolute;
+  right: -80px;
+  bottom: -100px;
+  width: 240px;
+  height: 240px;
+  border: 1px solid rgba(201, 162, 74, 0.15);
+  border-radius: 50%;
+  transition:
+    transform 0.6s ease,
+    border-color 0.6s ease;
+  pointer-events: none;
 }
 
-.advantagesList {
-  display: flex;
-  flex-direction: column;
-  gap: 35px;
+.feeCard:hover {
+  border-color: rgba(201, 162, 74, 0.55);
+  box-shadow: 0 20px 50px rgba(0, 26, 17, 0.09);
 }
 
-.advantageItem {
-  display: flex;
-  align-items: flex-start;
-  gap: 23px;
+.feeCard:hover::after {
+  transform: scale(1.2);
+  border-color: rgba(201, 162, 74, 0.35);
 }
 
-.advantageIcon {
-  flex-shrink: 0;
-  width: 58px;
-  height: 58px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  background: var(--color-primary);
-  color: var(--color-gold);
-}
-
-.advantageItem h3 {
-  font-family: var(--font-heading);
-  font-size: 21px;
-  font-weight: 500;
-}
-
-.advantageItem p {
-  margin-top: 7px;
-  color: var(--color-text-light);
-  font-size: 12px;
-  line-height: 1.9;
-}
-
-/* CTA */
-
-.cta {
-  padding: 100px 0;
+.feeCardFeatured {
   background:
     radial-gradient(
-      circle at 80% 50%,
+      circle at 100% 0,
       rgba(201, 162, 74, 0.12),
-      transparent 35%
+      transparent 45%
     ),
     var(--color-primary);
-  color: var(--color-ivory);
-  text-align: center;
+  border-color: rgba(201, 162, 74, 0.35);
+  border-top-color: var(--color-gold);
 }
 
-.cta h2 {
-  max-width: 800px;
-  margin: 25px auto 0;
+.feeCardFeatured:hover {
+  border-color: rgba(201, 162, 74, 0.7);
+  box-shadow: 0 20px 50px rgba(0, 26, 17, 0.2);
+}
+
+.feeStage {
+  position: relative;
+  z-index: 1;
+  color: #94712D;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.feeCardFeatured .feeStage {
+  color: var(--color-gold-light);
+}
+
+.feePercentage {
+  position: relative;
+  z-index: 1;
+  margin-top: 25px;
+  color: var(--color-primary);
   font-family: var(--font-heading);
-  font-size: clamp(34px, 4.5vw, 55px);
-  font-weight: 500;
-  line-height: 1.25;
+  font-size: 76px;
+  line-height: 1;
 }
 
-.cta h2 span {
+.feePercentage span {
+  margin-left: 4px;
   color: var(--color-gold);
-  font-style: italic;
+  font-size: 40px;
 }
 
-.cta p {
-  max-width: 580px;
-  margin: 22px auto 30px;
-  color: rgba(246, 242, 233, 0.7);
-  font-size: 13px;
+.feeCardFeatured .feePercentage {
+  color: var(--color-ivory);
+}
+
+.feeCard h3 {
+  position: relative;
+  z-index: 1;
+  margin-top: 20px;
+  color: var(--color-primary);
+  font-family: var(--font-heading);
+  font-size: 24px;
+  font-weight: 500;
+}
+
+.feeCardFeatured h3 {
+  color: var(--color-ivory);
+}
+
+.feeCard > p {
+  position: relative;
+  z-index: 1;
+  max-width: 440px;
+  margin-top: 12px;
+  color: var(--color-text-light);
+  font-size: 16px;
   line-height: 1.9;
 }
 
-/* RESPONSIVE */
+.feeCardFeatured > p {
+  color: rgba(246, 242, 233, 0.72);
+}
+
+
+/* =========================================================
+   08. NOTA DE TRANSPARENCIA
+========================================================= */
+
+.feesNote {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  margin-top: 25px;
+  padding: 27px 30px;
+  background: rgba(201, 162, 74, 0.09);
+  border-left: 3px solid var(--color-gold);
+  transition: background 0.35s ease;
+}
+
+.feesNote:hover {
+  background: rgba(201, 162, 74, 0.14);
+}
+
+.feesNoteIcon {
+  flex-shrink: 0;
+  color: #94712D;
+}
+
+.feesNote h3 {
+  color: var(--color-primary);
+  font-family: var(--font-heading);
+  font-size: 19px;
+  font-weight: 500;
+}
+
+.feesNote p {
+  margin-top: 8px;
+  color: var(--color-text-light);
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+
+/* =========================================================
+   09. REQUISITOS
+========================================================= */
+
+.requirements {
+  position: relative;
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: 75px;
+  margin-top: 100px;
+}
+
+.requirementsIntro h3 {
+  margin-top: 20px;
+  color: var(--color-primary);
+  font-family: var(--font-heading);
+  font-size: 32px;
+  font-weight: 500;
+  line-height: 1.3;
+}
+
+.requirementsIntro > p {
+  margin-top: 17px;
+  color: var(--color-text-light);
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+.requirementsList {
+  border-top: 1px solid rgba(0, 38, 25, 0.15);
+}
+
+.requirementItem {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: 22px;
+  padding: 24px 0;
+  border-bottom: 1px solid rgba(0, 38, 25, 0.15);
+  transition:
+    padding-left 0.35s ease,
+    border-color 0.35s ease;
+}
+
+.requirementItem:hover {
+  padding-left: 9px;
+  border-bottom-color: rgba(201, 162, 74, 0.65);
+}
+
+.requirementItem > span {
+  flex-shrink: 0;
+  color: var(--color-gold);
+  font-family: var(--font-heading);
+  font-size: 25px;
+}
+
+.requirementItem h4 {
+  color: var(--color-primary);
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.requirementItem p {
+  margin-top: 7px;
+  color: var(--color-text-light);
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+
+/* =========================================================
+   10. ACCIÓN DE HONORARIOS
+========================================================= */
+
+.feesAction {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  margin-top: 65px;
+  padding: 30px 35px;
+  overflow: hidden;
+  background:
+    radial-gradient(
+      circle at 100% 50%,
+      rgba(201, 162, 74, 0.12),
+      transparent 40%
+    ),
+    var(--color-primary-dark);
+}
+
+.feesAction::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 3px;
+  height: 100%;
+  background: var(--color-gold);
+}
+
+.feesAction p {
+  position: relative;
+  z-index: 1;
+  max-width: 500px;
+  color: var(--color-ivory);
+  font-family: var(--font-heading);
+  font-size: 21px;
+  line-height: 1.5;
+}
+
+.feesAction .btn {
+  position: relative;
+  z-index: 1;
+  flex-shrink: 0;
+}
+
+
+/* =========================================================
+   11. CTA FINAL
+========================================================= */
+
+.finalCta {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  padding: 110px 0 85px;
+  background:
+    radial-gradient(
+      ellipse at 15% 100%,
+      rgba(201, 162, 74, 0.08),
+      transparent 35%
+    ),
+    var(--color-primary-dark);
+  color: var(--color-ivory);
+}
+
+.finalCta::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  top: 0;
+  right: 7%;
+  width: 1px;
+  height: 100%;
+  background: rgba(201, 162, 74, 0.12);
+}
+
+.finalCtaPattern {
+  position: absolute;
+  z-index: -1;
+  top: -220px;
+  right: -120px;
+  width: 650px;
+  height: 650px;
+  border: 1px solid rgba(201, 162, 74, 0.13);
+  border-radius: 50%;
+  pointer-events: none;
+  animation: finalPattern 35s linear infinite;
+}
+
+.finalCtaPattern::before,
+.finalCtaPattern::after {
+  position: absolute;
+  content: "";
+  border: 1px solid rgba(201, 162, 74, 0.1);
+  border-radius: 50%;
+}
+
+.finalCtaPattern::before {
+  inset: 45px;
+}
+
+.finalCtaPattern::after {
+  inset: 95px;
+}
+
+.finalCtaContent {
+  position: relative;
+  z-index: 1;
+}
+
+.finalCtaLabel {
+  color: var(--color-gold-light);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 3px;
+}
+
+.finalCta h2 {
+  max-width: 850px;
+  margin-top: 25px;
+  color: var(--color-ivory);
+  font-family: var(--font-heading);
+  font-size: clamp(36px, 5vw, 58px);
+  font-weight: 500;
+  line-height: 1.2;
+}
+
+.finalCtaContent > p {
+  max-width: 680px;
+  margin-top: 23px;
+  color: rgba(246, 242, 233, 0.72);
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+.finalCtaActions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 30px;
+  margin-top: 38px;
+}
+
+.finalCtaSecondary {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--color-ivory);
+  font-size: 13px;
+  font-weight: 700;
+  transition:
+    color 0.3s ease,
+    gap 0.3s ease;
+}
+
+.finalCtaSecondary:hover {
+  gap: 16px;
+  color: var(--color-gold-light);
+}
+
+.finalCtaFooter {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  margin-top: 90px;
+  padding-top: 25px;
+  border-top: 1px solid rgba(201, 162, 74, 0.25);
+  color: rgba(246, 242, 233, 0.5);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+
+/* =========================================================
+   12. ANIMACIONES CSS
+========================================================= */
+
+@keyframes beritOrbit {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes finalPattern {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+
+/* =========================================================
+   13. RESPONSIVE — TABLETS
+========================================================= */
 
 @media (max-width: 900px) {
-  .introGrid,
-  .advantagesGrid {
+
+  /* QUIÉNES SOMOS */
+
+  .aboutGrid {
     grid-template-columns: 1fr;
     gap: 45px;
   }
 
-  .servicesGrid {
-    grid-template-columns: repeat(2, 1fr);
+  .beritCard {
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto;
+  }
+
+  /* SERVICIOS */
+
+  .businessGrid {
+    grid-template-columns: 1fr;
+    max-width: 650px;
+    margin: 0 auto;
+  }
+
+  .businessImageCollection {
+    height: 260px;
+  }
+
+  /* PROPUESTA DE VALOR */
+
+  .valueGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  /* CARTERA */
+
+  .collectionGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .collectionCard {
+    padding: 35px;
+  }
+
+  /* PROCESO */
+
+  .processGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    row-gap: 45px;
+  }
+
+  /* HONORARIOS Y REQUISITOS */
+
+  .requirements {
+    grid-template-columns: 1fr;
+    gap: 35px;
+    margin-top: 70px;
   }
 }
 
+
+/* =========================================================
+   14. RESPONSIVE — MÓVILES
+========================================================= */
+
 @media (max-width: 600px) {
+
+  /* HERO */
+
   .hero {
     min-height: 620px;
   }
 
   .heroContent {
-    padding-top: 65px;
-    padding-bottom: 110px;
+    padding-top: 75px;
+    padding-bottom: 100px;
   }
 
   .hero h1 {
-    font-size: 43px;
+    font-size: clamp(39px, 10vw, 52px);
+    letter-spacing: -1px;
   }
 
-  .heroContent > p {
-    font-size: 13px;
+  .heroFooter {
+    bottom: 25px;
+    font-size: 8px;
+    letter-spacing: 1px;
   }
 
-  .heroActions {
+  /* QUIÉNES SOMOS */
+
+  .beritCard {
+    padding: 45px 25px;
+  }
+
+  .hebrew {
+    font-size: 55px;
+  }
+
+  .beritCard h3 {
+    font-size: 34px;
+  }
+
+  .beritCard > p {
+    font-size: 18px;
+  }
+
+  /* SERVICIOS */
+
+  .businessHeader {
+    margin-bottom: 35px;
+  }
+
+  .businessImageCollection {
+    height: 220px;
+  }
+
+  .businessContent {
+    padding: 28px 23px;
+  }
+
+  .businessContent h3 {
+    font-size: 26px;
+  }
+
+  .businessCategory {
+    font-size: 9px;
+    letter-spacing: 1.5px;
+  }
+
+  /* PROPUESTA DE VALOR */
+
+  .valueHeader {
+    margin-bottom: 35px;
+  }
+
+  .valueGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .valueCard {
+    min-height: auto;
+    padding: 27px 24px;
+  }
+
+  .valueTop {
+    margin-bottom: 23px;
+  }
+
+  .valueCard h3 {
+    font-size: 21px;
+  }
+
+  /* CARTERA */
+
+  .collectionHeader {
+    margin-bottom: 35px;
+  }
+
+  .collectionCard {
+    padding: 28px 23px;
+  }
+
+  .collectionCard h3 {
+    font-size: 27px;
+  }
+
+  .collectionCardTop {
+    gap: 10px;
+    margin-bottom: 25px;
+  }
+
+  .collectionTag {
+    font-size: 8px;
+    letter-spacing: 1.3px;
+    text-align: right;
+  }
+
+  .collectionResponsible {
     flex-direction: column;
-    align-items: stretch;
+    padding: 24px;
   }
 
-  .heroActions .btn {
-    width: 100%;
+  /* PROCESO */
+
+  .processHeader {
+    margin-bottom: 40px;
+  }
+
+  .processGrid {
+    grid-template-columns: 1fr;
+    gap: 35px;
+  }
+
+  .processNumber {
+    font-size: 40px;
+  }
+
+  .processLine {
+    margin: 18px 0;
+  }
+
+  /* HONORARIOS */
+
+  .feesHeader {
+    margin-bottom: 35px;
+  }
+
+  .feesGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .feeCard {
+    padding: 30px 25px;
+  }
+
+  .feePercentage {
+    font-size: 65px;
+  }
+
+  .feesNote {
+    gap: 15px;
+    padding: 23px 20px;
+  }
+
+  /* REQUISITOS */
+
+  .requirements {
+    gap: 30px;
+    margin-top: 60px;
+  }
+
+  .requirementsIntro h3 {
+    font-size: 28px;
+  }
+
+  .requirementItem {
+    gap: 15px;
+    padding: 20px 0;
+  }
+
+  /* ACCIÓN */
+
+  .feesAction {
+    align-items: flex-start;
+    flex-direction: column;
+    padding: 27px 23px;
+    margin-top: 45px;
+  }
+
+  .feesAction p {
+    font-size: 19px;
+  }
+
+  /* CTA FINAL */
+
+  .finalCta {
+    padding: 80px 0 55px;
+  }
+
+  .finalCta h2 {
+    font-size: 36px;
+  }
+
+  .finalCtaActions {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 22px;
+  }
+
+  .finalCtaFooter {
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 60px;
+    font-size: 8px;
+  }
+
+  .finalCtaPattern {
+    top: -100px;
+    right: -350px;
+  }
+}
+
+
+/* =========================================================
+   15. RESPONSIVE — MÓVILES PEQUEÑOS
+========================================================= */
+
+@media (max-width: 400px) {
+
+  .hero h1 {
+    font-size: 37px;
   }
 
   .heroFooter {
     flex-direction: column;
     gap: 8px;
-    font-size: 8px;
   }
 
-  .sectionHeader {
-    align-items: flex-start;
+  .businessContent {
+    padding: 25px 19px;
+  }
+
+  .businessCategory {
+    font-size: 9px;
+    letter-spacing: 1.3px;
+  }
+
+  .collectionCard {
+    padding: 25px 19px;
+  }
+
+  .collectionTag {
+    font-size: 7px;
+    letter-spacing: 1px;
+  }
+
+  .collectionBenefit {
+    padding: 17px;
+  }
+
+  .feesNote {
     flex-direction: column;
   }
 
-  .servicesGrid {
-    grid-template-columns: 1fr;
+  .requirementItem > span {
+    font-size: 22px;
   }
 
-  .serviceCard {
-    min-height: 235px;
+  .finalCta h2 {
+    font-size: 32px;
   }
 
-  .cta {
-    padding: 75px 0;
+  .finalCtaLabel {
+    font-size: 9px;
+    letter-spacing: 2px;
+  }
+}
+
+
+/* =========================================================
+   16. ACCESIBILIDAD — MOVIMIENTO REDUCIDO
+========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .beritCard::before,
+  .beritCard::after,
+  .finalCtaPattern {
+    animation: none !important;
+  }
+
+  .textLink,
+  .textLink::after,
+  .businessCard,
+  .businessCard::before,
+  .businessImageDebt,
+  .businessImageLaw,
+  .valueCard,
+  .valueCard::before,
+  .valueCard::after,
+  .valueIcon,
+  .valueIcon svg,
+  .collectionCard,
+  .collectionCard::after,
+  .processNumber,
+  .processLine::after,
+  .feeCard,
+  .feeCard::after,
+  .feesNote,
+  .requirementItem,
+  .finalCtaSecondary {
+    transition: none !important;
   }
 }

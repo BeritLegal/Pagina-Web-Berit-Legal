@@ -1,11 +1,17 @@
 
-import { Playfair_Display, Manrope } from "next/font/google";
+import {
+  Playfair_Display,
+  Manrope,
+  Cormorant_Garamond,
+} from "next/font/google";
+
 import "./globals.css";
 
 import Navbar from "../components/layout/Navbar/Navbar";
 import Footer from "../components/layout/Footer/Footer";
 
 import StructuredData from "../components/seo/StructuredData";
+import CursorHalo from "../components/animations/CursorHalo";
 
 // Dominio configurable desde .env.local
 const siteUrl = process.env.SITE_URL || "http://localhost:3000";
@@ -13,13 +19,17 @@ const siteUrl = process.env.SITE_URL || "http://localhost:3000";
 const playfair = Playfair_Display({
   subsets: ["latin"],
   variable: "--font-playfair",
-  display: "swap",
 });
 
 const manrope = Manrope({
   subsets: ["latin"],
   variable: "--font-manrope",
-  display: "swap",
+});
+
+const cormorant = Cormorant_Garamond({
+  subsets: ["latin"],
+  weight: ["400", "500", "600"],
+  variable: "--font-cormorant",
 });
 
 export const metadata = {
@@ -89,11 +99,17 @@ export const metadata = {
 export default function RootLayout({ children }) {
   return (
     <html lang="es">
-      <body className={`${playfair.variable} ${manrope.variable}`}>
+      <body
+        className={`${playfair.variable} ${manrope.variable} ${cormorant.variable}`}
+      >
+        <CursorHalo />
+
         <StructuredData />
 
         <Navbar />
+
         {children}
+
         <Footer />
       </body>
     </html>

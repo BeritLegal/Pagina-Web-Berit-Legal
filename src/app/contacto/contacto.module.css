@@ -443,3 +443,74 @@
     padding: 0 20px 45px;
   }
 }
+
+
+/* =========================================
+   MEJORA DE LEGIBILIDAD - CONTACTO
+========================================= */
+
+/* Hero */
+.heroContent > p {
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+.primaryButton {
+  font-size: 16px;
+}
+
+/* Encabezados de sección */
+.sectionHeading p,
+.socialSection p {
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+/* Tarjetas de contacto */
+.channelCard > p {
+  font-size: 16px;
+  line-height: 1.85;
+}
+
+.channelValue {
+  font-size: 16px;
+}
+
+.channelLink {
+  font-size: 16px;
+}
+
+.pendingLink {
+  font-size: 16px;
+}
+
+/* Ubicación y cobertura */
+.locationContent p {
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+.locationBadge {
+  font-size: 16px;
+}
+
+/* Redes sociales */
+.socialButton {
+  font-size: 16px;
+}
+
+.comingSoon {
+  font-size: 16px;
+}
+
+/* Nota de privacidad */
+.privacyNote p {
+  font-size: 16px;
+  line-height: 1.9;
+}
+
+/* Etiquetas decorativas */
+.eyebrow {
+  font-size: 16px;
+}
+

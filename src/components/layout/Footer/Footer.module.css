@@ -22,7 +22,7 @@
 }
 
 .logo {
-  width: 110px;
+  width: 250px;
   height: 100px;
   object-fit: contain;
 }
@@ -144,12 +144,73 @@
   color: var(--color-gold);
 }
 
-/* Acceso flotante de WhatsApp */
-.whatsappFloat {
+/* =========================================
+   WHATSAPP FLOTANTE
+========================================= */
+
+.whatsappFloatWrapper {
   position: fixed;
   right: 28px;
   bottom: 28px;
   z-index: 1000;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* BURBUJA DE TEXTO */
+
+.whatsappBubble {
+  position: absolute;
+  right: 0;
+  bottom: calc(100% + 15px);
+
+  padding: 10px 17px;
+
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 30px;
+
+  background: var(--color-primary-dark);
+  color: var(--color-ivory);
+
+  font-family: var(--font-body);
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+
+  white-space: nowrap;
+
+  box-shadow:
+    0 5px 20px rgba(0, 0, 0, 0.22),
+    0 0 15px rgba(37, 211, 102, 0.12);
+
+  animation: whatsappBubble 2.8s ease-in-out infinite;
+}
+
+/* Pequeño indicador inferior de la burbuja */
+
+.whatsappBubble::after {
+  content: "";
+  position: absolute;
+  right: 20px;
+  bottom: -6px;
+
+  width: 11px;
+  height: 11px;
+
+  background: var(--color-primary-dark);
+
+  border-right: 1px solid rgba(255, 255, 255, 0.15);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+
+  transform: rotate(45deg);
+}
+
+/* BOTÓN PRINCIPAL */
+
+.whatsappFloat {
+  position: relative;
 
   width: 60px;
   height: 60px;
@@ -158,30 +219,108 @@
   align-items: center;
   justify-content: center;
 
+  border-radius: 50%;
+
   background: #25D366;
   color: #FFFFFF;
-
-  border-radius: 50%;
-  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.22);
 
   font-size: 34px;
   text-decoration: none;
 
+  box-shadow:
+    0 5px 18px rgba(0, 0, 0, 0.22),
+    0 0 0 0 rgba(37, 211, 102, 0.55);
+
+  animation: whatsappPulse 2.2s ease-out infinite;
+
   transition:
     transform 0.3s ease,
-    box-shadow 0.3s ease,
-    background 0.3s ease;
+    background 0.3s ease,
+    box-shadow 0.3s ease;
 }
+
+/* ANILLO LUMINOSO EXTERIOR */
+
+.whatsappFloat::before,
+.whatsappFloat::after {
+  content: "";
+  position: absolute;
+  inset: -5px;
+
+  border: 2px solid rgba(37, 211, 102, 0.65);
+  border-radius: 50%;
+
+  pointer-events: none;
+  animation: whatsappRing 2.4s ease-out infinite;
+}
+
+.whatsappFloat::after {
+  animation-delay: 1.2s;
+}
+
+/* HOVER */
 
 .whatsappFloat:hover {
   background: #20BA5A;
-  transform: translateY(-4px);
-  box-shadow: 0 7px 22px rgba(0, 0, 0, 0.28);
+  transform: translateY(-5px) scale(1.06);
+
+  box-shadow:
+    0 8px 25px rgba(0, 0, 0, 0.3),
+    0 0 25px rgba(37, 211, 102, 0.35);
 }
 
 .whatsappFloat:focus-visible {
   outline: 3px solid var(--color-gold);
-  outline-offset: 4px;
+  outline-offset: 6px;
+}
+
+/* =========================================
+   ANIMACIONES
+========================================= */
+
+@keyframes whatsappBubble {
+  0%,
+  100% {
+    opacity: 0.65;
+    transform: translateY(5px) scale(0.94);
+  }
+
+  50% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes whatsappPulse {
+  0% {
+    box-shadow:
+      0 5px 18px rgba(0, 0, 0, 0.22),
+      0 0 0 0 rgba(37, 211, 102, 0.4);
+  }
+
+  70% {
+    box-shadow:
+      0 5px 18px rgba(0, 0, 0, 0.22),
+      0 0 0 13px rgba(37, 211, 102, 0);
+  }
+
+  100% {
+    box-shadow:
+      0 5px 18px rgba(0, 0, 0, 0.22),
+      0 0 0 0 rgba(37, 211, 102, 0);
+  }
+}
+
+@keyframes whatsappRing {
+  0% {
+    opacity: 0.75;
+    transform: scale(0.9);
+  }
+
+  100% {
+    opacity: 0;
+    transform: scale(1.65);
+  }
 }
 
 
@@ -218,5 +357,54 @@
   bottom: 20px;
   font-size: 30px;
 }
+}
+
+
+/* =========================================
+   MEJORA DE LEGIBILIDAD - FOOTER
+========================================= */
+
+/* Descripción de la firma */
+.brand p {
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+/* Enlaces de las columnas */
+.column > a {
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+/* Información de contacto */
+.contactItem {
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.contactValue {
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+/* Enlace de contacto */
+.contactLink {
+  font-size: 15px;
+}
+
+/* Redes sociales */
+.footerSocials a {
+  font-size: 14px;
+}
+
+/* Franja inferior */
+.bottom p {
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+/* Enlaces legales */
+.legalLinks a {
+  font-size: 13px;
 }
 

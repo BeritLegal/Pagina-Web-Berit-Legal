@@ -19,6 +19,12 @@ const navigation = [
       { label: "Recuperación de cartera", href: "/servicios/recuperacion-cartera" },
       { label: "Negociación y acuerdos", href: "/servicios/negociacion-acuerdos" },
       { label: "Gestión empresarial", href: "/servicios/gestion-empresarial" },
+      { label: "Cobro de cartera", href: "/servicios/cobro-cartera"},
+      { label: "Cobro de facturas", href: "/servicios/cobro-facturas"},
+      { label: "Cobro de pagarés", href: "/servicios/cobro-pagares"},
+      { label: "Cobro de letras de cambio", href: "/servicios/cobro-letras-de-cambio"},
+      { label: "Cobro de cánones de arrendamiento", href: "/servicios/cobro-canon-arrendamiento"},
+      { label: "Embargo de bienes", href: "/servicios/embargo-bienes"},
     ],
   },
   { label: "Blog jurídico", href: "/blog" },
@@ -38,7 +44,7 @@ export default function Navbar() {
           aria-label="BERIT LEGAL - Inicio"
         >
           <Image
-            src="/images/Logo-Berit-Legal.Dorado.png"
+            src="/images/LogoBeritLegal.png"
             alt="BERIT LEGAL - Firma de abogados"
             width={460}
             height={420}

@@ -8,7 +8,7 @@ export const contactInfo = {
   },
 
   whatsapp: {
-    number: "3202254363",
+    number: "3107707312",
     message:
       "Hola, quisiera recibir información sobre los servicios de BERIT LEGAL.",
     label: "WhatsApp",

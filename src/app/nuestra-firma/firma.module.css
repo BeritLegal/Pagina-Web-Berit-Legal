@@ -1,8 +1,18 @@
 
-/* HERO */
+/* =========================================================
+   BERIT LEGAL S.A.S.
+   NUESTRA FIRMA
+   CSS MODULE - DISEÑO Y ANIMACIONES
+========================================================= */
+
+
+/* =========================================================
+   01. HERO
+========================================================= */
 
 .hero {
   position: relative;
+  isolation: isolate;
   padding: 35px 0 90px;
   overflow: hidden;
   background:
@@ -15,15 +25,60 @@
   color: var(--color-ivory);
 }
 
+.hero::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background:
+    linear-gradient(
+      115deg,
+      transparent 45%,
+      rgba(255, 255, 255, 0.018) 50%,
+      transparent 55%
+    );
+  background-size: 250% 100%;
+  animation: heroLight 12s ease-in-out infinite;
+  pointer-events: none;
+}
+
+.heroGlow {
+  position: absolute;
+  z-index: -1;
+  top: 8%;
+  right: -12%;
+  width: 620px;
+  height: 620px;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    rgba(201, 162, 74, 0.13),
+    rgba(201, 162, 74, 0.035) 42%,
+    transparent 70%
+  );
+  pointer-events: none;
+  animation: heroGlowFloat 9s ease-in-out infinite alternate;
+}
+
 .breadcrumb {
   display: flex;
+  align-items: center;
   gap: 12px;
   color: rgba(246, 242, 233, 0.55);
   font-size: 11px;
+  letter-spacing: 0.5px;
+}
+
+.breadcrumb a {
+  transition: color 0.3s ease;
 }
 
 .breadcrumb a:hover {
   color: var(--color-gold);
+}
+
+.breadcrumb span:last-child {
+  color: var(--color-ivory);
 }
 
 .heroContent {
@@ -37,22 +92,31 @@
   font-size: clamp(45px, 6vw, 75px);
   font-weight: 500;
   line-height: 1.16;
+  letter-spacing: -1.8px;
+  text-wrap: balance;
 }
 
 .heroContent h1 span {
+  display: inline-block;
   color: var(--color-gold);
   font-style: italic;
+  transition: text-shadow 0.5s ease;
+}
+
+.heroContent h1 span:hover {
+  text-shadow: 0 0 30px rgba(201, 162, 74, 0.25);
 }
 
 .heroContent > p {
   max-width: 590px;
   margin: 25px 0 32px;
-  color: rgba(246, 242, 233, 0.72);
-  font-size: 14px;
-  line-height: 2;
+  color: rgba(246, 242, 233, 0.76);
+  font-size: 16px;
+  line-height: 1.9;
 }
 
 .heroSignature {
+  position: relative;
   display: flex;
   justify-content: space-between;
   gap: 20px;
@@ -65,7 +129,30 @@
   letter-spacing: 2px;
 }
 
-/* IDENTITY */
+.heroSignature::before {
+  content: "";
+  position: absolute;
+  top: -1px;
+  left: 0;
+  width: 90px;
+  height: 1px;
+  background: var(--color-gold);
+  transform-origin: left;
+  animation: signatureLine 1.5s ease 0.5s both;
+}
+
+.heroSignature span:first-child {
+  transition: color 0.3s ease;
+}
+
+.heroSignature:hover span:first-child {
+  color: var(--color-gold);
+}
+
+
+/* =========================================================
+   02. IDENTIDAD
+========================================================= */
 
 .identity {
   background: var(--color-ivory);
@@ -74,32 +161,77 @@
 .identityGrid {
   display: grid;
   grid-template-columns: 1fr 1fr;
+  align-items: start;
   gap: 100px;
 }
 
+.identityHeading {
+  position: relative;
+  align-self: start;
+}
+
 .identityHeading h2 {
+  position: relative;
+  z-index: 1;
   margin-top: 22px;
+}
+
+.identityDecoration {
+  width: 75px;
+  height: 2px;
+  margin-top: 35px;
+  background: var(--color-gold);
+  transform-origin: left;
+  transition: width 0.6s cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.identityHeading:hover .identityDecoration {
+  width: 145px;
+}
+
+.identityText {
+  position: relative;
 }
 
 .identityText p {
   margin-bottom: 19px;
   color: var(--color-text-light);
-  font-size: 13px;
-  line-height: 2;
+  font-size: 16px;
+  line-height: 1.9;
+  transition:
+    color 0.35s ease,
+    transform 0.35s ease;
 }
 
-/* APPROACH */
+.identityText p:last-child {
+  margin-bottom: 0;
+}
+
+.identityText p:hover {
+  color: var(--color-text);
+  transform: translateX(5px);
+}
+
+
+/* =========================================================
+   03. ENFOQUE JURÍDICO
+========================================================= */
 
 .approach {
-  padding: 100px 0;
-  background: white;
+  padding: 110px 0;
+  overflow: hidden;
+  background: var(--color-white);
 }
 
 .approachGrid {
   display: grid;
   grid-template-columns: 1fr 0.85fr;
-  gap: 100px;
   align-items: center;
+  gap: 100px;
+}
+
+.approachContent {
+  position: relative;
 }
 
 .approachGrid h2 {
@@ -115,8 +247,8 @@
   max-width: 520px;
   margin-top: 23px;
   color: var(--color-text-light);
-  font-size: 13px;
-  line-height: 2;
+  font-size: 16px;
+  line-height: 1.9;
 }
 
 .textLink {
@@ -125,9 +257,11 @@
   gap: 10px;
   margin-top: 25px;
   color: var(--color-primary);
-  font-size: 12px;
+  font-size: 16px;
   font-weight: 800;
-  transition: 0.25s;
+  transition:
+    color 0.3s ease,
+    gap 0.3s ease;
 }
 
 .textLink:hover {
@@ -135,14 +269,29 @@
   color: #A77C2E;
 }
 
+.textLink svg {
+  transition: transform 0.35s ease;
+}
+
+.textLink:hover svg {
+  transform: translateX(5px);
+}
+
+.approachPanelWrapper {
+  width: 100%;
+  perspective: 1000px;
+}
+
 .approachPanel {
   position: relative;
+  isolation: isolate;
   min-height: 410px;
   display: flex;
   flex-direction: column;
   justify-content: center;
   padding: 55px;
   overflow: hidden;
+  border: 1px solid rgba(201, 162, 74, 0.2);
   background:
     radial-gradient(
       circle at 85% 15%,
@@ -151,11 +300,46 @@
     ),
     var(--color-primary);
   color: var(--color-ivory);
+  box-shadow: 0 25px 70px rgba(0, 26, 17, 0.13);
+  transition:
+    transform 0.6s cubic-bezier(0.2, 0.8, 0.2, 1),
+    box-shadow 0.6s ease,
+    border-color 0.4s ease;
+}
+
+.approachPanel:hover {
+  transform: translateY(-9px) rotateX(1deg);
+  border-color: rgba(201, 162, 74, 0.55);
+  box-shadow: 0 35px 85px rgba(0, 26, 17, 0.2);
+}
+
+.approachPanelOrb {
+  position: absolute;
+  z-index: -1;
+  top: -100px;
+  right: -100px;
+  width: 320px;
+  height: 320px;
+  border: 1px solid rgba(201, 162, 74, 0.14);
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 30px rgba(201, 162, 74, 0.025),
+    0 0 0 60px rgba(201, 162, 74, 0.018);
+  animation: panelOrb 12s linear infinite;
+  pointer-events: none;
 }
 
 .approachPanelIcon {
   margin-bottom: 35px;
   color: var(--color-gold);
+  transition:
+    transform 0.6s ease,
+    filter 0.6s ease;
+}
+
+.approachPanel:hover .approachPanelIcon {
+  transform: translateY(-7px) rotate(-5deg);
+  filter: drop-shadow(0 0 12px rgba(201, 162, 74, 0.35));
 }
 
 .approachPanel > span {
@@ -176,9 +360,9 @@
 
 .approachPanel p {
   margin-top: 15px;
-  color: rgba(246, 242, 233, 0.65);
-  font-size: 12px;
-  line-height: 1.8;
+  color: rgba(246, 242, 233, 0.72);
+  font-size: 16px;
+  line-height: 1.9;
 }
 
 .panelLine {
@@ -189,9 +373,43 @@
   height: 200px;
   border: 1px solid rgba(201, 162, 74, 0.25);
   border-radius: 50%;
+  transition:
+    width 0.7s ease,
+    height 0.7s ease,
+    border-color 0.5s ease;
 }
 
-/* METHODOLOGY */
+.approachPanel:hover .panelLine {
+  width: 245px;
+  height: 245px;
+  border-color: rgba(201, 162, 74, 0.48);
+}
+
+.panelCorner {
+  position: absolute;
+  top: 25px;
+  right: 25px;
+  width: 35px;
+  height: 35px;
+  border-top: 1px solid rgba(201, 162, 74, 0.5);
+  border-right: 1px solid rgba(201, 162, 74, 0.5);
+  opacity: 0.7;
+  transition:
+    width 0.4s ease,
+    height 0.4s ease,
+    opacity 0.4s ease;
+}
+
+.approachPanel:hover .panelCorner {
+  width: 55px;
+  height: 55px;
+  opacity: 1;
+}
+
+
+/* =========================================================
+   04. METODOLOGÍA
+========================================================= */
 
 .methodology {
   background: var(--color-ivory);
@@ -217,16 +435,44 @@
 }
 
 .methodCard {
-  min-height: 270px;
+  position: relative;
+  isolation: isolate;
+  min-height: 290px;
   padding: 27px;
-  background: white;
+  overflow: hidden;
+  border: 1px solid rgba(0, 38, 25, 0.045);
   border-bottom: 2px solid transparent;
-  transition: 0.3s;
+  background: var(--color-white);
+  box-shadow: 0 8px 25px rgba(0, 26, 17, 0.025);
+  transition:
+    transform 0.55s cubic-bezier(0.2, 0.8, 0.2, 1),
+    box-shadow 0.55s ease,
+    border-color 0.4s ease;
+}
+
+.methodCard::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background: linear-gradient(
+    135deg,
+    rgba(201, 162, 74, 0.1),
+    transparent 55%
+  );
+  opacity: 0;
+  transition: opacity 0.5s ease;
 }
 
 .methodCard:hover {
-  transform: translateY(-5px);
+  transform: translateY(-10px);
+  border-color: rgba(201, 162, 74, 0.5);
   border-bottom-color: var(--color-gold);
+  box-shadow: 0 22px 45px rgba(0, 26, 17, 0.1);
+}
+
+.methodCard:hover::before {
+  opacity: 1;
 }
 
 .methodTop {
@@ -243,51 +489,182 @@
   letter-spacing: 2px;
 }
 
+.methodTop svg {
+  transition:
+    transform 0.55s ease,
+    filter 0.55s ease;
+}
+
+.methodCard:hover .methodTop svg {
+  transform: rotate(-9deg) scale(1.15);
+  filter: drop-shadow(0 4px 7px rgba(201, 162, 74, 0.3));
+}
+
+.methodAccent {
+  width: 35px;
+  height: 2px;
+  margin-top: 22px;
+  background: var(--color-gold);
+  transform-origin: left;
+  transition: width 0.5s ease;
+}
+
+.methodCard:hover .methodAccent {
+  width: 75px;
+}
+
 .methodCard h3 {
-  margin-top: 32px;
+  position: relative;
+  z-index: 1;
+  margin-top: 25px;
   font-family: var(--font-heading);
   font-size: 21px;
   font-weight: 500;
 }
 
 .methodCard p {
+  position: relative;
+  z-index: 1;
   margin-top: 13px;
   color: var(--color-text-light);
-  font-size: 12px;
+  font-size: 16px;
   line-height: 1.9;
 }
 
-/* VALUES */
+.methodCardNumber {
+  position: absolute;
+  z-index: -1;
+  right: 13px;
+  bottom: -24px;
+  color: rgba(0, 38, 25, 0.035);
+  font-family: var(--font-heading);
+  font-size: 100px;
+  line-height: 1;
+  pointer-events: none;
+  transition:
+    transform 0.6s ease,
+    color 0.6s ease;
+}
+
+.methodCard:hover .methodCardNumber {
+  transform: translateY(-8px);
+  color: rgba(201, 162, 74, 0.12);
+}
+
+
+/* =========================================================
+   05. VALORES Y PRINCIPIOS
+========================================================= */
 
 .values {
-  padding: 100px 0;
+  position: relative;
+  isolation: isolate;
+  padding: 110px 0;
+  overflow: hidden;
   background: var(--color-primary);
   color: var(--color-ivory);
+}
+
+.values::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  top: -260px;
+  right: -220px;
+  width: 650px;
+  height: 650px;
+  border: 1px solid rgba(201, 162, 74, 0.09);
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 50px rgba(201, 162, 74, 0.018),
+    0 0 0 100px rgba(201, 162, 74, 0.012);
+  pointer-events: none;
 }
 
 .values .sectionHeading h2 {
   color: var(--color-ivory);
 }
 
+.values .sectionHeading > p {
+  color: rgba(246, 242, 233, 0.7);
+}
+
 .valuesGrid {
+  position: relative;
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   gap: 20px;
 }
 
 .valueCard {
+  position: relative;
+  isolation: isolate;
+  min-height: 280px;
   padding: 28px 24px;
+  overflow: hidden;
   border: 1px solid rgba(201, 162, 74, 0.25);
-  transition: 0.3s;
+  background: rgba(255, 255, 255, 0.015);
+  transition:
+    transform 0.55s cubic-bezier(0.2, 0.8, 0.2, 1),
+    background 0.5s ease,
+    border-color 0.5s ease,
+    box-shadow 0.5s ease;
+}
+
+.valueCard::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background: linear-gradient(
+    145deg,
+    rgba(201, 162, 74, 0.11),
+    transparent 65%
+  );
+  opacity: 0;
+  transition: opacity 0.5s ease;
 }
 
 .valueCard:hover {
-  background: rgba(255, 255, 255, 0.04);
-  border-color: var(--color-gold);
+  transform: translateY(-9px);
+  background: rgba(255, 255, 255, 0.055);
+  border-color: rgba(201, 162, 74, 0.75);
+  box-shadow: 0 20px 45px rgba(0, 0, 0, 0.13);
+}
+
+.valueCard:hover::before {
+  opacity: 1;
+}
+
+.valueIndex {
+  position: absolute;
+  top: 20px;
+  right: 22px;
+  color: rgba(201, 162, 74, 0.55);
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  transition:
+    color 0.4s ease,
+    transform 0.4s ease;
+}
+
+.valueCard:hover .valueIndex {
+  color: var(--color-gold-light);
+  transform: translateY(-3px);
 }
 
 .valueIcon {
+  display: inline-flex;
   color: var(--color-gold);
+  transition:
+    transform 0.55s cubic-bezier(0.2, 0.8, 0.2, 1),
+    filter 0.55s ease;
+}
+
+.valueCard:hover .valueIcon {
+  transform: translateY(-6px) scale(1.13);
+  filter: drop-shadow(0 0 12px rgba(201, 162, 74, 0.4));
 }
 
 .valueCard h3 {
@@ -299,12 +676,27 @@
 
 .valueCard p {
   margin-top: 12px;
-  color: rgba(246, 242, 233, 0.67);
-  font-size: 12px;
+  color: rgba(246, 242, 233, 0.72);
+  font-size: 16px;
   line-height: 1.9;
 }
 
-/* TEAM */
+.valueCardLine {
+  width: 0;
+  height: 1px;
+  margin-top: 22px;
+  background: var(--color-gold);
+  transition: width 0.6s ease;
+}
+
+.valueCard:hover .valueCardLine {
+  width: 100%;
+}
+
+
+/* =========================================================
+   06. ACOMPAÑAMIENTO JURÍDICO
+========================================================= */
 
 .team {
   background: var(--color-ivory);
@@ -316,21 +708,62 @@
   gap: 100px;
 }
 
+.teamGrid > div:first-child {
+  position: relative;
+  overflow: hidden;
+}
+
 .teamGrid h2 {
+  position: relative;
+  z-index: 1;
   margin-top: 22px;
+}
+
+.teamDecoration {
+  position: relative;
+  width: 150px;
+  height: 1px;
+  margin-top: 38px;
+  background: rgba(201, 162, 74, 0.55);
+}
+
+.teamDecoration span {
+  position: absolute;
+  top: -25px;
+  right: 0;
+  color: rgba(0, 38, 25, 0.045);
+  font-family: var(--font-heading);
+  font-size: 65px;
+  font-weight: 600;
+  letter-spacing: 3px;
+  pointer-events: none;
 }
 
 .teamText p {
   margin-bottom: 18px;
   color: var(--color-text-light);
-  font-size: 13px;
-  line-height: 2;
+  font-size: 16px;
+  line-height: 1.9;
+  transition:
+    color 0.35s ease,
+    transform 0.35s ease;
 }
 
-/* CTA */
+.teamText p:hover {
+  color: var(--color-text);
+  transform: translateX(5px);
+}
+
+
+/* =========================================================
+   07. CTA FINAL
+========================================================= */
 
 .cta {
-  padding: 95px 0;
+  position: relative;
+  isolation: isolate;
+  padding: 105px 0;
+  overflow: hidden;
   background:
     radial-gradient(
       circle at 80% 50%,
@@ -342,6 +775,46 @@
   text-align: center;
 }
 
+.ctaGlow {
+  position: absolute;
+  z-index: -1;
+  top: -180px;
+  left: 50%;
+  width: 650px;
+  height: 650px;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    rgba(201, 162, 74, 0.13),
+    transparent 68%
+  );
+  transform: translateX(-50%);
+  animation: ctaGlowFloat 8s ease-in-out infinite alternate;
+  pointer-events: none;
+}
+
+.ctaPattern {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  background-image: linear-gradient(
+    90deg,
+    transparent 49.9%,
+    rgba(201, 162, 74, 0.055) 50%,
+    transparent 50.1%
+  );
+  background-size: 130px 100%;
+  opacity: 0.35;
+  mask-image: linear-gradient(
+    to right,
+    transparent,
+    black 20%,
+    black 80%,
+    transparent
+  );
+  pointer-events: none;
+}
+
 .cta h2 {
   max-width: 780px;
   margin: 25px auto;
@@ -349,29 +822,101 @@
   font-size: clamp(36px, 4.5vw, 56px);
   font-weight: 500;
   line-height: 1.25;
+  text-wrap: balance;
 }
 
 .cta h2 span {
+  display: inline-block;
   color: var(--color-gold);
   font-style: italic;
+  transition: text-shadow 0.5s ease;
+}
+
+.cta h2 span:hover {
+  text-shadow: 0 0 25px rgba(201, 162, 74, 0.3);
 }
 
 .cta p {
   max-width: 570px;
   margin: 0 auto 30px;
-  color: rgba(246, 242, 233, 0.7);
-  font-size: 13px;
+  color: rgba(246, 242, 233, 0.75);
+  font-size: 16px;
   line-height: 1.9;
 }
 
-/* RESPONSIVE */
+.ctaActions {
+  justify-content: center;
+}
 
-@media (max-width: 950px) {
+
+/* =========================================================
+   08. ANIMACIONES CSS
+========================================================= */
+
+@keyframes heroGlowFloat {
+  from {
+    transform: translate3d(0, -15px, 0) scale(0.95);
+  }
+
+  to {
+    transform: translate3d(-35px, 25px, 0) scale(1.08);
+  }
+}
+
+@keyframes heroLight {
+  0% {
+    background-position: 100% 0;
+  }
+
+  50% {
+    background-position: 0% 0;
+  }
+
+  100% {
+    background-position: 100% 0;
+  }
+}
+
+@keyframes signatureLine {
+  from {
+    transform: scaleX(0);
+  }
+
+  to {
+    transform: scaleX(1);
+  }
+}
+
+@keyframes panelOrb {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes ctaGlowFloat {
+  from {
+    transform: translate(-50%, -15px) scale(0.95);
+  }
+
+  to {
+    transform: translate(-50%, 20px) scale(1.08);
+  }
+}
+
+
+/* =========================================================
+   09. RESPONSIVE - TABLET
+========================================================= */
+
+@media (max-width: 1100px) {
   .identityGrid,
   .approachGrid,
   .teamGrid {
-    grid-template-columns: 1fr;
-    gap: 40px;
+    gap: 55px;
   }
 
   .methodGrid,
@@ -380,15 +925,84 @@
   }
 }
 
+@media (max-width: 950px) {
+  .identityGrid,
+  .approachGrid,
+  .teamGrid {
+    grid-template-columns: 1fr;
+    gap: 45px;
+  }
+
+  .approachPanelWrapper {
+    width: 100%;
+  }
+
+  .identityDecoration {
+    margin-top: 25px;
+  }
+
+  .methodCard,
+  .valueCard {
+    min-height: 260px;
+  }
+}
+
+
+/* =========================================================
+   10. RESPONSIVE - MÓVILES
+========================================================= */
+
 @media (max-width: 600px) {
+  .hero {
+    padding-top: 28px;
+    padding-bottom: 65px;
+  }
+
+  .heroGlow {
+    top: 5%;
+    right: -70%;
+    width: 480px;
+    height: 480px;
+  }
+
   .heroContent {
     margin-top: 75px;
+  }
+
+  .heroContent h1 {
+    font-size: clamp(40px, 10vw, 56px);
+    letter-spacing: -1px;
+  }
+
+  .heroContent > p {
+    font-size: 15px;
   }
 
   .heroSignature {
     flex-direction: column;
     gap: 12px;
     margin-top: 70px;
+    font-size: 8px;
+    letter-spacing: 1.5px;
+  }
+
+  .identityGrid,
+  .approachGrid,
+  .teamGrid {
+    gap: 35px;
+  }
+
+  .identityText p,
+  .teamText p {
+    font-size: 15px;
+  }
+
+  .approach {
+    padding: 75px 0;
+  }
+
+  .approachGrid h2 {
+    font-size: 36px;
   }
 
   .approachPanel {
@@ -396,16 +1010,110 @@
     padding: 35px;
   }
 
+  .approachPanel h3 {
+    font-size: 26px;
+  }
+
+  .approachPanel p {
+    font-size: 15px;
+  }
+
   .methodGrid,
   .valuesGrid {
     grid-template-columns: 1fr;
+    gap: 16px;
   }
 
-  .methodCard {
-    min-height: 220px;
+  .methodCard,
+  .valueCard {
+    min-height: 230px;
+    padding: 26px;
+  }
+
+  .methodCard p,
+  .valueCard p {
+    font-size: 15px;
+  }
+
+  .values {
+    padding: 75px 0;
+  }
+
+  .teamDecoration span {
+    font-size: 48px;
   }
 
   .cta {
     padding: 75px 0;
+  }
+
+  .cta h2 {
+    font-size: clamp(34px, 9vw, 46px);
+  }
+
+  .cta p {
+    font-size: 15px;
+  }
+
+  .ctaPattern {
+    background-size: 85px 100%;
+  }
+
+  .ctaActions {
+    align-items: center;
+  }
+}
+
+@media (max-width: 400px) {
+  .heroContent h1 {
+    font-size: 38px;
+  }
+
+  .approachPanel {
+    padding: 28px;
+  }
+
+  .approachPanel h3 {
+    font-size: 23px;
+  }
+
+  .methodCard,
+  .valueCard {
+    padding: 23px;
+  }
+
+  .teamDecoration {
+    width: 110px;
+  }
+}
+
+
+/* =========================================================
+   11. ACCESIBILIDAD Y MOVIMIENTO REDUCIDO
+========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .hero::before,
+  .heroGlow,
+  .heroSignature::before,
+  .approachPanelOrb,
+  .ctaGlow {
+    animation: none !important;
+  }
+
+  .methodCard,
+  .valueCard,
+  .approachPanel,
+  .valueIcon,
+  .methodTop svg,
+  .identityText p,
+  .teamText p {
+    transition: none !important;
+  }
+
+  .methodCard:hover,
+  .valueCard:hover,
+  .approachPanel:hover {
+    transform: none;
   }
 }

@@ -55,7 +55,7 @@ export default function Footer() {
         <div className={styles.brand}>
           <Link href="/" aria-label="BERIT LEGAL - Inicio">
             <Image
-              src="/images/logo-berit-legal.png"
+              src="/images/LogoBeritLegal.png"
               alt="BERIT LEGAL"
               width={460}
               height={420}
@@ -174,23 +174,29 @@ export default function Footer() {
         </div>
 
         <p>
-          Recuperación y recaudo de cartera en Colombia.
+          Firma de abogados en Colombia.
         </p>
       </div>
 
-            {/* Acceso flotante de WhatsApp */}
+      {/* Acceso flotante de WhatsApp */}
       {whatsappLink && (
-        <a
-          href={whatsappLink}
-          className={styles.whatsappFloat}
-          target="_blank"
-          rel="noopener noreferrer"
-          aria-label="Contactar con BERIT LEGAL por WhatsApp"
-          title="Escríbanos por WhatsApp"
-        >
-          <FaWhatsapp />
-        </a>
-      )}
+        <div className={styles.whatsappFloatWrapper}>
+          <span className={styles.whatsappBubble} aria-hidden="true">
+            Escríbenos
+          </span>
+
+          <a
+            href={whatsappLink}
+            className={styles.whatsappFloat}
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Contactar con BERIT LEGAL por WhatsApp"
+            title="Escríbenos por WhatsApp"
+          >
+            <FaWhatsapp />
+          </a>
+    </div>
+  )}
 
     </footer>
   );
