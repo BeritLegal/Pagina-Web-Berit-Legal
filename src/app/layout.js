@@ -36,34 +36,44 @@ export const metadata = {
   metadataBase: new URL(siteUrl),
 
   title: {
-    default: "BERIT LEGAL | Recuperación y Recaudo de Cartera",
+    default: "BERIT LEGAL | Firma de Abogados en Colombia",
     template: "%s | BERIT LEGAL",
   },
 
   description:
-    "BERIT LEGAL ofrece soluciones profesionales de recuperación, negociación y recaudo de cartera para empresas en Colombia.",
+    "BERIT LEGAL S.A.S. es una firma de abogados que ofrece asesoría, consultoría y representación jurídica para personas y empresas en Colombia. Soluciones legales con responsabilidad, estrategia y compromiso.",
 
   keywords: [
+    "firma de abogados en Colombia",
+    "abogados en Colombia",
+    "asesoría jurídica",
+    "consultoría legal",
+    "representación judicial",
+    "representación extrajudicial",
+    "servicios jurídicos para empresas",
+    "asesoría legal para empresas",
+    "abogados para personas naturales",
+    "derecho civil",
+    "derecho comercial",
+    "derecho laboral",
+    "derecho de familia",
+    "derecho penal",
     "recuperación de cartera",
     "recaudo de cartera",
     "cobro prejurídico",
     "cobro jurídico",
-    "gestión de cartera empresarial",
-    "abogados en Colombia",
-    "recuperación de cartera empresarial",
-    "gestión de cobro en Colombia",
   ],
 
   applicationName: "BERIT LEGAL",
 
   authors: [
     {
-      name: "BERIT LEGAL",
+      name: "BERIT LEGAL S.A.S.",
     },
   ],
 
-  creator: "BERIT LEGAL",
-  publisher: "BERIT LEGAL",
+  creator: "BERIT LEGAL S.A.S.",
+  publisher: "BERIT LEGAL S.A.S.",
 
   category: "Servicios jurídicos",
 
@@ -71,16 +81,16 @@ export const metadata = {
     type: "website",
     locale: "es_CO",
     siteName: "BERIT LEGAL",
-    title: "BERIT LEGAL | Recuperación y Recaudo de Cartera",
+    title: "BERIT LEGAL | Firma de Abogados en Colombia",
     description:
-      "Soluciones profesionales para la recuperación, negociación y gestión de cartera empresarial en Colombia.",
+      "Asesoría, consultoría y representación jurídica para personas y empresas. Conozca los servicios legales de BERIT LEGAL S.A.S. y nuestro compromiso con la protección de sus intereses.",
   },
 
   twitter: {
     card: "summary",
-    title: "BERIT LEGAL | Recuperación y Recaudo de Cartera",
+    title: "BERIT LEGAL | Firma de Abogados en Colombia",
     description:
-      "Soluciones profesionales para la recuperación y gestión de cartera empresarial en Colombia.",
+      "Asesoría y representación jurídica para personas y empresas en Colombia. Conozca los servicios de BERIT LEGAL S.A.S.",
   },
 
   robots: {

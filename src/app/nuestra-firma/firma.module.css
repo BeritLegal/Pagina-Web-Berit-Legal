@@ -214,6 +214,425 @@
 
 
 /* =========================================================
+   IDENTIDAD BERIT - PRESENTACIÓN INSTITUCIONAL
+========================================================= */
+
+.meaning {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  background:
+    radial-gradient(
+      circle at 8% 45%,
+      rgba(201, 162, 74, 0.07),
+      transparent 30%
+    ),
+    var(--color-ivory);
+}
+
+.meaning::before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  top: 10%;
+  right: -180px;
+  width: 450px;
+  height: 450px;
+  border: 1px solid rgba(201, 162, 74, 0.12);
+  border-radius: 50%;
+  box-shadow:
+    0 0 0 35px rgba(201, 162, 74, 0.025),
+    0 0 0 70px rgba(201, 162, 74, 0.018);
+  pointer-events: none;
+}
+
+.meaningGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 95px;
+}
+
+.meaningContent {
+  position: relative;
+  z-index: 2;
+}
+
+.meaningContent h2 {
+  max-width: 570px;
+  margin-top: 22px;
+  color: var(--color-text);
+  font-family: var(--font-heading);
+  font-size: clamp(37px, 4.2vw, 54px);
+  font-weight: 500;
+  line-height: 1.2;
+  letter-spacing: -1.2px;
+  text-wrap: balance;
+}
+
+.meaningContent h2 span {
+  color: var(--color-primary);
+  font-style: italic;
+}
+
+.meaningOrigin {
+  margin-top: 23px;
+  color: var(--color-primary);
+  font-size: 15px;
+  font-weight: 700;
+  letter-spacing: 0.15px;
+}
+
+.meaningDivider {
+  width: 75px;
+  height: 2px;
+  margin: 27px 0;
+  background: var(--color-gold);
+  transform-origin: left;
+  transition: width 0.6s ease;
+}
+
+.meaningContent:hover .meaningDivider {
+  width: 125px;
+}
+
+.meaningContent > p:not(.meaningOrigin) {
+  max-width: 570px;
+  margin-top: 17px;
+  color: var(--color-text-light);
+  font-size: 16px;
+  line-height: 1.95;
+  transition:
+    color 0.35s ease,
+    transform 0.35s ease;
+}
+
+.meaningContent > p:not(.meaningOrigin):hover {
+  color: var(--color-text);
+  transform: translateX(4px);
+}
+
+.meaningLink {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 30px;
+  padding: 15px 23px;
+  overflow: hidden;
+  background: var(--color-primary);
+  color: var(--color-ivory);
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0.3px;
+  transition:
+    background 0.35s ease,
+    transform 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+.meaningLink:hover {
+  transform: translateY(-4px);
+  background: var(--color-primary-light);
+  box-shadow: 0 12px 28px rgba(0, 38, 25, 0.18);
+}
+
+.meaningLink svg {
+  color: var(--color-gold);
+  transition: transform 0.35s ease;
+}
+
+.meaningLink:hover svg {
+  transform: translateX(5px);
+}
+
+
+/* IMAGEN INSTITUCIONAL */
+
+.meaningVisual {
+  position: relative;
+  min-width: 0;
+  padding: 25px 0 35px 20px;
+  perspective: 1200px;
+}
+
+.meaningImageWrap {
+  position: relative;
+  height: 420px;
+  overflow: hidden;
+  border-radius: 5px;
+  background: var(--color-primary-dark);
+  box-shadow: 0 25px 65px rgba(0, 26, 17, 0.15);
+  transform: translateZ(0);
+}
+
+.meaningImage {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  transition:
+    transform 1.2s cubic-bezier(0.2, 0.8, 0.2, 1),
+    filter 0.8s ease;
+}
+
+.meaningVisual:hover .meaningImage {
+  transform: scale(1.055);
+  filter: saturate(1.08);
+}
+
+.meaningImageOverlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    transparent 55%,
+    rgba(0, 26, 17, 0.25)
+  );
+  pointer-events: none;
+}
+
+.meaningCorner {
+  position: absolute;
+  right: -1px;
+  bottom: -1px;
+  width: 105px;
+  height: 105px;
+  border-right: 2px solid var(--color-gold);
+  border-bottom: 2px solid var(--color-gold);
+  transition:
+    width 0.5s ease,
+    height 0.5s ease;
+}
+
+.meaningVisual:hover .meaningCorner {
+  width: 145px;
+  height: 145px;
+}
+
+
+/* TARJETA FLOTANTE */
+
+.meaningBadge {
+  position: absolute;
+  z-index: 3;
+  top: 0;
+  left: -35px;
+  width: min(285px, 75%);
+  padding: 22px 25px;
+  border: 1px solid rgba(201, 162, 74, 0.55);
+  background: rgba(255, 255, 255, 0.96);
+  box-shadow: 0 18px 45px rgba(0, 26, 17, 0.13);
+  backdrop-filter: blur(12px);
+  animation: meaningBadgeFloat 5s ease-in-out infinite;
+  transition:
+    box-shadow 0.4s ease,
+    border-color 0.4s ease;
+}
+
+.meaningVisual:hover .meaningBadge {
+  border-color: var(--color-gold);
+  box-shadow: 0 23px 55px rgba(0, 26, 17, 0.19);
+}
+
+.meaningBadgeTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 15px;
+  color: var(--color-gold);
+}
+
+.meaningBadgeTop span {
+  font-family: var(--font-heading);
+  font-size: 27px;
+  font-weight: 600;
+  letter-spacing: 1px;
+}
+
+.meaningBadge strong {
+  display: block;
+  max-width: 220px;
+  color: var(--color-primary);
+  font-family: var(--font-heading);
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 1.3;
+}
+
+.meaningBadge p {
+  margin-top: 9px;
+  color: var(--color-text-light);
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.meaningCaption {
+  margin-top: 19px;
+  color: var(--color-text-light);
+  font-size: 9px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  text-align: right;
+}
+
+
+/* ANIMACIÓN DE LA TARJETA */
+
+@keyframes meaningBadgeFloat {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-9px);
+  }
+}
+
+
+/* TABLET */
+
+@media (max-width: 1100px) {
+  .meaningGrid {
+    gap: 65px;
+  }
+
+  .meaningImageWrap {
+    height: 380px;
+  }
+
+  .meaningBadge {
+    left: -20px;
+  }
+}
+
+@media (max-width: 950px) {
+  .meaningGrid {
+    grid-template-columns: 1fr;
+    gap: 65px;
+  }
+
+  .meaningContent {
+    max-width: 750px;
+  }
+
+  .meaningVisual {
+    width: min(100% - 25px, 650px);
+    margin: 0 auto;
+  }
+
+  .meaningImageWrap {
+    height: 430px;
+  }
+
+  .meaningBadge {
+    left: -25px;
+  }
+}
+
+
+/* MÓVILES */
+
+@media (max-width: 600px) {
+  .meaningGrid {
+    gap: 45px;
+  }
+
+  .meaningContent h2 {
+    font-size: clamp(36px, 9vw, 46px);
+    letter-spacing: -0.8px;
+  }
+
+  .meaningOrigin {
+    font-size: 14px;
+  }
+
+  .meaningContent > p:not(.meaningOrigin) {
+    font-size: 15px;
+    line-height: 1.85;
+  }
+
+  .meaningVisual {
+    width: calc(100% - 10px);
+    padding: 40px 0 25px 10px;
+  }
+
+  .meaningImageWrap {
+    height: 330px;
+  }
+
+  .meaningBadge {
+    top: 0;
+    left: -5px;
+    width: min(250px, 78%);
+    padding: 17px 19px;
+  }
+
+  .meaningBadgeTop {
+    margin-bottom: 10px;
+  }
+
+  .meaningBadgeTop span {
+    font-size: 23px;
+  }
+
+  .meaningBadge strong {
+    font-size: 18px;
+  }
+
+  .meaningBadge p {
+    font-size: 11px;
+  }
+
+  .meaningCaption {
+    font-size: 8px;
+    letter-spacing: 1.3px;
+  }
+
+  .meaningCorner {
+    width: 65px;
+    height: 65px;
+  }
+}
+
+@media (max-width: 400px) {
+  .meaningImageWrap {
+    height: 285px;
+  }
+
+  .meaningBadge {
+    width: 230px;
+  }
+
+  .meaningContent h2 {
+    font-size: 35px;
+  }
+}
+
+
+/* MOVIMIENTO REDUCIDO */
+
+@media (prefers-reduced-motion: reduce) {
+  .meaningBadge {
+    animation: none !important;
+  }
+
+  .meaningImage,
+  .meaningLink,
+  .meaningDivider,
+  .meaningCorner {
+    transition: none !important;
+  }
+
+  .meaningVisual:hover .meaningImage {
+    transform: none;
+  }
+}
+
+
+/* =========================================================
    03. ENFOQUE JURÍDICO
 ========================================================= */
 

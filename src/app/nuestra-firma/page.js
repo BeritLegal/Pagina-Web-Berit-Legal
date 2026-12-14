@@ -161,64 +161,99 @@ export default function OurFirmPage() {
         </div>
       </section>
 
-      {/* PRESENTACIÓN */}
-      <section className={`${styles.identity} section`}>
-        <div className="container">
-          <div className={styles.identityGrid}>
-            <Reveal
-              direction="left"
-              distance={65}
-              duration={1.05}
-              className={styles.identityHeading}
-            >
-              <span className="section-label">
-                Nuestra identidad
-              </span>
+     
+{/* IDENTIDAD Y SIGNIFICADO DE BERIT */}
+<section className={`${styles.meaning} section`}>
+  <div className="container">
+    <div className={styles.meaningGrid}>
+      <Reveal
+        direction="left"
+        distance={65}
+        duration={1.05}
+        className={styles.meaningContent}
+      >
+        <span className="section-label">
+          Sobre nosotros
+        </span>
 
-              <h2 className="section-title">
-                Una firma jurídica comprometida con soluciones integrales.
-              </h2>
+        <h2>
+          Más que asesoría jurídica,
+          <span> un pacto de confianza.</span>
+        </h2>
 
-              <div className={styles.identityDecoration} />
-            </Reveal>
+        <p className={styles.meaningOrigin}>
+          BERIT (ברית) · Del hebreo: pacto, alianza
+        </p>
 
-            <Stagger
-              className={styles.identityText}
-              selector=".identity-paragraph"
-              direction="up"
-              distance={35}
-              duration={0.9}
-              stagger={0.2}
-              scale={0.99}
-            >
-              <p className="identity-paragraph">
-                BERIT LEGAL S.A.S. es una firma de abogados que ofrece
-                servicios jurídicos orientados a atender las necesidades
-                de personas, empresas y organizaciones. Nuestro trabajo
-                integra asesoría legal, representación judicial y gestión
-                estratégica de asuntos jurídicos.
-              </p>
+        <div className={styles.meaningDivider} />
 
-              <p className="identity-paragraph">
-                Contamos con dos líneas principales de trabajo: la
-                prestación de servicios jurídicos en distintas áreas
-                del derecho y la gestión especializada de recuperación
-                de cartera empresarial. Cada una requiere análisis,
-                conocimiento normativo y una estrategia acorde con
-                las particularidades del caso.
-              </p>
+        <p>
+          El nombre BERIT representa el pacto de confianza
+          que buscamos construir con cada cliente. Esta idea
+          constituye el fundamento de nuestras relaciones
+          profesionales y orienta la manera en que asumimos
+          cada compromiso jurídico.
+        </p>
 
-              <p className="identity-paragraph">
-                Entendemos el ejercicio del derecho como una labor que
-                exige responsabilidad, criterio y compromiso. Por eso,
-                buscamos construir relaciones profesionales basadas
-                en la confianza, la comunicación transparente y el
-                acompañamiento durante cada proceso.
-              </p>
-            </Stagger>
-          </div>
+        <p>
+          En BERIT LEGAL S.A.S. ofrecemos asesoría,
+          acompañamiento y soluciones jurídicas desde una
+          perspectiva responsable, transparente y estratégica,
+          procurando comprender las necesidades de cada
+          persona y organización.
+        </p>
+
+        <Link
+          href="/contacto"
+          className={styles.meaningLink}
+        >
+          Conozca nuestra firma
+          <ArrowRight size={17} />
+        </Link>
+      </Reveal>
+
+      <Reveal
+        direction="right"
+        distance={75}
+        duration={1.15}
+        delay={0.12}
+        className={styles.meaningVisual}
+      >
+        <div className={styles.meaningImageWrap}>
+          <img
+            src="https://images.pexels.com/photos/7841456/pexels-photo-7841456.jpeg?auto=compress&cs=tinysrgb&w=1400"
+            alt="Entorno profesional de asesoría jurídica"
+            className={styles.meaningImage}
+          />
+
+          <div className={styles.meaningImageOverlay} />
+
+          <div className={styles.meaningCorner} />
         </div>
-      </section>
+
+        <div className={styles.meaningBadge}>
+          <div className={styles.meaningBadgeTop}>
+            <span>BERIT</span>
+            <Scale size={27} strokeWidth={1.3} />
+          </div>
+
+          <strong>
+            Un compromiso basado en la confianza.
+          </strong>
+
+          <p>
+            Responsabilidad, criterio y acompañamiento jurídico.
+          </p>
+        </div>
+
+        <div className={styles.meaningCaption}>
+          BERIT LEGAL S.A.S. · FIRMA DE ABOGADOS
+        </div>
+      </Reveal>
+    </div>
+  </div>
+</section>
+
 
       {/* ENFOQUE */}
       <section className={styles.approach}>
