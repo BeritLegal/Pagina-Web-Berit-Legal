@@ -16,10 +16,12 @@ import styles from "./HeroCarousel.module.css";
 
 gsap.registerPlugin(useGSAP);
 
+
 const slides = [
   {
     image:
-      "https://images.pexels.com/photos/7841456/pexels-photo-7841456.jpeg?auto=compress&cs=tinysrgb&w=2000",
+      "https://images.squarespace-cdn.com/content/v1/5624f15fe4b013a54e968c6f/1450730183774-8OQCJ7CHTR8NIHSFHQLH/063519_003.jpg",
+    position: "center 55%",
     eyebrow: "BERIT LEGAL S.A.S. · FIRMA DE ABOGADOS",
     title: "Excelencia jurídica para decisiones que construyen futuro.",
     description:
@@ -27,7 +29,8 @@ const slides = [
   },
   {
     image:
-      "https://images.pexels.com/photos/4427423/pexels-photo-4427423.jpeg?auto=compress&cs=tinysrgb&w=2000",
+      "https://static.wixstatic.com/media/fcbb7e_ce72307dfea446108f3b43b6468a1b83~mv2.png/v1/fill/w_980%2Ch_551%2Cal_c%2Cq_90%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/fcbb7e_ce72307dfea446108f3b43b6468a1b83~mv2.png",
+    position: "center 50%",
     eyebrow: "ASESORÍA · CONSULTORÍA · REPRESENTACIÓN",
     title: "Su tranquilidad jurídica comienza con una buena asesoría.",
     description:
@@ -35,13 +38,15 @@ const slides = [
   },
   {
     image:
-      "https://images.pexels.com/photos/7876088/pexels-photo-7876088.jpeg?auto=compress&cs=tinysrgb&w=2000",
+      "https://danielkreith.ie/__l5e/assets-v1/547d52c8-a782-4ffb-ab8c-fb18743f27d3/hero-courtroom.jpg",
+    position: "center 55%",
     eyebrow: "SOLUCIONES JURÍDICAS PARA PERSONAS Y EMPRESAS",
     title: "Estrategia y respaldo legal en cada etapa.",
     description:
       "Desde la asesoría jurídica hasta la representación y recuperación de cartera, trabajamos para proteger sus intereses y acompañar sus decisiones.",
   },
 ];
+
 
 export default function HeroCarousel() {
   const [activeSlide, setActiveSlide] = useState(0);
