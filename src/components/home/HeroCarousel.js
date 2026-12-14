@@ -21,25 +21,25 @@ const slides = [
     image:
       "https://images.pexels.com/photos/7841456/pexels-photo-7841456.jpeg?auto=compress&cs=tinysrgb&w=2000",
     eyebrow: "BERIT LEGAL S.A.S. · FIRMA DE ABOGADOS",
-    title: "Soluciones jurídicas para proteger sus intereses.",
+    title: "Excelencia jurídica para decisiones que construyen futuro.",
     description:
-      "Asesoría, representación legal y estrategias especializadas para acompañar a personas y empresas.",
+      "Somos una firma de abogados comprometida con brindar asesoría, acompañamiento y soluciones jurídicas con criterio, responsabilidad y visión estratégica.",
   },
   {
     image:
       "https://images.pexels.com/photos/4427423/pexels-photo-4427423.jpeg?auto=compress&cs=tinysrgb&w=2000",
-    eyebrow: "RECAUDO Y RECUPERACIÓN DE CARTERA",
-    title: "Convertimos obligaciones pendientes en oportunidades de recuperación.",
+    eyebrow: "ASESORÍA · CONSULTORÍA · REPRESENTACIÓN",
+    title: "Su tranquilidad jurídica comienza con una buena asesoría.",
     description:
-      "Gestión prejurídica, negociación y representación judicial con cobertura nacional.",
+      "Acompañamos a personas y empresas en la prevención, gestión y solución de sus asuntos legales, con atención profesional y estrategias adaptadas a cada necesidad.",
   },
   {
     image:
       "https://images.pexels.com/photos/7876088/pexels-photo-7876088.jpeg?auto=compress&cs=tinysrgb&w=2000",
-    eyebrow: "LITIGIO Y ASESORÍA JURÍDICA",
-    title: "Experiencia jurídica al servicio de sus decisiones.",
+    eyebrow: "SOLUCIONES JURÍDICAS PARA PERSONAS Y EMPRESAS",
+    title: "Estrategia y respaldo legal en cada etapa.",
     description:
-      "Acompañamiento profesional en diferentes áreas del derecho, con estrategias orientadas a cada necesidad.",
+      "Desde la asesoría jurídica hasta la representación y recuperación de cartera, trabajamos para proteger sus intereses y acompañar sus decisiones.",
   },
 ];
 
@@ -178,7 +178,7 @@ export default function HeroCarousel() {
             href="/servicios"
             className="btn btn-primary"
           >
-            Recaudo de cartera <ArrowUpRight size={17} />
+            Nuestros servicios <ArrowUpRight size={17} />
           </Link>
 
           <Link
