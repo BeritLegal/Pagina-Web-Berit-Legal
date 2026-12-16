@@ -1,3 +1,4 @@
+
 .hero {
   position: relative;
   height: 500px;
@@ -10,6 +11,8 @@
   color: var(--color-ivory);
 }
 
+/* FOTOGRAFÍAS */
+
 .background {
   position: absolute;
   inset: 0;
@@ -20,11 +23,11 @@
   background-repeat: no-repeat;
 
   opacity: 0;
-  transform: scale(1.025);
+  transform: scale(1.045);
 
   transition:
-    opacity 1.2s ease,
-    transform 7s cubic-bezier(0.2, 0.65, 0.3, 1);
+    opacity 2.2s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 11s cubic-bezier(0.2, 0.65, 0.3, 1);
 
   will-change: opacity, transform;
 }
@@ -33,6 +36,8 @@
   opacity: 1;
   transform: scale(1);
 }
+
+/* CAPA OSCURA */
 
 .overlay {
   position: absolute;
@@ -51,6 +56,8 @@
       transparent 45%
     );
 }
+
+/* CONTENIDO */
 
 .content {
   position: relative;
@@ -84,12 +91,16 @@
   line-height: 1.9;
 }
 
+/* BOTONES */
+
 .actions {
   display: flex;
   flex-wrap: wrap;
   gap: 15px;
   margin-top: 35px;
 }
+
+/* INFORMACIÓN INFERIOR */
 
 .footer {
   position: absolute;
@@ -103,6 +114,8 @@
   font-weight: 700;
   letter-spacing: 2px;
 }
+
+/* CONTROLES */
 
 .controls {
   position: absolute;
@@ -123,12 +136,16 @@
   background: rgba(0, 26, 17, 0.45);
   color: var(--color-ivory);
   cursor: pointer;
-  transition: 0.25s;
+  transition:
+    background 0.3s ease,
+    color 0.3s ease,
+    border-color 0.3s ease;
 }
 
 .controls > button:hover {
   background: var(--color-gold);
   color: var(--color-primary-dark);
+  border-color: var(--color-gold);
 }
 
 .indicators {
@@ -145,7 +162,9 @@
   border-radius: 50%;
   background: rgba(246, 242, 233, 0.45);
   cursor: pointer;
-  transition: 0.25s;
+  transition:
+    width 0.35s ease,
+    background 0.35s ease;
 }
 
 .indicators .activeIndicator {
@@ -154,6 +173,7 @@
   background: var(--color-gold);
 }
 
+/* TABLET Y MÓVILES */
 
 @media (max-width: 768px) {
   .hero {
@@ -214,11 +234,17 @@
   }
 }
 
+/* MOVIMIENTO REDUCIDO */
+
 @media (prefers-reduced-motion: reduce) {
   .background,
   .content h1,
   .content p {
-    transition: none;
-    animation: none;
+    transition: none !important;
+    animation: none !important;
+  }
+
+  .background {
+    transform: none;
   }
 }

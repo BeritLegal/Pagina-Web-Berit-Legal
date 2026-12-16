@@ -67,7 +67,7 @@ export default function ServicesPage() {
             <Reveal direction="up" distance={55} delay={0.1}>
               <h1>
                 Soluciones jurídicas y estratégicas para la
-                <span> recuperación de cartera.</span>
+                <span> recuperación de cartera</span>
               </h1>
             </Reveal>
 
@@ -115,7 +115,7 @@ export default function ServicesPage() {
                 </span>
 
                 <h2 className="section-title">
-                  Gestión de cartera con enfoque profesional.
+                  Gestión de cartera con enfoque profesional
                 </h2>
 
                 <div className={styles.introLine} />

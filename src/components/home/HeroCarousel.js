@@ -19,29 +19,32 @@ gsap.registerPlugin(useGSAP);
 
 const slides = [
   {
+    // Asesoría jurídica: profesionales revisando documentos.
     image:
-      "https://images.squarespace-cdn.com/content/v1/5624f15fe4b013a54e968c6f/1450730183774-8OQCJ7CHTR8NIHSFHQLH/063519_003.jpg",
-    position: "center 55%",
+      "https://images.pexels.com/photos/8847204/pexels-photo-8847204.jpeg?auto=compress&cs=tinysrgb&w=2000",
+    position: "center 48%",
     eyebrow: "BERIT LEGAL S.A.S. · FIRMA DE ABOGADOS",
-    title: "Excelencia jurídica para decisiones que construyen futuro.",
+    title: "Excelencia jurídica para decisiones que construyen futuro",
     description:
       "Somos una firma de abogados comprometida con brindar asesoría, acompañamiento y soluciones jurídicas con criterio, responsabilidad y visión estratégica.",
   },
   {
+    // Contratos: manos firmando un documento.
     image:
-      "https://static.wixstatic.com/media/fcbb7e_ce72307dfea446108f3b43b6468a1b83~mv2.png/v1/fill/w_980%2Ch_551%2Cal_c%2Cq_90%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/fcbb7e_ce72307dfea446108f3b43b6468a1b83~mv2.png",
+      "https://images.pexels.com/photos/8815849/pexels-photo-8815849.jpeg?auto=compress&cs=tinysrgb&w=2000",
     position: "center 50%",
     eyebrow: "ASESORÍA · CONSULTORÍA · REPRESENTACIÓN",
-    title: "Su tranquilidad jurídica comienza con una buena asesoría.",
+    title: "Su tranquilidad jurídica comienza con una buena asesoría",
     description:
       "Acompañamos a personas y empresas en la prevención, gestión y solución de sus asuntos legales, con atención profesional y estrategias adaptadas a cada necesidad.",
   },
   {
+    // Justicia: escultura de la justicia y balanza.
     image:
-      "https://danielkreith.ie/__l5e/assets-v1/547d52c8-a782-4ffb-ab8c-fb18743f27d3/hero-courtroom.jpg",
-    position: "center 55%",
+      "https://images.pexels.com/photos/8112201/pexels-photo-8112201.jpeg?auto=compress&cs=tinysrgb&w=2000",
+    position: "center 45%",
     eyebrow: "SOLUCIONES JURÍDICAS PARA PERSONAS Y EMPRESAS",
-    title: "Estrategia y respaldo legal en cada etapa.",
+    title: "Estrategia y respaldo legal en cada etapa",
     description:
       "Desde la asesoría jurídica hasta la representación y recuperación de cartera, trabajamos para proteger sus intereses y acompañar sus decisiones.",
   },
@@ -58,6 +61,7 @@ export default function HeroCarousel() {
   const actionsRef = useRef(null);
   const footerRef = useRef(null);
 
+  // Cambio automático cada 9 segundos.
   useEffect(() => {
     const prefersReducedMotion = window.matchMedia(
       "(prefers-reduced-motion: reduce)"
@@ -67,11 +71,12 @@ export default function HeroCarousel() {
 
     const interval = setInterval(() => {
       setActiveSlide((current) => (current + 1) % slides.length);
-    }, 6000);
+    }, 9000);
 
     return () => clearInterval(interval);
   }, []);
 
+  // Animaciones del contenido.
   useGSAP(
     () => {
       const media = gsap.matchMedia();
@@ -87,19 +92,19 @@ export default function HeroCarousel() {
           .fromTo(
             eyebrowRef.current,
             { autoAlpha: 0, y: 15 },
-            { autoAlpha: 1, y: 0, duration: 0.5 }
+            { autoAlpha: 1, y: 0, duration: 0.6 }
           )
           .fromTo(
             titleRef.current,
             { autoAlpha: 0, y: 35 },
-            { autoAlpha: 1, y: 0, duration: 0.8 },
+            { autoAlpha: 1, y: 0, duration: 0.95 },
             "-=0.2"
           )
           .fromTo(
             descriptionRef.current,
             { autoAlpha: 0, y: 20 },
-            { autoAlpha: 1, y: 0, duration: 0.65 },
-            "-=0.35"
+            { autoAlpha: 1, y: 0, duration: 0.75 },
+            "-=0.4"
           )
           .fromTo(
             actionsRef.current?.children || [],
@@ -107,15 +112,15 @@ export default function HeroCarousel() {
             {
               autoAlpha: 1,
               y: 0,
-              duration: 0.55,
-              stagger: 0.12,
+              duration: 0.6,
+              stagger: 0.14,
             },
-            "-=0.25"
+            "-=0.3"
           )
           .fromTo(
             footerRef.current,
             { autoAlpha: 0 },
-            { autoAlpha: 1, duration: 0.6 },
+            { autoAlpha: 1, duration: 0.7 },
             "-=0.15"
           );
       });

@@ -93,7 +93,7 @@ export default function HomePage() {
             <span className="section-label">Quiénes somos</span>
 
             <h2 className="section-title">
-              Aliados estratégicos en la recuperación de su patrimonio.
+              Aliados estratégicos en la recuperación de su patrimonio
             </h2>
 
             <p>
@@ -156,7 +156,7 @@ export default function HomePage() {
               </span>
 
               <h2 className="section-title">
-                Dos especialidades. Una misma visión jurídica.
+                Dos especialidades. Una misma visión jurídica
               </h2>
 
               <p className="section-description">
@@ -257,7 +257,7 @@ export default function HomePage() {
               <span className="section-label">Nuestro compromiso</span>
 
               <h2 className="section-title">
-                Soluciones jurídicas con estrategia, compromiso y transparencia.
+                Soluciones jurídicas con estrategia, compromiso y transparencia
               </h2>
 
               <p className="section-description">
@@ -317,7 +317,7 @@ export default function HomePage() {
               </span>
 
               <h2 className="section-title">
-                Una gestión estratégica en cada etapa del proceso.
+                Una gestión estratégica en cada etapa del proceso
               </h2>
 
               <p className="section-description">
@@ -471,7 +471,7 @@ export default function HomePage() {
               <span className="section-label">Nuestro proceso</span>
 
               <h2 className="section-title">
-                Un proceso claro, estratégico y orientado a resultados.
+                Un proceso claro, estratégico y orientado a resultados
               </h2>
 
               <p className="section-description">
@@ -555,7 +555,7 @@ export default function HomePage() {
               </span>
 
               <h2 className="section-title">
-                Un modelo de honorarios ligado a los resultados.
+                Un modelo de honorarios ligado a los resultados
               </h2>
 
               <p className="section-description">
@@ -719,7 +719,7 @@ export default function HomePage() {
             <div className={styles.feesAction}>
               <p>
                 ¿Tiene una cartera pendiente de recuperación?
-                Podemos comenzar con un diagnóstico inicial.
+                Podemos comenzar con un diagnóstico inicial
               </p>
 
               <Link href="/contacto" className="btn btn-primary">
@@ -743,7 +743,7 @@ export default function HomePage() {
 
           <Reveal direction="up" distance={45} duration={1} delay={0.1}>
             <h2>
-              Estamos preparados para acompañar sus decisiones jurídicas.
+              Estamos preparados para acompañar sus decisiones jurídicas
             </h2>
           </Reveal>
 

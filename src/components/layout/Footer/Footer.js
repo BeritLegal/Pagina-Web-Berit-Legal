@@ -55,7 +55,7 @@ export default function Footer() {
         <div className={styles.brand}>
           <Link href="/" aria-label="BERIT LEGAL - Inicio">
             <Image
-              src="/images/LogoBeritLegal.png"
+              src="/images/BeritLegal_logo_transparente.png"
               alt="BERIT LEGAL"
               width={460}
               height={420}
@@ -181,10 +181,6 @@ export default function Footer() {
       {/* Acceso flotante de WhatsApp */}
       {whatsappLink && (
         <div className={styles.whatsappFloatWrapper}>
-          <span className={styles.whatsappBubble} aria-hidden="true">
-            Escríbenos
-          </span>
-
           <a
             href={whatsappLink}
             className={styles.whatsappFloat}

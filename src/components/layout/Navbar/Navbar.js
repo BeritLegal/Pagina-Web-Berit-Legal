@@ -44,7 +44,7 @@ export default function Navbar() {
           aria-label="BERIT LEGAL - Inicio"
         >
           <Image
-            src="/images/LogoBeritLegal.png"
+            src="/images/Beritlegal_logo_transparente.png"
             alt="BERIT LEGAL - Firma de abogados"
             width={460}
             height={420}

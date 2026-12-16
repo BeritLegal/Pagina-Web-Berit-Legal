@@ -51,7 +51,7 @@ export default function BlogPage() {
           <Reveal delay={0.12} distance={55} duration={1.1}>
             <h1>
               Conocimiento jurídico para una
-              <span> mejor gestión de cartera.</span>
+              <span> mejor gestión de cartera</span>
             </h1>
           </Reveal>
 
@@ -79,7 +79,7 @@ export default function BlogPage() {
           <Reveal className={styles.sectionHeading} direction="up">
             <span className="section-label">Artículo destacado</span>
             <h2 className="section-title">
-              Contenido para entender y gestionar mejor tu cartera.
+              Contenido para entender y gestionar mejor tu cartera
             </h2>
             <span className={styles.headingLine} />
           </Reveal>

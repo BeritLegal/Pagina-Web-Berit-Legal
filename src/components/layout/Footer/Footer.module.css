@@ -159,53 +159,6 @@
   align-items: center;
 }
 
-/* BURBUJA DE TEXTO */
-
-.whatsappBubble {
-  position: absolute;
-  right: 0;
-  bottom: calc(100% + 15px);
-
-  padding: 10px 17px;
-
-  border: 1px solid rgba(255, 255, 255, 0.15);
-  border-radius: 30px;
-
-  background: var(--color-primary-dark);
-  color: var(--color-ivory);
-
-  font-family: var(--font-body);
-  font-size: 16px;
-  font-weight: 700;
-  letter-spacing: 0.4px;
-
-  white-space: nowrap;
-
-  box-shadow:
-    0 5px 20px rgba(0, 0, 0, 0.22),
-    0 0 15px rgba(37, 211, 102, 0.12);
-
-  animation: whatsappBubble 2.8s ease-in-out infinite;
-}
-
-/* Pequeño indicador inferior de la burbuja */
-
-.whatsappBubble::after {
-  content: "";
-  position: absolute;
-  right: 20px;
-  bottom: -6px;
-
-  width: 11px;
-  height: 11px;
-
-  background: var(--color-primary-dark);
-
-  border-right: 1px solid rgba(255, 255, 255, 0.15);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
-
-  transform: rotate(45deg);
-}
 
 /* BOTÓN PRINCIPAL */
 

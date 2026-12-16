@@ -120,8 +120,8 @@ export default function OurFirmPage() {
               duration={1.15}
             >
               <h1>
-                Solidez jurídica.
-                <span> Gestión estratégica.</span>
+                Solidez jurídica
+                <span> Gestión estratégica</span>
               </h1>
             </Reveal>
 
@@ -178,7 +178,7 @@ export default function OurFirmPage() {
 
         <h2>
           Más que asesoría jurídica,
-          <span> un pacto de confianza.</span>
+          <span> un pacto de confianza</span>
         </h2>
 
         <p className={styles.meaningOrigin}>
@@ -221,8 +221,8 @@ export default function OurFirmPage() {
       >
         <div className={styles.meaningImageWrap}>
           <img
-            src="https://images.pexels.com/photos/7841456/pexels-photo-7841456.jpeg?auto=compress&cs=tinysrgb&w=1400"
-            alt="Entorno profesional de asesoría jurídica"
+            src="https://images.pexels.com/photos/6699296/pexels-photo-6699296.jpeg?auto=compress&cs=tinysrgb&w=2000"
+            alt="Acuerdo profesional que representa la confianza y alianza de BERIT LEGAL"
             className={styles.meaningImage}
           />
 
@@ -271,7 +271,7 @@ export default function OurFirmPage() {
               </span>
 
               <h2>
-                Cada asunto jurídico merece una estrategia propia.
+                Cada asunto jurídico merece una estrategia propia
               </h2>
 
               <p>
@@ -312,7 +312,7 @@ export default function OurFirmPage() {
                 <span>BERIT LEGAL</span>
 
                 <h3>
-                  Conocimiento jurídico, análisis y estrategia.
+                  Conocimiento jurídico, análisis y estrategia
                 </h3>
 
                 <p>
@@ -339,7 +339,7 @@ export default function OurFirmPage() {
               </span>
 
               <h2 className="section-title">
-                Un acompañamiento jurídico estructurado en cada etapa.
+                Un acompañamiento jurídico estructurado en cada etapa
               </h2>
 
               <p className="section-description">
@@ -399,7 +399,7 @@ export default function OurFirmPage() {
               </span>
 
               <h2 className="section-title">
-                Los principios que dan sentido a nuestro ejercicio profesional.
+                Los principios que dan sentido a nuestro ejercicio profesional
               </h2>
 
               <p className="section-description">
@@ -462,7 +462,7 @@ export default function OurFirmPage() {
               </span>
 
               <h2 className="section-title">
-                Cercanía profesional y criterio jurídico en cada asunto.
+                Cercanía profesional y criterio jurídico en cada asunto
               </h2>
 
               <div className={styles.teamDecoration}>
@@ -528,7 +528,7 @@ export default function OurFirmPage() {
           >
             <h2>
               El respaldo jurídico que necesita para avanzar con
-              <span> confianza.</span>
+              {" "}<span>confianza</span>
             </h2>
           </Reveal>
 

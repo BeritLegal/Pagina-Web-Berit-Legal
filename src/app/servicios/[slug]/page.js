@@ -194,7 +194,7 @@ async function ServiceDetailContent({ params }) {
               </span>
 
               <h2 className="section-title">
-                Una gestión orientada a las necesidades de tu empresa.
+                Una gestión orientada a las necesidades de tu empresa
               </h2>
 
               <div className={styles.headingDecoration}>
@@ -288,7 +288,7 @@ async function ServiceDetailContent({ params }) {
               </span>
 
               <h2 className="section-title">
-                Un proceso organizado y estratégico.
+                Un proceso organizado y estratégico
               </h2>
 
               <p className="section-description">
@@ -352,7 +352,7 @@ async function ServiceDetailContent({ params }) {
               </div>
 
               <h2>
-                Conversemos sobre las necesidades de tu empresa.
+                Conversemos sobre las necesidades de tu empresa
               </h2>
 
               <p>

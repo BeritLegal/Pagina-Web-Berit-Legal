@@ -439,23 +439,39 @@
     filter 0.7s ease;
 }
 
+
+/* IMAGEN 01 — RECAUDO Y RECUPERACIÓN DE CARTERA */
+
 .businessImageDebt {
-  background-image:
+  background:
     linear-gradient(
-      rgba(0, 26, 17, 0.2),
-      rgba(0, 26, 17, 0.4)
+      0deg,
+      rgba(0, 26, 17, 0.38),
+      rgba(0, 26, 17, 0.05)
     ),
-    url("https://images.pexels.com/photos/7841456/pexels-photo-7841456.jpeg?auto=compress&cs=tinysrgb&w=1200");
+    url("https://images.pexels.com/photos/33175669/pexels-photo-33175669/free-photo-of-office-desk-with-calculator-and-financial-report.jpeg?auto=compress&dpr=1&h=750&w=1260");
+
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
 }
 
+/* IMAGEN 02 — LITIGIO Y SERVICIOS JURÍDICOS */
+
 .businessImageLaw {
-  background-image:
+  background:
     linear-gradient(
-      rgba(0, 26, 17, 0.2),
-      rgba(0, 26, 17, 0.4)
+      0deg,
+      rgba(0, 26, 17, 0.42),
+      rgba(0, 26, 17, 0.05)
     ),
-    url("https://images.pexels.com/photos/4427423/pexels-photo-4427423.jpeg?auto=compress&cs=tinysrgb&w=1200");
+    url("https://images.pexels.com/photos/5668882/pexels-photo-5668882.jpeg?auto=compress&dpr=1&h=750&w=1260");
+
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
 }
+
 
 .businessCard:hover .businessImageDebt,
 .businessCard:hover .businessImageLaw {

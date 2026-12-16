@@ -99,7 +99,7 @@ export default function ContactPage() {
           </span>
 
           <h1>
-            Hablemos de <span>su caso.</span>
+            Hablemos de <span>su caso</span>
           </h1>
 
           <p>
@@ -125,7 +125,7 @@ export default function ContactPage() {
           <span className={styles.eyebrow}>CANALES DE ATENCIÓN</span>
 
           <h2>
-            Estamos a su <span>disposición.</span>
+            Estamos a su <span>disposición</span>
           </h2>
 
           <p>
@@ -195,7 +195,7 @@ export default function ContactPage() {
 
             <h2>
               Cerca de sus necesidades,
-              <span> en todo Colombia.</span>
+              <span> en todo Colombia</span>
             </h2>
 
             <p>
@@ -219,7 +219,7 @@ export default function ContactPage() {
           </span>
 
           <h2>
-            También estamos en <span>redes.</span>
+            También estamos en <span>redes</span>
           </h2>
 
           <p>
