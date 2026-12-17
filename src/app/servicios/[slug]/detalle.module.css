@@ -136,10 +136,10 @@
   max-width: 850px;
   margin-top: 22px;
   font-family: var(--font-heading);
-  font-size: clamp(43px, 6vw, 70px);
+  font-size: clamp(42px, 5.2vw, 64px);
   font-weight: 500;
-  line-height: 1.16;
-  letter-spacing: -1.2px;
+  line-height: 1.2;
+  letter-spacing: -1.3px;
 }
 
 .heroContent > p {
@@ -147,7 +147,7 @@
   margin: 25px 0 35px;
   color: rgba(246, 242, 233, 0.75);
   font-size: 17px;
-  line-height: 1.95;
+  line-height: 1.9;
 }
 
 .heroButton {
@@ -157,7 +157,7 @@
   padding: 15px 23px;
   border: 1px solid rgba(201, 162, 74, 0.6);
   color: var(--color-gold-light);
-  font-size: 14px;
+  font-size: 15px;
   font-weight: 800;
   background: rgba(201, 162, 74, 0.05);
   transition:
@@ -201,6 +201,7 @@
   background: var(--color-gold);
 }
 
+
 /* =========================================
    DESCRIPCIÓN
 ========================================= */
@@ -214,7 +215,7 @@
 .descriptionGrid {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 90px;
+  gap: 50px 90px;
   align-items: start;
 }
 
@@ -225,6 +226,8 @@
 .descriptionHeading h2 {
   max-width: 550px;
   margin-top: 23px;
+  font-size: clamp(30px, 3.5vw, 40px);
+  line-height: 1.25;
 }
 
 .headingDecoration {
@@ -244,16 +247,25 @@
   animation: decorationLine 1.5s ease forwards;
 }
 
+.descriptionText {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
 .descriptionText > p {
   color: var(--color-text-light);
   font-size: 17px;
-  line-height: 2;
+  line-height: 1.9;
 }
 
 .objective {
   position: relative;
+  isolation: isolate;
   overflow: hidden;
-  margin-top: 35px;
+  width: min(100%, 650px);
+  margin: 35px auto 0;
   padding: 30px;
   border-left: 3px solid var(--color-gold);
   background: white;
@@ -280,6 +292,13 @@
   filter: blur(35px);
 }
 
+.objectiveReveal {
+  grid-column: 1 / -1;
+  display: flex;
+  justify-content: center;
+  width: 100%;
+}
+
 .objectiveTop {
   position: relative;
   z-index: 1;
@@ -301,7 +320,7 @@
 
 .objectiveTop > span {
   color: var(--color-text-light);
-  font-size: 10px;
+  font-size: 11px;
   font-weight: 800;
   letter-spacing: 2px;
 }
@@ -312,8 +331,9 @@
   margin-top: 25px;
   color: var(--color-primary);
   font-family: var(--font-heading);
-  font-size: 25px;
+  font-size: 24px;
   font-weight: 500;
+  line-height: 1.35;
 }
 
 .objective > p {
@@ -321,8 +341,8 @@
   z-index: 1;
   margin-top: 13px;
   color: var(--color-text-light);
-  font-size: 15px;
-  line-height: 1.9;
+  font-size: 16px;
+  line-height: 1.85;
 }
 
 .objectiveLine {
@@ -337,6 +357,7 @@
   width: 90px;
 }
 
+
 /* =========================================
    ENCABEZADOS DE SECCIÓN
 ========================================= */
@@ -349,13 +370,16 @@
 
 .sectionHeading h2 {
   margin-top: 22px;
+  font-size: clamp(30px, 3.5vw, 40px);
+  line-height: 1.25;
 }
 
 .sectionHeading > p {
   max-width: 650px;
   margin-top: 18px;
-  font-size: 16px;
+  font-size: 17px;
   line-height: 1.9;
+  color: var(--color-text-light);
 }
 
 .sectionHeadingLine {
@@ -364,6 +388,7 @@
   margin-top: 25px;
   background: var(--color-gold);
 }
+
 
 /* =========================================
    BENEFICIOS
@@ -455,8 +480,8 @@
 
 .benefitItem > p {
   color: var(--color-text);
-  font-size: 15px;
-  line-height: 1.8;
+  font-size: 16px;
+  line-height: 1.75;
 }
 
 .benefitLine {
@@ -473,6 +498,7 @@
 .benefitItem:hover .benefitLine {
   width: 100%;
 }
+
 
 /* =========================================
    PROCESO
@@ -549,16 +575,16 @@
   margin-top: 35px;
   color: var(--color-primary);
   font-family: var(--font-heading);
-  font-size: 23px;
+  font-size: 22px;
   font-weight: 500;
-  line-height: 1.35;
+  line-height: 1.4;
 }
 
 .processItem > p {
   margin-top: 15px;
   color: var(--color-text-light);
-  font-size: 15px;
-  line-height: 1.9;
+  font-size: 16px;
+  line-height: 1.85;
 }
 
 .processLine {
@@ -574,6 +600,7 @@
 .processItem:hover .processLine {
   width: 100%;
 }
+
 
 /* =========================================
    CTA
@@ -669,17 +696,17 @@
   max-width: 780px;
   margin: 0 auto;
   font-family: var(--font-heading);
-  font-size: clamp(37px, 4.8vw, 55px);
+  font-size: clamp(32px, 3.7vw, 43px);
   font-weight: 500;
-  line-height: 1.25;
+  line-height: 1.3;
 }
 
 .ctaContent > p {
   max-width: 650px;
   margin: 23px auto 32px;
   color: rgba(246, 242, 233, 0.72);
-  font-size: 16px;
-  line-height: 1.95;
+  font-size: 17px;
+  line-height: 1.9;
 }
 
 .ctaButton {
@@ -690,7 +717,7 @@
   border: 1px solid rgba(201, 162, 74, 0.65);
   color: var(--color-primary-dark);
   background: var(--color-gold);
-  font-size: 14px;
+  font-size: 15px;
   font-weight: 800;
   transition:
     transform 0.35s ease,
@@ -731,6 +758,7 @@
   height: 1px;
   background: var(--color-gold);
 }
+
 
 /* =========================================
    ANIMACIONES
@@ -782,6 +810,7 @@
   }
 }
 
+
 /* =========================================
    RESPONSIVE
 ========================================= */
@@ -827,12 +856,18 @@
   }
 
   .heroContent h1 {
-    font-size: clamp(39px, 10vw, 52px);
+    font-size: clamp(37px, 9vw, 48px);
+    line-height: 1.2;
     letter-spacing: -0.8px;
   }
 
   .heroContent > p {
-    font-size: 15px;
+    font-size: 16px;
+    line-height: 1.85;
+  }
+
+  .heroButton {
+    font-size: 14px;
   }
 
   .heroFooter {
@@ -841,8 +876,14 @@
     letter-spacing: 2px;
   }
 
+  .descriptionHeading h2,
+  .sectionHeading h2 {
+    font-size: 30px;
+  }
+
   .descriptionText > p {
     font-size: 16px;
+    line-height: 1.85;
   }
 
   .objective {
@@ -850,7 +891,7 @@
   }
 
   .objective h3 {
-    font-size: 23px;
+    font-size: 22px;
   }
 
   .objective > p {
@@ -863,6 +904,10 @@
 
   .sectionHeading {
     margin-bottom: 35px;
+  }
+
+  .sectionHeading > p {
+    font-size: 16px;
   }
 
   .benefitGrid {
@@ -883,7 +928,7 @@
   }
 
   .benefitItem > p {
-    font-size: 14px;
+    font-size: 15px;
   }
 
   .processGrid {
@@ -898,7 +943,7 @@
 
   .processItem h3 {
     margin-top: 27px;
-    font-size: 22px;
+    font-size: 21px;
   }
 
   .processItem > p {
@@ -910,11 +955,15 @@
   }
 
   .ctaContent h2 {
-    font-size: 35px;
+    font-size: 32px;
   }
 
   .ctaContent > p {
-    font-size: 15px;
+    font-size: 16px;
+  }
+
+  .ctaButton {
+    font-size: 14px;
   }
 
   .ctaFooter {
@@ -926,7 +975,7 @@
 
 @media (max-width: 380px) {
   .heroContent h1 {
-    font-size: 36px;
+    font-size: 35px;
   }
 
   .objective {
@@ -945,9 +994,10 @@
   }
 
   .ctaContent h2 {
-    font-size: 31px;
+    font-size: 29px;
   }
 }
+
 
 /* =========================================
    REDUCCIÓN DE MOVIMIENTO

@@ -4,7 +4,9 @@
   color: var(--color-text, #1d2924);
 }
 
-/* HERO */
+/* =========================================
+   HERO
+========================================= */
 
 .hero {
   position: relative;
@@ -39,17 +41,19 @@
   display: inline-block;
   margin-bottom: 18px;
   color: #b99b5e;
-  font-size: 0.72rem;
+  font-size: 14px;
   font-weight: 700;
   letter-spacing: 2px;
+  text-transform: uppercase;
 }
 
 .hero h1 {
   margin: 0;
   font-family: var(--font-heading, Georgia, serif);
-  font-size: clamp(2.7rem, 5vw, 4.4rem);
+  font-size: clamp(42px, 5.2vw, 64px);
   font-weight: 500;
-  line-height: 1.12;
+  line-height: 1.2;
+  letter-spacing: -1.2px;
 }
 
 .hero h1 span,
@@ -63,8 +67,8 @@
   max-width: 620px;
   margin: 25px 0 30px;
   color: rgba(248, 246, 240, 0.78);
-  font-size: 1rem;
-  line-height: 1.8;
+  font-size: 17px;
+  line-height: 1.85;
 }
 
 .heroActions {
@@ -81,13 +85,16 @@
   background: #b99b5e;
   color: #142c23;
   text-decoration: none;
-  font-size: 0.88rem;
+  font-size: 15px;
   font-weight: 700;
-  transition: background 0.25s ease;
+  transition:
+    background 0.25s ease,
+    transform 0.25s ease;
 }
 
 .primaryButton:hover {
   background: #d0b579;
+  transform: translateY(-2px);
 }
 
 .heroDecoration {
@@ -116,7 +123,9 @@
   inset: 75px;
 }
 
-/* CANALES */
+/* =========================================
+   CANALES DE CONTACTO
+========================================= */
 
 .contactSection {
   max-width: 1200px;
@@ -135,17 +144,18 @@
 .socialSection h2 {
   margin: 0;
   font-family: var(--font-heading, Georgia, serif);
-  font-size: clamp(2rem, 3.5vw, 3rem);
+  font-size: clamp(32px, 3.5vw, 42px);
   font-weight: 500;
   line-height: 1.2;
+  letter-spacing: -0.5px;
 }
 
 .sectionHeading p,
 .socialSection p {
   margin-top: 18px;
   color: #747b75;
-  font-size: 0.95rem;
-  line-height: 1.8;
+  font-size: 16px;
+  line-height: 1.85;
 }
 
 .channelsGrid {
@@ -165,11 +175,13 @@
   background: #fffefa;
   transition:
     transform 0.25s ease,
-    box-shadow 0.25s ease;
+    box-shadow 0.25s ease,
+    border-color 0.25s ease;
 }
 
 .channelCard:hover {
   transform: translateY(-5px);
+  border-color: rgba(185, 155, 94, 0.5);
   box-shadow: 0 15px 35px rgba(20, 44, 35, 0.07);
 }
 
@@ -187,23 +199,25 @@
 .channelCard h3 {
   margin: 0 0 10px;
   font-family: var(--font-heading, Georgia, serif);
-  font-size: 1.5rem;
+  font-size: 25px;
   font-weight: 500;
+  line-height: 1.3;
 }
 
 .channelCard > p {
   min-height: 50px;
   margin: 0;
   color: #777d77;
-  font-size: 0.9rem;
-  line-height: 1.7;
+  font-size: 16px;
+  line-height: 1.8;
 }
 
 .channelValue {
   margin-top: 22px;
   color: #1d3b2e;
-  font-size: 0.9rem;
+  font-size: 16px;
   font-weight: 600;
+  line-height: 1.5;
 }
 
 .channelLink,
@@ -213,21 +227,27 @@
   gap: 9px;
   margin-top: 20px;
   color: #9b7b3e;
-  font-size: 0.85rem;
+  font-size: 15px;
   font-weight: 700;
   text-decoration: none;
+  transition:
+    color 0.25s ease,
+    gap 0.25s ease;
 }
 
 .channelLink:hover {
+  gap: 13px;
   color: #142c23;
 }
 
 .pendingLink {
   color: #99958b;
-  font-size: 0.8rem;
+  font-size: 14px;
 }
 
-/* UBICACIÓN Y COBERTURA */
+/* =========================================
+   UBICACIÓN Y COBERTURA
+========================================= */
 
 .locationSection {
   display: flex;
@@ -260,15 +280,15 @@
 
 .locationContent h2 {
   max-width: 550px;
-  font-size: clamp(1.8rem, 3vw, 2.5rem);
+  font-size: clamp(29px, 3vw, 38px);
 }
 
 .locationContent p {
   max-width: 520px;
   margin: 16px 0 0;
   color: rgba(248, 246, 240, 0.7);
-  font-size: 0.9rem;
-  line-height: 1.8;
+  font-size: 16px;
+  line-height: 1.85;
 }
 
 .locationBadge {
@@ -279,17 +299,21 @@
   padding: 14px 18px;
   border: 1px solid rgba(185, 155, 94, 0.4);
   color: #e3d5b4;
-  font-size: 0.8rem;
+  font-size: 14px;
+  line-height: 1.5;
 }
 
 .locationBadge span {
   width: 8px;
   height: 8px;
+  flex-shrink: 0;
   border-radius: 50%;
   background: #b99b5e;
 }
 
-/* REDES SOCIALES */
+/* =========================================
+   REDES SOCIALES
+========================================= */
 
 .socialSection {
   display: flex;
@@ -325,9 +349,13 @@
   border: 1px solid #e7e2d7;
   background: #fffefa;
   color: #1d3b2e;
-  font-size: 0.87rem;
+  font-size: 15px;
   font-weight: 600;
   text-decoration: none;
+  transition:
+    border-color 0.25s ease,
+    background 0.25s ease,
+    transform 0.25s ease;
 }
 
 .socialButton > svg:last-child {
@@ -336,6 +364,7 @@
 }
 
 .socialButton:hover:not(.socialDisabled) {
+  transform: translateX(3px);
   border-color: #b99b5e;
   background: #f1eee5;
 }
@@ -348,11 +377,13 @@
 .comingSoon {
   margin-left: auto;
   color: #a49f92;
-  font-size: 0.7rem;
+  font-size: 13px;
   font-weight: 400;
 }
 
-/* PRIVACIDAD */
+/* =========================================
+   PRIVACIDAD
+========================================= */
 
 .privacyNote {
   display: flex;
@@ -371,11 +402,13 @@
 
 .privacyNote p {
   margin: 0;
-  font-size: 0.8rem;
-  line-height: 1.8;
+  font-size: 14px;
+  line-height: 1.85;
 }
 
-/* RESPONSIVE */
+/* =========================================
+   RESPONSIVE
+========================================= */
 
 @media (max-width: 850px) {
   .locationSection,
@@ -397,9 +430,34 @@
 }
 
 @media (max-width: 600px) {
+  /* HERO */
+
   .hero {
     min-height: 400px;
     padding: 75px 25px;
+  }
+
+  .hero h1 {
+    font-size: clamp(38px, 9vw, 48px);
+    line-height: 1.17;
+    letter-spacing: -0.7px;
+  }
+
+  .heroContent > p {
+    margin: 20px 0 25px;
+    font-size: 16px;
+    line-height: 1.8;
+  }
+
+  .eyebrow {
+    margin-bottom: 15px;
+    font-size: 12px;
+    letter-spacing: 1.7px;
+  }
+
+  .primaryButton {
+    padding: 13px 18px;
+    font-size: 14px;
   }
 
   .heroDecoration {
@@ -408,12 +466,26 @@
     height: 300px;
   }
 
+  /* CANALES */
+
   .contactSection {
     padding: 75px 20px;
   }
 
   .sectionHeading {
     margin-bottom: 35px;
+  }
+
+  .sectionHeading h2,
+  .socialSection h2 {
+    font-size: 32px;
+    line-height: 1.2;
+  }
+
+  .sectionHeading p,
+  .socialSection p {
+    font-size: 15px;
+    line-height: 1.8;
   }
 
   .channelsGrid {
@@ -425,6 +497,26 @@
     padding: 28px;
   }
 
+  .channelCard h3 {
+    font-size: 23px;
+  }
+
+  .channelCard > p {
+    min-height: auto;
+    font-size: 15px;
+  }
+
+  .channelValue {
+    font-size: 15px;
+  }
+
+  .channelLink,
+  .pendingLink {
+    font-size: 14px;
+  }
+
+  /* UBICACIÓN */
+
   .locationSection {
     margin-bottom: 75px;
     padding: 28px 22px;
@@ -435,82 +527,85 @@
     gap: 20px;
   }
 
+  .locationContent h2 {
+    font-size: 29px;
+  }
+
+  .locationContent p {
+    font-size: 15px;
+    line-height: 1.8;
+  }
+
+  .locationBadge {
+    padding: 12px 15px;
+    font-size: 13px;
+  }
+
+  /* REDES SOCIALES */
+
   .socialSection {
     padding: 0 20px 75px;
   }
 
+  .socialButton {
+    min-height: 53px;
+    padding: 11px 14px;
+    font-size: 14px;
+  }
+
+  .comingSoon {
+    font-size: 12px;
+  }
+
+  /* PRIVACIDAD */
+
   .privacyNote {
+    gap: 12px;
     padding: 0 20px 45px;
+  }
+
+  .privacyNote p {
+    font-size: 13px;
+    line-height: 1.8;
   }
 }
 
+@media (max-width: 380px) {
+  .hero h1 {
+    font-size: 36px;
+  }
+
+  .sectionHeading h2,
+  .socialSection h2 {
+    font-size: 29px;
+  }
+
+  .channelCard {
+    padding: 24px;
+  }
+
+  .locationSection {
+    margin-right: 14px;
+    margin-left: 14px;
+    padding: 25px 19px;
+  }
+}
 
 /* =========================================
-   MEJORA DE LEGIBILIDAD - CONTACTO
+   ACCESIBILIDAD
 ========================================= */
 
-/* Hero */
-.heroContent > p {
-  font-size: 16px;
-  line-height: 1.9;
-}
+@media (prefers-reduced-motion: reduce) {
+  .channelCard,
+  .primaryButton,
+  .channelLink,
+  .socialButton {
+    transition: none;
+  }
 
-.primaryButton {
-  font-size: 16px;
+  .channelCard:hover,
+  .primaryButton:hover,
+  .socialButton:hover:not(.socialDisabled) {
+    transform: none;
+  }
 }
-
-/* Encabezados de sección */
-.sectionHeading p,
-.socialSection p {
-  font-size: 16px;
-  line-height: 1.9;
-}
-
-/* Tarjetas de contacto */
-.channelCard > p {
-  font-size: 16px;
-  line-height: 1.85;
-}
-
-.channelValue {
-  font-size: 16px;
-}
-
-.channelLink {
-  font-size: 16px;
-}
-
-.pendingLink {
-  font-size: 16px;
-}
-
-/* Ubicación y cobertura */
-.locationContent p {
-  font-size: 16px;
-  line-height: 1.9;
-}
-
-.locationBadge {
-  font-size: 16px;
-}
-
-/* Redes sociales */
-.socialButton {
-  font-size: 16px;
-}
-
-.comingSoon {
-  font-size: 16px;
-}
-
-/* Nota de privacidad */
-.privacyNote p {
-  font-size: 16px;
-  line-height: 1.9;
-}
-
-/* Etiquetas decorativas */
-.eyebrow {
-  font-size: 16px;
-}
-

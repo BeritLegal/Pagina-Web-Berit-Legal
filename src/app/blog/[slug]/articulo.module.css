@@ -51,7 +51,7 @@
   flex-wrap: wrap;
   gap: 12px;
   color: rgba(246, 242, 233, 0.62);
-  font-size: 14px;
+  font-size: 13px;
   line-height: 1.7;
 }
 
@@ -71,17 +71,17 @@
 .heroContent h1 {
   margin-top: 24px;
   font-family: var(--font-heading);
-  font-size: clamp(40px, 5.5vw, 68px);
+  font-size: clamp(38px, 5vw, 62px);
   font-weight: 500;
-  line-height: 1.18;
-  letter-spacing: -0.7px;
+  line-height: 1.2;
+  letter-spacing: -1px;
 }
 
 .heroContent > p {
   max-width: 700px;
   margin-top: 24px;
   color: rgba(246, 242, 233, 0.77);
-  font-size: 18px;
+  font-size: 17px;
   line-height: 1.9;
 }
 
@@ -91,7 +91,7 @@
   gap: 16px 25px;
   margin-top: 32px;
   color: rgba(246, 242, 233, 0.72);
-  font-size: 14px;
+  font-size: 13px;
   line-height: 1.7;
 }
 
@@ -186,7 +186,7 @@
   border-bottom: 1px solid rgba(0, 38, 25, 0.16);
   color: var(--color-primary);
   font-family: var(--font-heading);
-  font-size: 25px;
+  font-size: 22px;
   line-height: 1.65;
 }
 
@@ -220,7 +220,7 @@
   display: inline-block;
   margin-bottom: 13px;
   color: #a7833d;
-  font-size: 13px;
+  font-size: 12px;
   font-weight: 800;
   letter-spacing: 2px;
 }
@@ -229,7 +229,7 @@
   margin-bottom: 15px;
   color: var(--color-primary);
   font-family: var(--font-heading);
-  font-size: clamp(27px, 3vw, 33px);
+  font-size: clamp(26px, 2.8vw, 32px);
   font-weight: 500;
   line-height: 1.35;
 }
@@ -251,7 +251,7 @@
   margin-bottom: 19px;
   color: #58645c;
   font-size: 17px;
-  line-height: 2;
+  line-height: 1.9;
   text-align: left;
 }
 
@@ -294,7 +294,7 @@
 .disclaimer strong {
   color: var(--color-primary);
   font-family: var(--font-heading);
-  font-size: 20px;
+  font-size: 19px;
   font-weight: 500;
 }
 
@@ -302,7 +302,7 @@
   margin-top: 10px;
   color: var(--color-text-light);
   font-size: 15px;
-  line-height: 1.9;
+  line-height: 1.85;
 }
 
 /* =========================================
@@ -384,7 +384,7 @@
   z-index: 1;
   margin-top: 22px;
   font-family: var(--font-heading);
-  font-size: 27px;
+  font-size: 25px;
   font-weight: 500;
   line-height: 1.4;
 }
@@ -395,7 +395,7 @@
   margin-top: 17px;
   color: rgba(246, 242, 233, 0.78);
   font-size: 15px;
-  line-height: 1.9;
+  line-height: 1.85;
 }
 
 .sidebarCard :global(.btn) {
@@ -453,8 +453,9 @@
   margin-bottom: 18px;
   color: var(--color-primary);
   font-family: var(--font-heading);
-  font-size: 25px;
+  font-size: 23px;
   font-weight: 500;
+  line-height: 1.4;
 }
 
 .relatedLine {
@@ -490,13 +491,13 @@
 
 .relatedNumber {
   color: #a7833d;
-  font-size: 13px;
+  font-size: 12px;
   font-weight: 800;
 }
 
 .relatedItem div > span {
   color: #98732c;
-  font-size: 12px;
+  font-size: 11px;
   font-weight: 800;
   letter-spacing: 0.8px;
   line-height: 1.5;
@@ -508,7 +509,7 @@
   margin-top: 8px;
   color: var(--color-primary);
   font-family: var(--font-heading);
-  font-size: 18px;
+  font-size: 17px;
   font-weight: 500;
   line-height: 1.45;
   transition: color 0.3s ease;
@@ -568,7 +569,7 @@
   }
 
   .sidebarCard h3 {
-    font-size: 24px;
+    font-size: 23px;
   }
 }
 
@@ -607,7 +608,8 @@
   }
 
   .heroContent h1 {
-    font-size: clamp(35px, 9vw, 45px);
+    font-size: clamp(34px, 8.5vw, 44px);
+    letter-spacing: -0.5px;
   }
 
   .heroContent > p {
@@ -617,11 +619,11 @@
   .meta {
     flex-direction: column;
     gap: 13px;
-    font-size: 13px;
+    font-size: 12px;
   }
 
   .breadcrumb {
-    font-size: 13px;
+    font-size: 12px;
   }
 
   .articleLayout {
@@ -635,7 +637,8 @@
   .articleIntro {
     margin-top: 28px;
     padding-left: 19px;
-    font-size: 21px;
+    font-size: 20px;
+    line-height: 1.6;
   }
 
   .content section {
@@ -643,12 +646,12 @@
   }
 
   .content h2 {
-    font-size: 27px;
+    font-size: 26px;
   }
 
   .content p {
     font-size: 16px;
-    line-height: 1.9;
+    line-height: 1.85;
   }
 
   .disclaimer {
@@ -669,7 +672,7 @@
   }
 
   .sidebarCard h3 {
-    font-size: 25px;
+    font-size: 24px;
   }
 
   .sidebarCard p {
@@ -677,11 +680,11 @@
   }
 
   .related > h3 {
-    font-size: 23px;
+    font-size: 22px;
   }
 
   .relatedItem strong {
-    font-size: 17px;
+    font-size: 16px;
   }
 }
 

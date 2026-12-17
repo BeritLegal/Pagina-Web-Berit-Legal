@@ -1,4 +1,6 @@
+
 :root {
+  /* COLORES */
   --color-primary: #002619;
   --color-primary-light: #0B3B2B;
   --color-primary-dark: #001A11;
@@ -11,17 +13,32 @@
   --color-text: #202923;
   --color-text-light: #68736C;
 
+  /* TIPOGRAFÍA */
   --font-size-base: 18px;
-  --font-size-small: 16px;
-  --font-size-label: 16px;
+  --font-size-small: 17px;
+  --font-size-label: 12px;
 
   --font-heading: var(--font-playfair), Georgia, serif;
   --font-body: var(--font-manrope), Arial, sans-serif;
   --font-editorial: var(--font-cormorant), Georgia, serif;
 
+  /* JERARQUÍA TIPOGRÁFICA */
+  --font-h1: clamp(42px, 5.2vw, 66px);
+  --font-h2: clamp(32px, 3.5vw, 44px);
+  --font-h3: clamp(22px, 2vw, 27px);
+  --font-h4: 19px;
+
+  --font-paragraph: 17px;
+  --font-button: 14px;
+
+  /* ESTRUCTURA */
   --container-width: 1200px;
   --header-height: 86px;
 }
+
+/* =========================================================
+   RESET
+========================================================= */
 
 * {
   box-sizing: border-box;
@@ -63,6 +80,10 @@ img {
   max-width: 100%;
 }
 
+/* =========================================================
+   CONTENEDORES
+========================================================= */
+
 .container {
   width: min(100% - 48px, var(--container-width));
   margin-inline: auto;
@@ -72,14 +93,19 @@ img {
   padding: 100px 0;
 }
 
+/* =========================================================
+   ETIQUETAS DE SECCIÓN
+========================================================= */
+
 .section-label {
   display: inline-flex;
   align-items: center;
   gap: 12px;
   color: var(--color-gold);
-  font-size: 11px;
+  font-size: var(--font-size-label);
   font-weight: 800;
-  letter-spacing: 3px;
+  letter-spacing: 2.5px;
+  line-height: 1.4;
   text-transform: uppercase;
 }
 
@@ -87,35 +113,55 @@ img {
   content: "";
   width: 28px;
   height: 1px;
+  flex-shrink: 0;
   background: currentColor;
 }
 
+/* =========================================================
+   TÍTULOS
+========================================================= */
+
 .section-title {
   font-family: var(--font-heading);
-  font-size: clamp(34px, 4vw, 52px);
+  font-size: var(--font-h2);
   font-weight: 500;
-  line-height: 1.2;
+  line-height: 1.22;
+  letter-spacing: -0.6px;
 }
+
+/* =========================================================
+   DESCRIPCIONES
+========================================================= */
 
 .section-description {
   color: var(--color-text-light);
-  font-size: 15px;
-  line-height: 1.9;
+  font-size: var(--font-paragraph);
+  line-height: 1.85;
 }
+
+/* =========================================================
+   BOTONES Y CTA
+========================================================= */
 
 .btn {
   display: inline-flex;
   align-items: center;
   justify-content: center;
   gap: 10px;
-  min-height: 52px;
-  padding: 0 25px;
+  min-height: 54px;
+  padding: 0 27px;
   border: 1px solid transparent;
-  font-size: 12px;
+  font-family: var(--font-body);
+  font-size: var(--font-button);
   font-weight: 800;
-  letter-spacing: 1px;
+  letter-spacing: 0.6px;
+  line-height: 1.4;
   text-transform: uppercase;
-  transition: 0.3s ease;
+  transition:
+    background 0.3s ease,
+    color 0.3s ease,
+    border-color 0.3s ease,
+    transform 0.3s ease;
 }
 
 .btn-primary {
@@ -138,14 +184,28 @@ img {
   color: var(--color-gold);
 }
 
+/* =========================================================
+   SELECCIÓN
+========================================================= */
+
 ::selection {
   background: var(--color-gold);
   color: var(--color-primary-dark);
 }
 
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
 @media (max-width: 768px) {
   :root {
     --header-height: 74px;
+
+    --font-h2: clamp(29px, 6vw, 36px);
+    --font-h3: 22px;
+
+    --font-paragraph: 16.5px;
+    --font-button: 13px;
   }
 
   .container {
@@ -154,5 +214,26 @@ img {
 
   .section {
     padding: 72px 0;
+  }
+
+  .section-label {
+    font-size: 11px;
+    letter-spacing: 2px;
+  }
+
+  .btn {
+    min-height: 52px;
+    padding-inline: 23px;
+  }
+}
+
+@media (max-width: 400px) {
+  :root {
+    --font-h2: 28px;
+    --font-paragraph: 16px;
+  }
+
+  .container {
+    width: min(100% - 32px, var(--container-width));
   }
 }

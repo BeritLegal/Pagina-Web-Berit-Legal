@@ -63,7 +63,7 @@ export default function ContactPage() {
         : "Próximamente",
       href: whatsappLink,
       icon: MessageCircle,
-      action: "Contactar",
+      action: "Comuníquese con nosotros",
     },
   ];
 
@@ -111,7 +111,7 @@ export default function ContactPage() {
 
           <div className={styles.heroActions}>
             <Link href="/servicios" className={styles.primaryButton}>
-              Conocer nuestros servicios
+              Conozca nuestros servicios
               <ArrowUpRight size={17} />
             </Link>
           </div>
@@ -239,7 +239,7 @@ export default function ContactPage() {
                 href={network.href}
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label={`Visitar ${network.name} de BERIT LEGAL`}
+                aria-label={`Consulte el perfil de ${network.name} de BERIT LEGAL`}
                 className={styles.socialButton}
               >
                 <Icon size={21} />

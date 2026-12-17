@@ -108,7 +108,7 @@ export default function HomePage() {
             </p>
 
             <Link href="/nuestra-firma" className={styles.textLink}>
-              Conoce nuestra firma <ArrowUpRight size={17} />
+              Conozca nuestra firma <ArrowUpRight size={17} />
             </Link>
           </Reveal>
 
@@ -205,7 +205,7 @@ export default function HomePage() {
                   </ul>
 
                   <Link href="/servicios" className={styles.businessLink}>
-                    Explorar servicios de recaudo <ArrowUpRight size={18} />
+                    Conozca nuestros servicios de recaudo <ArrowUpRight size={18} />
                   </Link>
                 </div>
               </article>
@@ -240,7 +240,7 @@ export default function HomePage() {
                     href="/nuestra-firma"
                     className={styles.businessLink}
                   >
-                    Conocer nuestra práctica jurídica <ArrowUpRight size={18} />
+                    Conozca nuestra práctica jurídica <ArrowUpRight size={18} />
                   </Link>
                 </div>
               </article>
@@ -383,7 +383,7 @@ export default function HomePage() {
                 </div>
 
                 <Link href="/servicios" className={styles.collectionLink}>
-                  Conocer servicios de recaudo <ArrowUpRight size={17} />
+                  Consulte nuestros servicios de recaudo <ArrowUpRight size={17} />
                 </Link>
               </article>
 
@@ -435,7 +435,7 @@ export default function HomePage() {
                 </div>
 
                 <Link href="/servicios" className={styles.collectionLink}>
-                  Conocer servicios de recaudo <ArrowUpRight size={17} />
+                  Solicite un diagnóstico de su cartera <ArrowUpRight size={17} />
                 </Link>
               </article>
             </div>
@@ -758,14 +758,14 @@ export default function HomePage() {
           <Reveal direction="up" distance={30} duration={0.8} delay={0.3}>
             <div className={styles.finalCtaActions}>
               <Link href="/contacto" className="btn btn-primary">
-                Contactar con la firma <ArrowUpRight size={17} />
+                Contacte con nuestra firma <ArrowUpRight size={17} />
               </Link>
 
               <Link
                 href="/servicios"
                 className={styles.finalCtaSecondary}
               >
-                Explorar nuestros servicios <ArrowRight size={17} />
+                Consulte nuestros servicios <ArrowRight size={17} />
               </Link>
             </div>
           </Reveal>

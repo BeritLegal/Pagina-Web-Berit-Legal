@@ -34,7 +34,7 @@ const icons = {
 export const metadata = {
   title: "Servicios de Recuperación de Cartera en Colombia",
   description:
-    "Conoce los servicios de BERIT LEGAL: cobro prejurídico y jurídico, recuperación de cartera, cobro de facturas, pagarés, letras de cambio, cánones de arrendamiento y medidas cautelares en Colombia.",
+    "Conozca los servicios de BERIT LEGAL: cobro prejurídico y jurídico, recuperación de cartera, cobro de facturas, pagarés, letras de cambio, cánones de arrendamiento y medidas cautelares en Colombia.",
   alternates: {
     canonical: "/servicios",
   },
@@ -82,7 +82,7 @@ export default function ServicesPage() {
             <Reveal direction="up" distance={25} delay={0.4}>
               <div className={styles.heroAction}>
                 <Link href="/contacto" className={styles.heroLink}>
-                  Conversemos sobre tu caso
+                  Consulte con nuestra firma sobre su caso
                   <ArrowUpRight size={18} />
                 </Link>
               </div>
@@ -206,7 +206,7 @@ export default function ServicesPage() {
                       className={styles.cardLink}
                       aria-label={`Conocer más sobre ${service.title}`}
                     >
-                      <span>Conocer servicio</span>
+                      <span>Conozca este servicio</span>
                       <ArrowUpRight size={18} />
                     </Link>
 
@@ -234,17 +234,17 @@ export default function ServicesPage() {
             <Reveal direction="left" distance={45}>
               <div>
                 <span className="section-label">
-                  Hablemos
+                  Atención personalizada
                 </span>
 
                 <h2>
-                  ¿Tu empresa necesita fortalecer su gestión de cartera?
+                  ¿Su empresa necesita fortalecer la gestión de cartera?
                 </h2>
 
                 <p>
-                  Conversemos sobre las necesidades de tu organización
-                  y las alternativas jurídicas que podrían resultar
-                  aplicables.
+                  Conozcamos las necesidades de su organización
+                  y evaluemos las alternativas jurídicas que podrían
+                  resultar aplicables.
                 </p>
               </div>
             </Reveal>
@@ -252,7 +252,7 @@ export default function ServicesPage() {
             <Reveal direction="right" distance={45} delay={0.15}>
               <div className={styles.ctaAction}>
                 <Link href="/contacto" className="btn btn-primary">
-                  Solicitar información
+                  Solicite información
                   <ArrowRight size={18} />
                 </Link>
 

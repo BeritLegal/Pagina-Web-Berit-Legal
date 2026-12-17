@@ -169,7 +169,7 @@ async function ServiceDetailContent({ params }) {
 
             <Reveal direction="up" distance={25} delay={0.45}>
               <Link href="/contacto" className={styles.heroButton}>
-                Solicitar información
+                Solicite información
                 <ArrowUpRight size={18} />
               </Link>
             </Reveal>
@@ -194,7 +194,7 @@ async function ServiceDetailContent({ params }) {
               </span>
 
               <h2 className="section-title">
-                Una gestión orientada a las necesidades de tu empresa
+                Una gestión orientada a las necesidades de su empresa
               </h2>
 
               <div className={styles.headingDecoration}>
@@ -204,26 +204,33 @@ async function ServiceDetailContent({ params }) {
           </Reveal>
 
           <Reveal direction="right" distance={50} delay={0.12}>
-            <div className={styles.descriptionText}>
-              <p>{service.description}</p>
+  <div className={styles.descriptionText}>
+    <p>{service.description}</p>
+  </div>
+</Reveal>
 
-              <div className={styles.objective}>
-                <div className={styles.objectiveTop}>
-                  <div className={styles.objectiveIcon}>
-                    <ClipboardCheck size={23} strokeWidth={1.5} />
-                  </div>
+<Reveal
+  direction="up"
+  distance={35}
+  delay={0.2}
+  className={styles.objectiveReveal}
+>
+  <div className={styles.objective}>
+    <div className={styles.objectiveTop}>
+      <div className={styles.objectiveIcon}>
+        <ClipboardCheck size={23} strokeWidth={1.5} />
+      </div>
 
-                  <span>ENFOQUE BERIT LEGAL</span>
-                </div>
+      <span>ENFOQUE BERIT LEGAL</span>
+    </div>
 
-                <h3>Nuestro objetivo</h3>
+    <h3>Nuestro objetivo</h3>
 
-                <p>{service.objective}</p>
+    <p>{service.objective}</p>
 
-                <div className={styles.objectiveLine} />
-              </div>
-            </div>
-          </Reveal>
+    <div className={styles.objectiveLine} />
+  </div>
+</Reveal>
         </div>
       </section>
 
@@ -352,16 +359,16 @@ async function ServiceDetailContent({ params }) {
               </div>
 
               <h2>
-                Conversemos sobre las necesidades de tu empresa
+                Conozcamos las necesidades de su empresa
               </h2>
 
               <p>
-                En BERIT LEGAL podemos orientarte sobre las alternativas
-                de gestión aplicables a las características de tu caso.
+                En BERIT LEGAL podemos orientarle sobre las alternativas
+                de gestión aplicables a las características de su caso.
               </p>
 
               <Link href="/contacto" className={styles.ctaButton}>
-                Contactar con BERIT LEGAL
+                Comuníquese con BERIT LEGAL
                 <ArrowRight size={18} />
               </Link>
             </div>

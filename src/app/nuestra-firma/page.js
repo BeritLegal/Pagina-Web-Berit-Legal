@@ -20,14 +20,14 @@ import styles from "./firma.module.css";
 export const metadata = {
   title: "Nuestra Firma | BERIT LEGAL S.A.S.",
   description:
-    "Conoce BERIT LEGAL S.A.S., firma de abogados con servicios de asesoría jurídica, litigio y recuperación de cartera empresarial en Colombia.",
+  "Conozca BERIT LEGAL S.A.S., firma de abogados con servicios de asesoría jurídica, litigio y recuperación de cartera empresarial en Colombia.",
   alternates: {
     canonical: "/nuestra-firma",
   },
   openGraph: {
     title: "Nuestra Firma | BERIT LEGAL S.A.S.",
     description:
-      "Conoce nuestra visión, enfoque jurídico y compromiso con la asesoría, el litigio y la recuperación de cartera en Colombia.",
+      "Conozca nuestra visión, enfoque jurídico y compromiso con la asesoría, el litigio y la recuperación de cartera en Colombia.",
     url: "/nuestra-firma",
     type: "website",
   },
@@ -146,7 +146,7 @@ export default function OurFirmPage() {
               duration={0.9}
             >
               <Link href="/contacto" className="btn btn-primary">
-                Hablemos de tu empresa
+                Conversemos sobre sus necesidades jurídicas
                 <ArrowUpRight size={17} />
               </Link>
             </Reveal>
@@ -291,7 +291,7 @@ export default function OurFirmPage() {
               </p>
 
               <Link href="/contacto" className={styles.textLink}>
-                Conversemos sobre tu caso
+                Consulte con nuestra firma sobre su caso
                 <ArrowRight size={17} />
               </Link>
             </Reveal>
@@ -500,7 +500,7 @@ export default function OurFirmPage() {
               </p>
 
               <Link href="/contacto" className={styles.textLink}>
-                Conoce nuestros canales de atención
+                Conozca nuestros canales de atención
                 <ArrowRight size={17} />
               </Link>
             </Stagger>
@@ -553,7 +553,7 @@ export default function OurFirmPage() {
           >
             <div className={`hero-actions ${styles.ctaActions}`}>
               <Link href="/contacto" className="btn btn-primary">
-                Contactar con la firma
+                Comuníquese con nuestra firma
                 <ArrowRight size={17} />
               </Link>
 
@@ -563,7 +563,7 @@ export default function OurFirmPage() {
                 rel="noopener noreferrer"
                 className="btn btn-outline"
               >
-                Hablar por WhatsApp
+                Comuníquese con nosotros por WhatsApp
               </a>
             </div>
           </Reveal>
