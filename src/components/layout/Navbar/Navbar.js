@@ -48,7 +48,6 @@ export default function Navbar() {
             alt="BERIT LEGAL - Firma de abogados"
             width={460}
             height={420}
-            priority
             className={styles.logoImage}
           />
         </Link>
