@@ -17,7 +17,7 @@ export const contactInfo = {
   },
 
   social: {
-    instagram: "",
+    instagram: "https://www.instagram.com/berit.legal/",
     linkedin: "",
     facebook: "",
   },

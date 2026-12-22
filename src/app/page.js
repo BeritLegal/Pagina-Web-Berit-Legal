@@ -546,189 +546,194 @@
         </section>
 
         {/* HONORARIOS Y REQUISITOS */}
-        <section className={`${styles.fees} section`}>
-          <div className="container">
-            <Reveal direction="up" distance={45} duration={0.9}>
-              <div className={styles.feesHeader}>
-                <span className="section-label">
-                  Condiciones del servicio
-                </span>
+<section className={`${styles.fees} section`}>
+  <div className="container">
+    <Reveal direction="up" distance={45} duration={0.9}>
+      <div className={styles.feesHeader}>
+        <span className="section-label">
+          Condiciones del servicio
+        </span>
 
-                <h2 className="section-title">
-                  Un modelo de honorarios ligado a los resultados
-                </h2>
+        <h2 className="section-title">
+          Honorarios acordes a cada necesidad
+        </h2>
 
-                <p className="section-description">
-                  En nuestros servicios de recuperación de cartera,
-                  los honorarios se determinan según la etapa de gestión
-                  y los valores efectivamente recuperados.
-                </p>
-              </div>
-            </Reveal>
+        <p className="section-description">
+          Cada asunto requiere un análisis particular. Por eso,
+          las condiciones económicas se establecen mediante
+          una propuesta personalizada, de acuerdo con las
+          características y necesidades de cada cliente.
+        </p>
+      </div>
+    </Reveal>
 
-            <Stagger
-              selector=".fee-card-item"
-              direction="up"
-              distance={45}
-              duration={0.9}
-              stagger={0.18}
-              scale={0.96}
-              className={styles.feesStagger}
-            >
-              <div className={styles.feesGrid}>
-                <article className={`${styles.feeCard} fee-card-item`}>
-                  <span className={styles.feeStage}>
-                    GESTIÓN PREJURÍDICA
-                  </span>
+    <Stagger
+      selector=".fee-card-item"
+      direction="up"
+      distance={45}
+      duration={0.9}
+      stagger={0.18}
+      scale={0.96}
+      className={styles.feesStagger}
+    >
+      <div className={styles.feesGrid}>
+        <article className={`${styles.feeCard} fee-card-item`}>
+          <span className={styles.feeStage}>
+            GESTIÓN PREJURÍDICA
+          </span>
 
-                  <div className={styles.feePercentage}>
-                    15<span>%</span>
-                  </div>
+          <h3>Recuperación prejurídica</h3>
 
-                  <h3>Recuperación prejurídica</h3>
+          <p>
+            Evaluamos las características de las obligaciones
+            y las alternativas de gestión para establecer
+            condiciones de servicio acordes con el alcance
+            de la gestión requerida.
+          </p>
+        </article>
 
-                  <p>
-                    Honorarios equivalentes al 15% de los valores
-                    efectivamente recuperados mediante la gestión
-                    prejurídica.
-                  </p>
-                </article>
+        <article
+          className={`${styles.feeCard} ${styles.feeCardFeatured} fee-card-item`}
+        >
+          <span className={styles.feeStage}>
+            GESTIÓN JUDICIAL
+          </span>
 
-                <article
-                  className={`${styles.feeCard} ${styles.feeCardFeatured} fee-card-item`}
-                >
-                  <span className={styles.feeStage}>
-                    GESTIÓN JUDICIAL
-                  </span>
+          <h3>Recuperación jurídica</h3>
 
-                  <div className={styles.feePercentage}>
-                    20<span>%</span>
-                  </div>
+          <p>
+            Analizamos la situación de cada caso, su
+            complejidad y las actuaciones jurídicas necesarias
+            para definir una propuesta económica ajustada
+            al proceso.
+          </p>
+        </article>
+      </div>
+    </Stagger>
 
-                  <h3>Recuperación jurídica</h3>
+    <Reveal direction="up" distance={35} duration={0.8}>
+      <div className={styles.feesNote}>
+        <div className={styles.feesNoteIcon}>
+          <ShieldCheck size={25} strokeWidth={1.6} />
+        </div>
 
-                  <p>
-                    Honorarios equivalentes al 20% de los valores
-                    efectivamente recuperados mediante la gestión
-                    judicial.
-                  </p>
-                </article>
-              </div>
-            </Stagger>
+        <div>
+          <h3>Condiciones claras y acordadas previamente</h3>
 
-            <Reveal direction="up" distance={35} duration={0.8}>
-              <div className={styles.feesNote}>
-                <div className={styles.feesNoteIcon}>
-                  <ShieldCheck size={25} strokeWidth={1.6} />
-                </div>
+          <p>
+            Los honorarios se definen directamente con cada
+            cliente, teniendo en cuenta factores como la cuantía
+            de la cartera, el número de obligaciones, su estado,
+            la complejidad del asunto y el alcance de la gestión.
+            Las condiciones se presentan y acuerdan antes de
+            iniciar la prestación del servicio.
+          </p>
+        </div>
+      </div>
+    </Reveal>
 
-                <div>
-                  <h3>Transparencia en las condiciones económicas</h3>
+    <div className={styles.requirements}>
+      <Reveal
+        direction="left"
+        distance={50}
+        duration={0.9}
+        className={styles.requirementsIntro}
+      >
+        <span className="section-label">
+          Documentación inicial
+        </span>
 
-                  <p>
-                    Los honorarios se causan únicamente sobre los valores
-                    efectivamente recaudados. Las costas, gastos y tarifas
-                    judiciales no están incluidos en estos porcentajes y
-                    se informarán según las condiciones de cada proceso.
-                  </p>
-                </div>
-              </div>
-            </Reveal>
+        <h3>¿Qué necesitamos para comenzar?</h3>
 
-            <div className={styles.requirements}>
-              <Reveal
-                direction="left"
-                distance={50}
-                duration={0.9}
-                className={styles.requirementsIntro}
-              >
-                <span className="section-label">
-                  Documentación inicial
-                </span>
+        <p>
+          Para realizar el diagnóstico de la cartera y evaluar
+          las alternativas de recuperación, solicitamos la
+          siguiente información:
+        </p>
+      </Reveal>
 
-                <h3>¿Qué necesitamos para comenzar?</h3>
+      <Stagger
+        selector=".requirement-item"
+        direction="right"
+        distance={40}
+        duration={0.75}
+        stagger={0.12}
+        scale={0.98}
+        className={styles.requirementsStagger}
+      >
+        <div className={styles.requirementsList}>
+          <article className={`${styles.requirementItem} requirement-item`}>
+            <span>01</span>
 
-                <p>
-                  Para realizar el diagnóstico de la cartera y evaluar
-                  las alternativas de recuperación, solicitamos la
-                  siguiente información:
-                </p>
-              </Reveal>
+            <div>
+              <h4>Relación de deudores</h4>
 
-              <Stagger
-                selector=".requirement-item"
-                direction="right"
-                distance={40}
-                duration={0.75}
-                stagger={0.12}
-                scale={0.98}
-                className={styles.requirementsStagger}
-              >
-                <div className={styles.requirementsList}>
-                  <article className={`${styles.requirementItem} requirement-item`}>
-                    <span>01</span>
-                    <div>
-                      <h4>Relación de deudores</h4>
-                      <p>
-                        Archivo Excel con los datos de los deudores,
-                        identificación, valores adeudados y demás
-                        información disponible.
-                      </p>
-                    </div>
-                  </article>
-
-                  <article className={`${styles.requirementItem} requirement-item`}>
-                    <span>02</span>
-                    <div>
-                      <h4>Soportes de las obligaciones</h4>
-                      <p>
-                        Facturas, pagarés, letras de cambio, contratos
-                        y demás documentos que acrediten las obligaciones.
-                      </p>
-                    </div>
-                  </article>
-
-                  <article className={`${styles.requirementItem} requirement-item`}>
-                    <span>03</span>
-                    <div>
-                      <h4>
-                        Certificado de existencia y representación legal
-                      </h4>
-                      <p>
-                        Documento de la empresa acreedora que permita
-                        verificar su existencia y representación.
-                      </p>
-                    </div>
-                  </article>
-
-                  <article className={`${styles.requirementItem} requirement-item`}>
-                    <span>04</span>
-                    <div>
-                      <h4>Documentos de vinculación</h4>
-                      <p>
-                        Poder debidamente otorgado y contrato de prestación
-                        de servicios, según corresponda.
-                      </p>
-                    </div>
-                  </article>
-                </div>
-              </Stagger>
+              <p>
+                Archivo Excel con los datos de los deudores,
+                identificación, valores adeudados y demás
+                información disponible.
+              </p>
             </div>
+          </article>
 
-            <Reveal direction="up" distance={35} duration={0.8}>
-              <div className={styles.feesAction}>
-                <p>
-                  ¿Tiene una cartera pendiente de recuperación?
-                  Podemos comenzar con un diagnóstico inicial
-                </p>
+          <article className={`${styles.requirementItem} requirement-item`}>
+            <span>02</span>
 
-                <Link href="/contacto" className="btn btn-primary">
-                  Solicitar diagnóstico <ArrowUpRight size={17} />
-                </Link>
-              </div>
-            </Reveal>
-          </div>
-        </section>
+            <div>
+              <h4>Soportes de las obligaciones</h4>
+
+              <p>
+                Facturas, pagarés, letras de cambio, contratos
+                y demás documentos que acrediten las obligaciones.
+              </p>
+            </div>
+          </article>
+
+          <article className={`${styles.requirementItem} requirement-item`}>
+            <span>03</span>
+
+            <div>
+              <h4>
+                Certificado de existencia y representación legal
+              </h4>
+
+              <p>
+                Documento de la empresa acreedora que permita
+                verificar su existencia y representación.
+              </p>
+            </div>
+          </article>
+
+          <article className={`${styles.requirementItem} requirement-item`}>
+            <span>04</span>
+
+            <div>
+              <h4>Documentos de vinculación</h4>
+
+              <p>
+                Poder debidamente otorgado y contrato de prestación
+                de servicios, según corresponda.
+              </p>
+            </div>
+          </article>
+        </div>
+      </Stagger>
+    </div>
+
+    <Reveal direction="up" distance={35} duration={0.8}>
+      <div className={styles.feesAction}>
+        <p>
+          ¿Tiene una cartera pendiente de recuperación?
+          Podemos comenzar con un diagnóstico inicial.
+        </p>
+
+        <Link href="/contacto" className="btn btn-primary">
+          Solicite un diagnóstico <ArrowUpRight size={17} />
+        </Link>
+      </div>
+    </Reveal>
+  </div>
+</section>
 
         {/* CTA FINAL */}
         <section className={styles.finalCta}>

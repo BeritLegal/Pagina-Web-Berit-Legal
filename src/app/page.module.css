@@ -112,7 +112,7 @@
   max-width: 510px;
   margin-top: 25px;
   color: rgba(246, 242, 233, 0.75);
-  font-size: 17px;
+  font-size: 18px;
   line-height: 1.85;
 }
 
@@ -189,7 +189,7 @@
   margin-top: 20px;
   padding-bottom: 5px;
   color: var(--color-primary);
-  font-size: 17px;
+  font-size: 18px;
   font-weight: 800;
   transition:
     color 0.3s ease,
@@ -295,7 +295,7 @@
   display: block;
   margin-top: 8px;
   color: rgba(246, 242, 233, 0.7);
-  font-size: 14px;
+  font-size: 15px;
 }
 
 .beritDivider {
@@ -322,7 +322,7 @@
   margin: 0 auto;
   color: rgba(246, 242, 233, 0.85);
   font-family: var(--font-heading);
-  font-size: 19px;
+  font-size: 20px;
   font-style: italic;
   line-height: 1.7;
 }
@@ -542,7 +542,7 @@
   position: relative;
   padding-left: 22px;
   color: var(--color-text);
-  font-size: 17px;
+  font-size: 18px;
   line-height: 1.75;
 }
 
@@ -566,7 +566,7 @@
   padding-bottom: 7px;
   border-bottom: 1px solid var(--color-gold);
   color: var(--color-primary);
-  font-size: 17px;
+  font-size: 18px;
   font-weight: 800;
   transition:
     gap 0.3s ease,
@@ -984,7 +984,7 @@
   padding-bottom: 7px;
   border-bottom: 1px solid var(--color-gold);
   color: var(--color-primary);
-  font-size: 17px;
+  font-size: 18px;
   font-weight: 800;
   transition:
     gap 0.3s ease,
@@ -1123,12 +1123,13 @@
 .processStep p {
   margin-top: 13px;
   color: var(--color-text-light);
-  font-size: 17px;
+  font-size: 18px;
   line-height: 1.85;
   text-align: justify;
   text-justify: inter-word;
   hyphens: auto;
 }
+
 
 
 /* =========================================================
@@ -1241,34 +1242,15 @@
   color: var(--color-gold-light);
 }
 
-.feePercentage {
-  position: relative;
-  z-index: 1;
-  margin-top: 25px;
-  color: var(--color-primary);
-  font-family: var(--font-heading);
-  font-size: 70px;
-  line-height: 1;
-}
-
-.feePercentage span {
-  margin-left: 4px;
-  color: var(--color-gold);
-  font-size: 38px;
-}
-
-.feeCardFeatured .feePercentage {
-  color: var(--color-ivory);
-}
-
 .feeCard h3 {
   position: relative;
   z-index: 1;
-  margin-top: 20px;
+  margin-top: 28px;
   color: var(--color-primary);
   font-family: var(--font-heading);
-  font-size: 22px;
+  font-size: 25px;
   font-weight: 500;
+  line-height: 1.35;
 }
 
 .feeCardFeatured h3 {
@@ -1279,14 +1261,14 @@
   position: relative;
   z-index: 1;
   max-width: 440px;
-  margin-top: 12px;
+  margin-top: 15px;
   color: var(--color-text-light);
-  font-size: 17px;
+  font-size: 18px;
   line-height: 1.85;
 }
 
 .feeCardFeatured > p {
-  color: rgba(246, 242, 233, 0.72);
+  color: rgba(246, 242, 233, 0.78);
 }
 
 
@@ -1318,8 +1300,9 @@
 .feesNote h3 {
   color: var(--color-primary);
   font-family: var(--font-heading);
-  font-size: 18px;
+  font-size: 20px;
   font-weight: 500;
+  line-height: 1.4;
 }
 
 .feesNote p {
@@ -1354,7 +1337,7 @@
 .requirementsIntro > p {
   margin-top: 17px;
   color: var(--color-text-light);
-  font-size: 17px;
+  font-size: 18px;
   line-height: 1.85;
 }
 
@@ -1438,7 +1421,7 @@
   max-width: 500px;
   color: var(--color-ivory);
   font-family: var(--font-heading);
-  font-size: 20px;
+  font-size: 21px;
   line-height: 1.55;
 }
 
@@ -1534,7 +1517,7 @@
   max-width: 680px;
   margin-top: 23px;
   color: rgba(246, 242, 233, 0.72);
-  font-size: 17px;
+  font-size: 18px;
   line-height: 1.85;
 }
 
@@ -1662,13 +1645,15 @@
     row-gap: 45px;
   }
 
-  /* HONORARIOS Y REQUISITOS */
+  
+/* HONORARIOS Y REQUISITOS */
 
-  .requirements {
-    grid-template-columns: 1fr;
-    gap: 35px;
-    margin-top: 70px;
-  }
+.requirements {
+  grid-template-columns: 1fr;
+  gap: 35px;
+  margin-top: 70px;
+}
+
 
   /* CTA FINAL */
 
@@ -1701,7 +1686,7 @@
   }
 
   .heroContent > p {
-    font-size: 16px;
+    font-size: 17px;
     line-height: 1.8;
   }
 
@@ -1714,11 +1699,11 @@
   /* QUIÉNES SOMOS */
 
   .aboutContent > p {
-    font-size: 16px;
+    font-size: 17px;
   }
 
   .textLink {
-    font-size: 16px;
+    font-size: 17px;
   }
 
   .beritCard {
@@ -1757,12 +1742,12 @@
 
   .businessContent > p,
   .businessContent li {
-    font-size: 16px;
+    font-size: 17px;
     line-height: 1.8;
   }
 
   .businessLink {
-    font-size: 16px;
+    font-size: 17px;
   }
 
   .businessCategory {
@@ -1794,7 +1779,7 @@
   }
 
   .valueCard p {
-    font-size: 16px;
+    font-size: 17px;
     line-height: 1.8;
   }
 
@@ -1823,7 +1808,7 @@
   }
 
   .collectionLink {
-    font-size: 16px;
+    font-size: 17px;
   }
 
   .collectionResponsible h3 {
@@ -1834,7 +1819,7 @@
   .collectionDetail p,
   .collectionBenefit p,
   .collectionResponsible p {
-    font-size: 16px;
+    font-size: 17px;
     line-height: 1.8;
   }
 
@@ -1878,85 +1863,84 @@
   }
 
   .processStep p {
-    font-size: 16px;
+    font-size: 17px;
     line-height: 1.8;
   }
 
-  /* HONORARIOS */
+/* HONORARIOS */
+.feesHeader {
+  margin-bottom: 35px;
+}
 
-  .feesHeader {
-    margin-bottom: 35px;
-  }
+.feesGrid {
+  grid-template-columns: 1fr;
+}
 
-  .feesGrid {
-    grid-template-columns: 1fr;
-  }
+.feeCard {
+  padding: 30px 25px;
+}
 
-  .feeCard {
-    padding: 30px 25px;
-  }
+.feeCard h3 {
+  font-size: 21px;
+}
 
-  .feePercentage {
-    font-size: 62px;
-  }
+.feeCard > p {
+  font-size: 17px;
+  line-height: 1.8;
+}
 
-  .feeCard > p {
-    font-size: 16px;
-    line-height: 1.8;
-  }
+.feesNote {
+  gap: 15px;
+  padding: 23px 20px;
+}
 
-  .feeCard h3 {
-    font-size: 21px;
-  }
+.feesNote h3 {
+  font-size: 19px;
+}
 
-  .feesNote {
-    gap: 15px;
-    padding: 23px 20px;
-  }
+.feesNote p {
+  font-size: 17px;
+  line-height: 1.8;
+}
 
-  .feesNote p {
-    font-size: 16px;
-    line-height: 1.8;
-  }
+/* REQUISITOS */
 
-  /* REQUISITOS */
+.requirements {
+  gap: 30px;
+  margin-top: 60px;
+}
 
-  .requirements {
-    gap: 30px;
-    margin-top: 60px;
-  }
+.requirementsIntro h3 {
+  font-size: 26px;
+}
 
-  .requirementsIntro h3 {
-    font-size: 26px;
-  }
+.requirementsIntro > p,
+.requirementItem p {
+  font-size: 16px;
+  line-height: 1.8;
+}
 
-  .requirementsIntro > p,
-  .requirementItem p {
-    font-size: 16px;
-    line-height: 1.8;
-  }
+.requirementItem {
+  gap: 15px;
+  padding: 20px 0;
+}
 
-  .requirementItem {
-    gap: 15px;
-    padding: 20px 0;
-  }
+.requirementItem h4 {
+  font-size: 14px;
+}
 
-  .requirementItem h4 {
-    font-size: 14px;
-  }
+/* ACCIÓN */
 
-  /* ACCIÓN */
+.feesAction {
+  align-items: flex-start;
+  flex-direction: column;
+  padding: 27px 23px;
+  margin-top: 45px;
+}
 
-  .feesAction {
-    align-items: flex-start;
-    flex-direction: column;
-    padding: 27px 23px;
-    margin-top: 45px;
-  }
-
-  .feesAction p {
-    font-size: 18px;
-  }
+.feesAction p {
+  font-size: 19px;
+}
 
   /* CTA FINAL */
 
@@ -1969,7 +1953,7 @@
   }
 
   .finalCtaContent > p {
-    font-size: 16px;
+    font-size: 17px;
     line-height: 1.8;
   }
 
@@ -2045,21 +2029,22 @@
     padding: 17px;
   }
 
-  /* HONORARIOS */
+ 
+/* HONORARIOS */
 
-  .feesNote {
-    flex-direction: column;
-  }
+.feesNote {
+  flex-direction: column;
+}
 
-  /* REQUISITOS */
+/* REQUISITOS */
 
-  .requirementsIntro h3 {
-    font-size: 25px;
-  }
+.requirementsIntro h3 {
+  font-size: 25px;
+}
 
-  .requirementItem > span {
-    font-size: 22px;
-  }
+.requirementItem > span {
+  font-size: 22px;
+}
 
   /* CTA FINAL */
 

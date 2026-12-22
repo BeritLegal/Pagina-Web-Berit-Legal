@@ -93,8 +93,8 @@
   max-width: 650px;
   margin-top: 25px;
   color: rgba(246, 242, 233, 0.76);
-  font-size: 17px;
-  line-height: 1.9;
+  font-size: 18px;
+  line-height: 1.85;
 }
 
 .heroAction {
@@ -201,11 +201,11 @@
   animation: lineExpand 1.3s ease forwards;
 }
 
-.intro > p {
+.intro .section-description {
   padding-bottom: 5px;
   color: var(--color-text-light);
-  font-size: 17px;
-  line-height: 1.9;
+  font-size: 18px;
+  line-height: 1.85;
 }
 
 .servicesMeta {
@@ -387,8 +387,8 @@
 .cardContent > p {
   margin-top: 15px;
   color: var(--color-text-light);
-  font-size: 16px;
-  line-height: 1.85;
+  font-size: 18px;
+  line-height: 1.8;
 }
 
 .cardFooter {
@@ -533,8 +533,8 @@
   max-width: 610px;
   margin-top: 18px;
   color: rgba(246, 242, 233, 0.72);
-  font-size: 17px;
-  line-height: 1.9;
+  font-size: 18px;
+  line-height: 1.85;
 }
 
 .ctaAction {
@@ -678,8 +678,15 @@
   }
 
   .heroContent > p {
-    font-size: 16px;
-  }
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+.intro .section-description {
+  font-size: 17px;
+  line-height: 1.8;
+}
+
 
   .heroLink {
     font-size: 14px;
@@ -724,8 +731,9 @@
   }
 
   .cardContent > p {
-    font-size: 16px;
-  }
+  font-size: 17px;
+  line-height: 1.8;
+}
 
   .cardLink {
     font-size: 14px;
@@ -740,8 +748,9 @@
   }
 
   .ctaContent p {
-    font-size: 16px;
-  }
+  font-size: 17px;
+  line-height: 1.8;
+}
 
   .ctaSignature {
     margin-top: 45px;
