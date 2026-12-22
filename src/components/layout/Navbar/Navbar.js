@@ -28,6 +28,7 @@ const navigation = [
     ],
   },
   { label: "Blog jurídico", href: "/blog" },
+  { label: "Contacto", href: "/contacto" },
 ];
 
 export default function Navbar() {
@@ -117,17 +118,6 @@ export default function Navbar() {
               )}
             </div>
           ))}
-
-          <Link
-            href="/contacto"
-            className={styles.contactButton}
-            onClick={() => {
-              setMenuOpen(false);
-              setServicesOpen(false);
-            }}
-          >
-            Contáctanos
-          </Link>
         </nav>
       </div>
     </header>

@@ -1125,6 +1125,9 @@
   color: var(--color-text-light);
   font-size: 17px;
   line-height: 1.85;
+  text-align: justify;
+  text-justify: inter-word;
+  hyphens: auto;
 }
 
 
